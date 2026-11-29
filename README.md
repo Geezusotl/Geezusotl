@@ -28,7 +28,7 @@
 ## What I’m following
 
 <!-- NEWS:START -->
-<sub>Checked Nov 29, 2026 at 07:41 UTC. Refreshes approximately every six hours.</sub>
+<sub>Checked Nov 29, 2026 at 20:41 UTC. Refreshes approximately every six hours.</sub>
 
 ### Technology
 
@@ -50,6 +50,8 @@
 
 * [Leaked footage shows an early look at EA's canceled Star Wars game codenamed Orca, which would have reused assets from the previous Star Wars game EA canceled, but was canned in favor of a different Star Wars game, which was then also canceled](<https://www.pcgamer.com/games/action/leaked-footage-shows-an-early-look-at-eas-canceled-star-wars-game-codenamed-orca-which-would-have-reused-assets-from-the-previous-star-wars-game-ea-canceled-but-was-canned-in-favor-of-a-different-star-wars-game-which-was-then-also-canceled/>) · PC Gamer · Nov 29, 2026
 * [No, you won't be able to kill the alien in Alien Isolation 2: 'You can't escape, you can't kill it'](<https://www.pcgamer.com/games/horror/no-you-wont-be-able-to-kill-the-alien-in-alien-isolation-2-you-cant-escape-you-cant-kill-it/>) · PC Gamer · Nov 29, 2026
+
+<sub>Source unavailable at the latest check. Showing headlines saved Nov 29 at 07:41 UTC.</sub>
 <!-- NEWS:END -->
 
 ## A little perspective
