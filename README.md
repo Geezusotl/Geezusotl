@@ -28,7 +28,7 @@
 ## What I’m following
 
 <!-- NEWS:START -->
-<sub>Checked Nov 28, 2026 at 20:18 UTC. Refreshes approximately every six hours.</sub>
+<sub>Checked Nov 29, 2026 at 07:41 UTC. Refreshes approximately every six hours.</sub>
 
 ### Technology
 
@@ -37,8 +37,8 @@
 
 ### AI
 
+* [Anthropic denies that Claude is ‘trained to sabotage work’](<https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/>) · TechCrunch · Nov 28, 2026
 * [OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’](<https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/>) · TechCrunch · Nov 28, 2026
-* [Sakana AI’s CEO says its homegrown models are about more than Japan’s national security](<https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/>) · TechCrunch · Nov 28, 2026
 * [GPT-6 models demonstrate intrinsic protein-design capabilities](<https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities>) · OpenAI · Nov 24, 2026
 
 ### Business and markets
@@ -48,8 +48,8 @@
 
 ### Gaming
 
-* [Here's every handheld gaming PC deal we could find this Cyber Monday: MSI, Asus and Lenovo lining up to be your next device](<https://www.pcgamer.com/hardware/handheld-gaming-pcs/heres-every-handheld-gaming-pc-deal-we-could-find-this-black-friday-msi-asus-and-lenovo-lining-up-to-be-your-next-device/>) · PC Gamer · Nov 28, 2026
-* [Top gift ideas for a cutesy gamer in your life: Cat ear gaming headsets on sale for Cyber Monday](<https://www.pcgamer.com/hardware/gaming-headsets/cutesy-gamers-rise-up-there-are-some-seriously-great-black-friday-deals-on-razer-cat-ear-gaming-headsets/>) · PC Gamer · Nov 28, 2026
+* [Leaked footage shows an early look at EA's canceled Star Wars game codenamed Orca, which would have reused assets from the previous Star Wars game EA canceled, but was canned in favor of a different Star Wars game, which was then also canceled](<https://www.pcgamer.com/games/action/leaked-footage-shows-an-early-look-at-eas-canceled-star-wars-game-codenamed-orca-which-would-have-reused-assets-from-the-previous-star-wars-game-ea-canceled-but-was-canned-in-favor-of-a-different-star-wars-game-which-was-then-also-canceled/>) · PC Gamer · Nov 29, 2026
+* [No, you won't be able to kill the alien in Alien Isolation 2: 'You can't escape, you can't kill it'](<https://www.pcgamer.com/games/horror/no-you-wont-be-able-to-kill-the-alien-in-alien-isolation-2-you-cant-escape-you-cant-kill-it/>) · PC Gamer · Nov 29, 2026
 <!-- NEWS:END -->
 
 ## A little perspective
