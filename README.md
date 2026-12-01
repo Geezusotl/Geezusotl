@@ -28,23 +28,23 @@
 ## What I’m following
 
 <!-- NEWS:START -->
-<sub>Checked Nov 30, 2026 at 08:42 UTC. Refreshes approximately every six hours.</sub>
+<sub>Checked Dec 01, 2026 at 02:36 UTC. Refreshes approximately every six hours.</sub>
 
 ### Technology
 
-* [Backblaze explains why it's sharing customer information with advertisers](<https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/>) · Ars Technica · Nov 25, 2026
-* [Amazon says hackers' AI agents found and exploited 0-day with little human input](<https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/>) · Ars Technica · Nov 24, 2026
+* [VMware migration reduces Romanoff Renovations IT costs by 40 percent](<https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/>) · Ars Technica · Nov 30, 2026
+* [Amazon takes another shot at productivity software, this time with AI agents](<https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/>) · Ars Technica · Nov 30, 2026
 
 ### AI
 
-* [Whatever you do with AI, don’t use it to secretly record your dates](<https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/>) · TechCrunch · Nov 29, 2026
-* [Anthropic denies that Claude is ‘trained to sabotage work’](<https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/>) · TechCrunch · Nov 28, 2026
-* [GPT-6 models demonstrate intrinsic protein-design capabilities](<https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities>) · OpenAI · Nov 24, 2026
+* [OpenAI echoes Anthropic’s call to pace AI, minus the details](<https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/>) · TechCrunch · Nov 30, 2026
+* [OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.](<https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/>) · TechCrunch · Nov 30, 2026
+* [Netomi unlocks the agentic web for the enterprise](<https://openai.com/business/customer-stories/netomi-2026>) · OpenAI · Nov 30, 2026
 
 ### Business and markets
 
+* [Bill Ackman sees a ‘bull run’ to end 2026](<https://www.cnbc.com/2026/11/30/bill-ackman-sees-a-bull-run-to-end-2026.html>) · CNBC · Nov 30, 2026
 * [Liesman: Nvidia whiplash tests Kevin Warsh’s push to read market signals](<https://www.cnbc.com/2026/11/25/nvidia-kevin-warsh-fed-market-signals.html>) · CNBC · Nov 27, 2026
-* [The S&amp;P 500 is in a correction. Bear markets and recessions don't always follow](<https://www.cnbc.com/2026/11/27/the-sp-500-is-in-a-correction-bear-markets-and-recessions-dont-always-follow.html>) · CNBC · Nov 27, 2026
 
 ### Gaming
 

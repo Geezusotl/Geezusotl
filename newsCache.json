@@ -3,43 +3,43 @@
     "AI": {
       "items": [
         {
-          "published": "2026-11-29T21:29:31+00:00",
+          "published": "2026-11-30T21:17:40+00:00",
           "source": "TechCrunch",
-          "title": "Whatever you do with AI, don’t use it to secretly record your dates",
-          "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/"
+          "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+          "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/"
         },
         {
-          "published": "2026-11-28T20:45:00+00:00",
+          "published": "2026-11-30T20:09:28+00:00",
           "source": "TechCrunch",
-          "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-          "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
+          "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
+          "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/"
         },
         {
-          "published": "2026-11-24T13:00:00+00:00",
+          "published": "2026-11-30T08:00:00+00:00",
           "source": "OpenAI",
-          "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-          "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities"
+          "title": "Netomi unlocks the agentic web for the enterprise",
+          "url": "https://openai.com/business/customer-stories/netomi-2026"
         }
       ],
-      "lastSuccess": "2026-11-30T08:42:11.507273+00:00",
+      "lastSuccess": "2026-12-01T02:36:14.046620+00:00",
       "unavailable": false
     },
     "Business and markets": {
       "items": [
         {
+          "published": "2026-11-30T13:39:19+00:00",
+          "source": "CNBC",
+          "title": "Bill Ackman sees a ‘bull run’ to end 2026",
+          "url": "https://www.cnbc.com/2026/11/30/bill-ackman-sees-a-bull-run-to-end-2026.html"
+        },
+        {
           "published": "2026-11-27T13:29:43+00:00",
           "source": "CNBC",
           "title": "Liesman: Nvidia whiplash tests Kevin Warsh’s push to read market signals",
           "url": "https://www.cnbc.com/2026/11/25/nvidia-kevin-warsh-fed-market-signals.html"
-        },
-        {
-          "published": "2026-11-27T13:21:56+00:00",
-          "source": "CNBC",
-          "title": "The S&P 500 is in a correction. Bear markets and recessions don't always follow",
-          "url": "https://www.cnbc.com/2026/11/27/the-sp-500-is-in-a-correction-bear-markets-and-recessions-dont-always-follow.html"
         }
       ],
-      "lastSuccess": "2026-11-30T08:42:11.507273+00:00",
+      "lastSuccess": "2026-12-01T02:36:14.046620+00:00",
       "unavailable": false
     },
     "Gaming": {
@@ -63,21 +63,21 @@
     "Technology": {
       "items": [
         {
-          "published": "2026-11-25T18:38:29+00:00",
+          "published": "2026-11-30T23:29:26+00:00",
           "source": "Ars Technica",
-          "title": "Backblaze explains why it's sharing customer information with advertisers",
-          "url": "https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/"
+          "title": "VMware migration reduces Romanoff Renovations IT costs by 40 percent",
+          "url": "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/"
         },
         {
-          "published": "2026-11-24T12:30:05+00:00",
+          "published": "2026-11-30T20:13:36+00:00",
           "source": "Ars Technica",
-          "title": "Amazon says hackers' AI agents found and exploited 0-day with little human input",
-          "url": "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/"
+          "title": "Amazon takes another shot at productivity software, this time with AI agents",
+          "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/"
         }
       ],
-      "lastSuccess": "2026-11-30T08:42:11.507273+00:00",
+      "lastSuccess": "2026-12-01T02:36:14.046620+00:00",
       "unavailable": false
     }
   },
-  "lastChecked": "2026-11-30T08:42:11.507273+00:00"
+  "lastChecked": "2026-12-01T02:36:14.046620+00:00"
 }
