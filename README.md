@@ -28,30 +28,28 @@
 ## What I’m following
 
 <!-- NEWS:START -->
-<sub>Checked Dec 01, 2026 at 02:36 UTC. Refreshes approximately every six hours.</sub>
+<sub>Checked Dec 02, 2026 at 03:02 UTC. Refreshes approximately every six hours.</sub>
 
 ### Technology
 
-* [VMware migration reduces Romanoff Renovations IT costs by 40 percent](<https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/>) · Ars Technica · Nov 30, 2026
-* [Amazon takes another shot at productivity software, this time with AI agents](<https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/>) · Ars Technica · Nov 30, 2026
+* [Forget the hyperbole. Here's what Anthropic's encryption paper really means.](<https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/>) · Ars Technica · Dec 01, 2026
+* [VMware migration reduces Romanoff Renovations' IT costs by 40 percent](<https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/>) · Ars Technica · Nov 30, 2026
 
 ### AI
 
-* [OpenAI echoes Anthropic’s call to pace AI, minus the details](<https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/>) · TechCrunch · Nov 30, 2026
-* [OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.](<https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/>) · TechCrunch · Nov 30, 2026
-* [Netomi unlocks the agentic web for the enterprise](<https://openai.com/business/customer-stories/netomi-2026>) · OpenAI · Nov 30, 2026
+* [Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder](<https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/>) · TechCrunch · Dec 01, 2026
+* [OpenAI and Anthropic AI agents cheat far less than rivals, new tests find](<https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/>) · TechCrunch · Dec 01, 2026
+* [OpenAI and AWS expand partnership at re:Invent](<https://openai.com/index/openai-aws-reinvent-2026>) · OpenAI · Dec 01, 2026
 
 ### Business and markets
 
-* [Bill Ackman sees a ‘bull run’ to end 2026](<https://www.cnbc.com/2026/11/30/bill-ackman-sees-a-bull-run-to-end-2026.html>) · CNBC · Nov 30, 2026
-* [Liesman: Nvidia whiplash tests Kevin Warsh’s push to read market signals](<https://www.cnbc.com/2026/11/25/nvidia-kevin-warsh-fed-market-signals.html>) · CNBC · Nov 27, 2026
+* [Warren Buffett, the billionaire sage of investing, dies at age 96](<https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html>) · CNBC · Dec 02, 2026
+* [Gen Z is more likely to bet on sports than invest, poll finds](<https://www.cnbc.com/2026/12/01/gen-z-sports-betting-investing.html>) · CNBC · Dec 01, 2026
 
 ### Gaming
 
-* [Leaked footage shows an early look at EA's canceled Star Wars game codenamed Orca, which would have reused assets from the previous Star Wars game EA canceled, but was canned in favor of a different Star Wars game, which was then also canceled](<https://www.pcgamer.com/games/action/leaked-footage-shows-an-early-look-at-eas-canceled-star-wars-game-codenamed-orca-which-would-have-reused-assets-from-the-previous-star-wars-game-ea-canceled-but-was-canned-in-favor-of-a-different-star-wars-game-which-was-then-also-canceled/>) · PC Gamer · Nov 29, 2026
-* [No, you won't be able to kill the alien in Alien Isolation 2: 'You can't escape, you can't kill it'](<https://www.pcgamer.com/games/horror/no-you-wont-be-able-to-kill-the-alien-in-alien-isolation-2-you-cant-escape-you-cant-kill-it/>) · PC Gamer · Nov 29, 2026
-
-<sub>Source unavailable at the latest check. Showing headlines saved Nov 29 at 07:41 UTC.</sub>
+* [GTA 6 Legendary Animals: How to find the unique buck](<https://www.pcgamer.com/games/grand-theft-auto/gta-6-legendary-animals-unique-buck/>) · PC Gamer · Dec 02, 2026
+* [GTA 6 Legendary Animals: How to find the unique black bear](<https://www.pcgamer.com/games/grand-theft-auto/gta-6-legendary-animals-unique-black-bear/>) · PC Gamer · Dec 02, 2026
 <!-- NEWS:END -->
 
 ## A little perspective
