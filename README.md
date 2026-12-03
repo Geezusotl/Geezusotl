@@ -28,7 +28,7 @@
 ## What I’m following
 
 <!-- NEWS:START -->
-<sub>Checked Dec 02, 2026 at 03:02 UTC. Refreshes approximately every six hours.</sub>
+<sub>Checked Dec 03, 2026 at 07:49 UTC. Refreshes approximately every six hours.</sub>
 
 ### Technology
 
@@ -37,19 +37,19 @@
 
 ### AI
 
-* [Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder](<https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/>) · TechCrunch · Dec 01, 2026
-* [OpenAI and Anthropic AI agents cheat far less than rivals, new tests find](<https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/>) · TechCrunch · Dec 01, 2026
-* [OpenAI and AWS expand partnership at re:Invent](<https://openai.com/index/openai-aws-reinvent-2026>) · OpenAI · Dec 01, 2026
+* [OpenAI reverses Cursor cutoff after new deal with SpaceX](<https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/>) · TechCrunch · Dec 03, 2026
+* [Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’](<https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/>) · TechCrunch · Dec 02, 2026
+* [The demand for frontier intelligence](<https://openai.com/index/the-demand-for-frontier-intelligence>) · OpenAI · Dec 02, 2026
 
 ### Business and markets
 
-* [Warren Buffett, the billionaire sage of investing, dies at age 96](<https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html>) · CNBC · Dec 02, 2026
-* [Gen Z is more likely to bet on sports than invest, poll finds](<https://www.cnbc.com/2026/12/01/gen-z-sports-betting-investing.html>) · CNBC · Dec 01, 2026
+* [Robots could be doing household chores in just 1-2 years, Chinese EV firm says](<https://www.cnbc.com/2026/11/26/china-ev-xpeng-humanoid-robots-household-chores.html>) · CNBC · Dec 02, 2026
+* [Jensen Huang's Nvidia return shows the U.S.-China AI race is about more than chips](<https://www.cnbc.com/2026/11/25/jensen-huang-nvidia-ai-talent-race.html>) · CNBC · Dec 02, 2026
 
 ### Gaming
 
-* [GTA 6 Legendary Animals: How to find the unique buck](<https://www.pcgamer.com/games/grand-theft-auto/gta-6-legendary-animals-unique-buck/>) · PC Gamer · Dec 02, 2026
-* [GTA 6 Legendary Animals: How to find the unique black bear](<https://www.pcgamer.com/games/grand-theft-auto/gta-6-legendary-animals-unique-black-bear/>) · PC Gamer · Dec 02, 2026
+* [How to get the Benefactor Dubsta in GTA 6](<https://www.pcgamer.com/games/grand-theft-auto/gta-6-benefactor-dubsta-location/>) · PC Gamer · Dec 03, 2026
+* [Rockstar employees who rejected union say they're happy with conditions, disappointed by some union messaging](<https://www.pcgamer.com/games/grand-theft-auto/rockstar-employees-who-rejected-union-say-theyre-happy-with-conditions-disappointed-by-some-union-messaging/>) · PC Gamer · Dec 03, 2026
 <!-- NEWS:END -->
 
 ## A little perspective

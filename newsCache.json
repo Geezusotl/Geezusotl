@@ -3,61 +3,61 @@
     "AI": {
       "items": [
         {
-          "published": "2026-12-01T21:21:29+00:00",
+          "published": "2026-12-03T02:10:36+00:00",
           "source": "TechCrunch",
-          "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
-          "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/"
+          "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+          "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/"
         },
         {
-          "published": "2026-12-01T18:59:25+00:00",
+          "published": "2026-12-02T20:46:53+00:00",
           "source": "TechCrunch",
-          "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
-          "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/"
+          "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+          "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/"
         },
         {
-          "published": "2026-12-01T16:30:00+00:00",
+          "published": "2026-12-02T20:00:00+00:00",
           "source": "OpenAI",
-          "title": "OpenAI and AWS expand partnership at re:Invent",
-          "url": "https://openai.com/index/openai-aws-reinvent-2026"
+          "title": "The demand for frontier intelligence",
+          "url": "https://openai.com/index/the-demand-for-frontier-intelligence"
         }
       ],
-      "lastSuccess": "2026-12-02T03:02:49.521612+00:00",
+      "lastSuccess": "2026-12-03T07:49:16.698536+00:00",
       "unavailable": false
     },
     "Business and markets": {
       "items": [
         {
-          "published": "2026-12-02T01:10:27+00:00",
+          "published": "2026-12-02T13:22:27+00:00",
           "source": "CNBC",
-          "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
-          "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html"
+          "title": "Robots could be doing household chores in just 1-2 years, Chinese EV firm says",
+          "url": "https://www.cnbc.com/2026/11/26/china-ev-xpeng-humanoid-robots-household-chores.html"
         },
         {
-          "published": "2026-12-01T17:09:44+00:00",
+          "published": "2026-12-02T13:21:54+00:00",
           "source": "CNBC",
-          "title": "Gen Z is more likely to bet on sports than invest, poll finds",
-          "url": "https://www.cnbc.com/2026/12/01/gen-z-sports-betting-investing.html"
+          "title": "Jensen Huang's Nvidia return shows the U.S.-China AI race is about more than chips",
+          "url": "https://www.cnbc.com/2026/11/25/jensen-huang-nvidia-ai-talent-race.html"
         }
       ],
-      "lastSuccess": "2026-12-02T03:02:49.521612+00:00",
+      "lastSuccess": "2026-12-03T07:49:16.698536+00:00",
       "unavailable": false
     },
     "Gaming": {
       "items": [
         {
-          "published": "2026-12-02T00:19:07+00:00",
+          "published": "2026-12-03T06:22:40+00:00",
           "source": "PC Gamer",
-          "title": "GTA 6 Legendary Animals: How to find the unique buck",
-          "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-legendary-animals-unique-buck/"
+          "title": "How to get the Benefactor Dubsta in GTA 6",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-benefactor-dubsta-location/"
         },
         {
-          "published": "2026-12-02T00:14:18+00:00",
+          "published": "2026-12-03T01:06:17+00:00",
           "source": "PC Gamer",
-          "title": "GTA 6 Legendary Animals: How to find the unique black bear",
-          "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-legendary-animals-unique-black-bear/"
+          "title": "Rockstar employees who rejected union say they're happy with conditions, disappointed by some union messaging",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/rockstar-employees-who-rejected-union-say-theyre-happy-with-conditions-disappointed-by-some-union-messaging/"
         }
       ],
-      "lastSuccess": "2026-12-02T03:02:49.521612+00:00",
+      "lastSuccess": "2026-12-03T07:49:16.698536+00:00",
       "unavailable": false
     },
     "Technology": {
@@ -75,9 +75,9 @@
           "url": "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/"
         }
       ],
-      "lastSuccess": "2026-12-02T03:02:49.521612+00:00",
+      "lastSuccess": "2026-12-03T07:49:16.698536+00:00",
       "unavailable": false
     }
   },
-  "lastChecked": "2026-12-02T03:02:49.521612+00:00"
+  "lastChecked": "2026-12-03T07:49:16.698536+00:00"
 }
