@@ -3,81 +3,81 @@
     "AI": {
       "items": [
         {
-          "published": "2026-12-03T02:10:36+00:00",
+          "published": "2026-12-04T00:35:52+00:00",
           "source": "TechCrunch",
-          "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-          "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/"
+          "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+          "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/"
         },
         {
-          "published": "2026-12-02T20:46:53+00:00",
+          "published": "2026-12-03T19:59:55+00:00",
           "source": "TechCrunch",
-          "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
-          "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/"
+          "title": "The most important indicator in AI hasn’t turned red yet",
+          "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/"
         },
         {
-          "published": "2026-12-02T20:00:00+00:00",
+          "published": "2026-12-03T14:00:00+00:00",
           "source": "OpenAI",
-          "title": "The demand for frontier intelligence",
-          "url": "https://openai.com/index/the-demand-for-frontier-intelligence"
+          "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+          "url": "https://openai.com/business/customer-stories/intuit"
         }
       ],
-      "lastSuccess": "2026-12-03T07:49:16.698536+00:00",
+      "lastSuccess": "2026-12-04T08:02:04.989406+00:00",
       "unavailable": false
     },
     "Business and markets": {
       "items": [
         {
-          "published": "2026-12-02T13:22:27+00:00",
+          "published": "2026-12-04T05:17:33+00:00",
           "source": "CNBC",
-          "title": "Robots could be doing household chores in just 1-2 years, Chinese EV firm says",
-          "url": "https://www.cnbc.com/2026/11/26/china-ev-xpeng-humanoid-robots-household-chores.html"
+          "title": "Top Chinese golf courses shut abruptly in 'biggest scale' crackdown",
+          "url": "https://www.cnbc.com/2026/12/04/china-golf-course-shutdown.html"
         },
         {
-          "published": "2026-12-02T13:21:54+00:00",
+          "published": "2026-12-04T02:13:48+00:00",
           "source": "CNBC",
-          "title": "Jensen Huang's Nvidia return shows the U.S.-China AI race is about more than chips",
-          "url": "https://www.cnbc.com/2026/11/25/jensen-huang-nvidia-ai-talent-race.html"
+          "title": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
+          "url": "https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html"
         }
       ],
-      "lastSuccess": "2026-12-03T07:49:16.698536+00:00",
+      "lastSuccess": "2026-12-04T08:02:04.989406+00:00",
       "unavailable": false
     },
     "Gaming": {
       "items": [
         {
-          "published": "2026-12-03T06:22:40+00:00",
+          "published": "2026-12-04T05:24:23+00:00",
           "source": "PC Gamer",
-          "title": "How to get the Benefactor Dubsta in GTA 6",
-          "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-benefactor-dubsta-location/"
+          "title": "How to get the Gallivanter Baller ST-D in GTA 6",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-gallivanter-baller-std-location/"
         },
         {
-          "published": "2026-12-03T01:06:17+00:00",
+          "published": "2026-12-04T04:38:58+00:00",
           "source": "PC Gamer",
-          "title": "Rockstar employees who rejected union say they're happy with conditions, disappointed by some union messaging",
-          "url": "https://www.pcgamer.com/games/grand-theft-auto/rockstar-employees-who-rejected-union-say-theyre-happy-with-conditions-disappointed-by-some-union-messaging/"
+          "title": "All active Petit Planet codes for December 2026 at launch",
+          "url": "https://www.pcgamer.com/games/life-sim/petit-planet-codes/"
         }
       ],
-      "lastSuccess": "2026-12-03T07:49:16.698536+00:00",
+      "lastSuccess": "2026-12-04T08:02:04.989406+00:00",
       "unavailable": false
     },
     "Technology": {
       "items": [
         {
+          "published": "2026-12-03T19:28:02+00:00",
+          "source": "Ars Technica",
+          "title": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
+          "url": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/"
+        },
+        {
           "published": "2026-12-01T19:17:08+00:00",
           "source": "Ars Technica",
           "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
           "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/"
-        },
-        {
-          "published": "2026-11-30T23:29:26+00:00",
-          "source": "Ars Technica",
-          "title": "VMware migration reduces Romanoff Renovations' IT costs by 40 percent",
-          "url": "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/"
         }
       ],
-      "lastSuccess": "2026-12-03T07:49:16.698536+00:00",
+      "lastSuccess": "2026-12-04T08:02:04.989406+00:00",
       "unavailable": false
     }
   },
-  "lastChecked": "2026-12-03T07:49:16.698536+00:00"
+  "lastChecked": "2026-12-04T08:02:04.989406+00:00"
 }

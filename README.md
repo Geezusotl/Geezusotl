@@ -28,28 +28,28 @@
 ## What I’m following
 
 <!-- NEWS:START -->
-<sub>Checked Dec 03, 2026 at 07:49 UTC. Refreshes approximately every six hours.</sub>
+<sub>Checked Dec 04, 2026 at 08:02 UTC. Refreshes approximately every six hours.</sub>
 
 ### Technology
 
+* [NSA advises immediate transition to quantum-safe crypto. What you should know.](<https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/>) · Ars Technica · Dec 03, 2026
 * [Forget the hyperbole. Here's what Anthropic's encryption paper really means.](<https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/>) · Ars Technica · Dec 01, 2026
-* [VMware migration reduces Romanoff Renovations' IT costs by 40 percent](<https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/>) · Ars Technica · Nov 30, 2026
 
 ### AI
 
-* [OpenAI reverses Cursor cutoff after new deal with SpaceX](<https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/>) · TechCrunch · Dec 03, 2026
-* [Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’](<https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/>) · TechCrunch · Dec 02, 2026
-* [The demand for frontier intelligence](<https://openai.com/index/the-demand-for-frontier-intelligence>) · OpenAI · Dec 02, 2026
+* [Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate](<https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/>) · TechCrunch · Dec 04, 2026
+* [The most important indicator in AI hasn’t turned red yet](<https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/>) · TechCrunch · Dec 03, 2026
+* [Intuit and OpenAI build NightFalcon to secure complex workflows](<https://openai.com/business/customer-stories/intuit>) · OpenAI · Dec 03, 2026
 
 ### Business and markets
 
-* [Robots could be doing household chores in just 1-2 years, Chinese EV firm says](<https://www.cnbc.com/2026/11/26/china-ev-xpeng-humanoid-robots-household-chores.html>) · CNBC · Dec 02, 2026
-* [Jensen Huang's Nvidia return shows the U.S.-China AI race is about more than chips](<https://www.cnbc.com/2026/11/25/jensen-huang-nvidia-ai-talent-race.html>) · CNBC · Dec 02, 2026
+* [Top Chinese golf courses shut abruptly in 'biggest scale' crackdown](<https://www.cnbc.com/2026/12/04/china-golf-course-shutdown.html>) · CNBC · Dec 04, 2026
+* [Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan](<https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html>) · CNBC · Dec 04, 2026
 
 ### Gaming
 
-* [How to get the Benefactor Dubsta in GTA 6](<https://www.pcgamer.com/games/grand-theft-auto/gta-6-benefactor-dubsta-location/>) · PC Gamer · Dec 03, 2026
-* [Rockstar employees who rejected union say they're happy with conditions, disappointed by some union messaging](<https://www.pcgamer.com/games/grand-theft-auto/rockstar-employees-who-rejected-union-say-theyre-happy-with-conditions-disappointed-by-some-union-messaging/>) · PC Gamer · Dec 03, 2026
+* [How to get the Gallivanter Baller ST-D in GTA 6](<https://www.pcgamer.com/games/grand-theft-auto/gta-6-gallivanter-baller-std-location/>) · PC Gamer · Dec 04, 2026
+* [All active Petit Planet codes for December 2026 at launch](<https://www.pcgamer.com/games/life-sim/petit-planet-codes/>) · PC Gamer · Dec 04, 2026
 <!-- NEWS:END -->
 
 ## A little perspective
