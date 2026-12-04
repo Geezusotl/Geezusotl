@@ -28,7 +28,7 @@
 ## What I’m following
 
 <!-- NEWS:START -->
-<sub>Checked Dec 04, 2026 at 08:02 UTC. Refreshes approximately every six hours.</sub>
+<sub>Checked Dec 04, 2026 at 20:59 UTC. Refreshes approximately every six hours.</sub>
 
 ### Technology
 
@@ -37,19 +37,19 @@
 
 ### AI
 
-* [Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate](<https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/>) · TechCrunch · Dec 04, 2026
-* [The most important indicator in AI hasn’t turned red yet](<https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/>) · TechCrunch · Dec 03, 2026
-* [Intuit and OpenAI build NightFalcon to secure complex workflows](<https://openai.com/business/customer-stories/intuit>) · OpenAI · Dec 03, 2026
+* [Jensen Huang’s testimony has made Nvidia’s mess a lot bigger](<https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/>) · TechCrunch · Dec 04, 2026
+* [Expanding AI access for California’s public servants](<https://openai.com/index/expanding-ai-access-california-government>) · OpenAI · Dec 04, 2026
+* [The biggest obstacle to runaway AI is paying for compute](<https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/>) · TechCrunch · Dec 04, 2026
 
 ### Business and markets
 
+* [Odds that Jensen Huang departs Nvidia again rise after congressional testimony](<https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html>) · CNBC · Dec 04, 2026
 * [Top Chinese golf courses shut abruptly in 'biggest scale' crackdown](<https://www.cnbc.com/2026/12/04/china-golf-course-shutdown.html>) · CNBC · Dec 04, 2026
-* [Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan](<https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html>) · CNBC · Dec 04, 2026
 
 ### Gaming
 
-* [How to get the Gallivanter Baller ST-D in GTA 6](<https://www.pcgamer.com/games/grand-theft-auto/gta-6-gallivanter-baller-std-location/>) · PC Gamer · Dec 04, 2026
-* [All active Petit Planet codes for December 2026 at launch](<https://www.pcgamer.com/games/life-sim/petit-planet-codes/>) · PC Gamer · Dec 04, 2026
+* [Darktide's new Sisters of Battle class can whip teammates to make them fight harder: 'This is lifted straight from the tabletop game'](<https://www.pcgamer.com/games/fps/darktides-new-sisters-of-battle-class-can-whip-teammates-to-make-them-fight-harder-this-is-lifted-straight-from-the-tabletop-game/>) · PC Gamer · Dec 04, 2026
+* [Darktide's design director was 'really scared' about adding a Meltagun, but it's now his 'favorite weapon we've ever made'](<https://www.pcgamer.com/games/fps/darktides-design-director-was-really-scared-about-adding-a-meltagun-but-its-now-his-favorite-weapon-weve-ever-made/>) · PC Gamer · Dec 04, 2026
 <!-- NEWS:END -->
 
 ## A little perspective

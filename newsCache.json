@@ -3,61 +3,61 @@
     "AI": {
       "items": [
         {
-          "published": "2026-12-04T00:35:52+00:00",
+          "published": "2026-12-04T18:52:15+00:00",
           "source": "TechCrunch",
-          "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-          "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/"
+          "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+          "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/"
         },
         {
-          "published": "2026-12-03T19:59:55+00:00",
-          "source": "TechCrunch",
-          "title": "The most important indicator in AI hasn’t turned red yet",
-          "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/"
-        },
-        {
-          "published": "2026-12-03T14:00:00+00:00",
+          "published": "2026-12-04T16:00:00+00:00",
           "source": "OpenAI",
-          "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-          "url": "https://openai.com/business/customer-stories/intuit"
+          "title": "Expanding AI access for California’s public servants",
+          "url": "https://openai.com/index/expanding-ai-access-california-government"
+        },
+        {
+          "published": "2026-12-04T13:00:00+00:00",
+          "source": "TechCrunch",
+          "title": "The biggest obstacle to runaway AI is paying for compute",
+          "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/"
         }
       ],
-      "lastSuccess": "2026-12-04T08:02:04.989406+00:00",
+      "lastSuccess": "2026-12-04T20:59:09.951033+00:00",
       "unavailable": false
     },
     "Business and markets": {
       "items": [
         {
+          "published": "2026-12-04T20:45:30+00:00",
+          "source": "CNBC",
+          "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
+          "url": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html"
+        },
+        {
           "published": "2026-12-04T05:17:33+00:00",
           "source": "CNBC",
           "title": "Top Chinese golf courses shut abruptly in 'biggest scale' crackdown",
           "url": "https://www.cnbc.com/2026/12/04/china-golf-course-shutdown.html"
-        },
-        {
-          "published": "2026-12-04T02:13:48+00:00",
-          "source": "CNBC",
-          "title": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
-          "url": "https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html"
         }
       ],
-      "lastSuccess": "2026-12-04T08:02:04.989406+00:00",
+      "lastSuccess": "2026-12-04T20:59:09.951033+00:00",
       "unavailable": false
     },
     "Gaming": {
       "items": [
         {
-          "published": "2026-12-04T05:24:23+00:00",
+          "published": "2026-12-04T19:00:00+00:00",
           "source": "PC Gamer",
-          "title": "How to get the Gallivanter Baller ST-D in GTA 6",
-          "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-gallivanter-baller-std-location/"
+          "title": "Darktide's new Sisters of Battle class can whip teammates to make them fight harder: 'This is lifted straight from the tabletop game'",
+          "url": "https://www.pcgamer.com/games/fps/darktides-new-sisters-of-battle-class-can-whip-teammates-to-make-them-fight-harder-this-is-lifted-straight-from-the-tabletop-game/"
         },
         {
-          "published": "2026-12-04T04:38:58+00:00",
+          "published": "2026-12-04T19:00:00+00:00",
           "source": "PC Gamer",
-          "title": "All active Petit Planet codes for December 2026 at launch",
-          "url": "https://www.pcgamer.com/games/life-sim/petit-planet-codes/"
+          "title": "Darktide's design director was 'really scared' about adding a Meltagun, but it's now his 'favorite weapon we've ever made'",
+          "url": "https://www.pcgamer.com/games/fps/darktides-design-director-was-really-scared-about-adding-a-meltagun-but-its-now-his-favorite-weapon-weve-ever-made/"
         }
       ],
-      "lastSuccess": "2026-12-04T08:02:04.989406+00:00",
+      "lastSuccess": "2026-12-04T20:59:09.951033+00:00",
       "unavailable": false
     },
     "Technology": {
@@ -75,9 +75,9 @@
           "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/"
         }
       ],
-      "lastSuccess": "2026-12-04T08:02:04.989406+00:00",
+      "lastSuccess": "2026-12-04T20:59:09.951033+00:00",
       "unavailable": false
     }
   },
-  "lastChecked": "2026-12-04T08:02:04.989406+00:00"
+  "lastChecked": "2026-12-04T20:59:09.951033+00:00"
 }
