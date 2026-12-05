@@ -28,7 +28,7 @@
 ## What I’m following
 
 <!-- NEWS:START -->
-<sub>Checked Dec 04, 2026 at 20:59 UTC. Refreshes approximately every six hours.</sub>
+<sub>Checked Dec 05, 2026 at 08:01 UTC. Refreshes approximately every six hours.</sub>
 
 ### Technology
 
@@ -37,9 +37,9 @@
 
 ### AI
 
-* [Jensen Huang’s testimony has made Nvidia’s mess a lot bigger](<https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/>) · TechCrunch · Dec 04, 2026
+* [In new SEC filing, Nvidia faults its own bosses as Huang probe continues](<https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/>) · TechCrunch · Dec 05, 2026
+* [OpenAI’s annualized revenue reportedly hovers at $50B](<https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/>) · TechCrunch · Dec 05, 2026
 * [Expanding AI access for California’s public servants](<https://openai.com/index/expanding-ai-access-california-government>) · OpenAI · Dec 04, 2026
-* [The biggest obstacle to runaway AI is paying for compute](<https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/>) · TechCrunch · Dec 04, 2026
 
 ### Business and markets
 
@@ -48,8 +48,8 @@
 
 ### Gaming
 
-* [Darktide's new Sisters of Battle class can whip teammates to make them fight harder: 'This is lifted straight from the tabletop game'](<https://www.pcgamer.com/games/fps/darktides-new-sisters-of-battle-class-can-whip-teammates-to-make-them-fight-harder-this-is-lifted-straight-from-the-tabletop-game/>) · PC Gamer · Dec 04, 2026
-* [Darktide's design director was 'really scared' about adding a Meltagun, but it's now his 'favorite weapon we've ever made'](<https://www.pcgamer.com/games/fps/darktides-design-director-was-really-scared-about-adding-a-meltagun-but-its-now-his-favorite-weapon-weve-ever-made/>) · PC Gamer · Dec 04, 2026
+* [A new technology 'that will literally change your future' will be revealed at The Game Awards, says Geoff Keighley](<https://www.pcgamer.com/gaming-industry/events-conferences/a-new-technology-that-will-literally-change-your-future-will-be-revealed-at-the-game-awards-says-geoff-keighley/>) · PC Gamer · Dec 05, 2026
+* [Twitch's new CEO donated more than $160,000 to MAGA-aligned politicians and PACs over the past 4 years](<https://www.pcgamer.com/hardware/streaming/twitchs-new-ceo-donated-more-than-usd160-000-to-maga-aligned-politicians-and-pacs-over-the-past-4-years/>) · PC Gamer · Dec 04, 2026
 <!-- NEWS:END -->
 
 ## A little perspective

@@ -3,31 +3,31 @@
     "AI": {
       "items": [
         {
-          "published": "2026-12-04T18:52:15+00:00",
+          "published": "2026-12-05T01:29:08+00:00",
           "source": "TechCrunch",
-          "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
-          "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/"
+          "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+          "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
+        },
+        {
+          "published": "2026-12-05T00:14:47+00:00",
+          "source": "TechCrunch",
+          "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+          "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
         },
         {
           "published": "2026-12-04T16:00:00+00:00",
           "source": "OpenAI",
           "title": "Expanding AI access for California’s public servants",
           "url": "https://openai.com/index/expanding-ai-access-california-government"
-        },
-        {
-          "published": "2026-12-04T13:00:00+00:00",
-          "source": "TechCrunch",
-          "title": "The biggest obstacle to runaway AI is paying for compute",
-          "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/"
         }
       ],
-      "lastSuccess": "2026-12-04T20:59:09.951033+00:00",
+      "lastSuccess": "2026-12-05T08:01:44.198770+00:00",
       "unavailable": false
     },
     "Business and markets": {
       "items": [
         {
-          "published": "2026-12-04T20:45:30+00:00",
+          "published": "2026-12-04T22:49:18+00:00",
           "source": "CNBC",
           "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
           "url": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html"
@@ -39,25 +39,25 @@
           "url": "https://www.cnbc.com/2026/12/04/china-golf-course-shutdown.html"
         }
       ],
-      "lastSuccess": "2026-12-04T20:59:09.951033+00:00",
+      "lastSuccess": "2026-12-05T08:01:44.198770+00:00",
       "unavailable": false
     },
     "Gaming": {
       "items": [
         {
-          "published": "2026-12-04T19:00:00+00:00",
+          "published": "2026-12-05T00:41:02+00:00",
           "source": "PC Gamer",
-          "title": "Darktide's new Sisters of Battle class can whip teammates to make them fight harder: 'This is lifted straight from the tabletop game'",
-          "url": "https://www.pcgamer.com/games/fps/darktides-new-sisters-of-battle-class-can-whip-teammates-to-make-them-fight-harder-this-is-lifted-straight-from-the-tabletop-game/"
+          "title": "A new technology 'that will literally change your future' will be revealed at The Game Awards, says Geoff Keighley",
+          "url": "https://www.pcgamer.com/gaming-industry/events-conferences/a-new-technology-that-will-literally-change-your-future-will-be-revealed-at-the-game-awards-says-geoff-keighley/"
         },
         {
-          "published": "2026-12-04T19:00:00+00:00",
+          "published": "2026-12-04T23:38:18+00:00",
           "source": "PC Gamer",
-          "title": "Darktide's design director was 'really scared' about adding a Meltagun, but it's now his 'favorite weapon we've ever made'",
-          "url": "https://www.pcgamer.com/games/fps/darktides-design-director-was-really-scared-about-adding-a-meltagun-but-its-now-his-favorite-weapon-weve-ever-made/"
+          "title": "Twitch's new CEO donated more than $160,000 to MAGA-aligned politicians and PACs over the past 4 years",
+          "url": "https://www.pcgamer.com/hardware/streaming/twitchs-new-ceo-donated-more-than-usd160-000-to-maga-aligned-politicians-and-pacs-over-the-past-4-years/"
         }
       ],
-      "lastSuccess": "2026-12-04T20:59:09.951033+00:00",
+      "lastSuccess": "2026-12-05T08:01:44.198770+00:00",
       "unavailable": false
     },
     "Technology": {
@@ -75,9 +75,9 @@
           "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/"
         }
       ],
-      "lastSuccess": "2026-12-04T20:59:09.951033+00:00",
+      "lastSuccess": "2026-12-05T08:01:44.198770+00:00",
       "unavailable": false
     }
   },
-  "lastChecked": "2026-12-04T20:59:09.951033+00:00"
+  "lastChecked": "2026-12-05T08:01:44.198770+00:00"
 }
