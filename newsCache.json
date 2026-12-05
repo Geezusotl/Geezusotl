@@ -3,61 +3,61 @@
     "AI": {
       "items": [
         {
-          "published": "2026-12-05T01:29:08+00:00",
+          "published": "2026-12-05T20:22:40+00:00",
           "source": "TechCrunch",
-          "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-          "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
+          "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+          "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
         },
         {
-          "published": "2026-12-05T00:14:47+00:00",
+          "published": "2026-12-05T18:51:03+00:00",
           "source": "TechCrunch",
-          "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-          "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
+          "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+          "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
         },
         {
-          "published": "2026-12-04T16:00:00+00:00",
+          "published": "2026-12-05T09:00:00+00:00",
           "source": "OpenAI",
-          "title": "Expanding AI access for California’s public servants",
-          "url": "https://openai.com/index/expanding-ai-access-california-government"
+          "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
         }
       ],
-      "lastSuccess": "2026-12-05T08:01:44.198770+00:00",
+      "lastSuccess": "2026-12-05T20:41:20.755660+00:00",
       "unavailable": false
     },
     "Business and markets": {
       "items": [
         {
+          "published": "2026-12-05T16:58:33+00:00",
+          "source": "CNBC",
+          "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
+          "url": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html"
+        },
+        {
           "published": "2026-12-04T22:49:18+00:00",
           "source": "CNBC",
           "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
           "url": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html"
-        },
-        {
-          "published": "2026-12-04T05:17:33+00:00",
-          "source": "CNBC",
-          "title": "Top Chinese golf courses shut abruptly in 'biggest scale' crackdown",
-          "url": "https://www.cnbc.com/2026/12/04/china-golf-course-shutdown.html"
         }
       ],
-      "lastSuccess": "2026-12-05T08:01:44.198770+00:00",
+      "lastSuccess": "2026-12-05T20:41:20.755660+00:00",
       "unavailable": false
     },
     "Gaming": {
       "items": [
         {
-          "published": "2026-12-05T00:41:02+00:00",
+          "published": "2026-12-05T18:48:47+00:00",
           "source": "PC Gamer",
-          "title": "A new technology 'that will literally change your future' will be revealed at The Game Awards, says Geoff Keighley",
-          "url": "https://www.pcgamer.com/gaming-industry/events-conferences/a-new-technology-that-will-literally-change-your-future-will-be-revealed-at-the-game-awards-says-geoff-keighley/"
+          "title": "How to install fan missions in Thief Remastered, with or without Steam Workshop",
+          "url": "https://www.pcgamer.com/games/fps/how-to-install-fan-missions-in-thief-remastered-with-or-without-steam-workshop/"
         },
         {
-          "published": "2026-12-04T23:38:18+00:00",
+          "published": "2026-12-05T18:00:00+00:00",
           "source": "PC Gamer",
-          "title": "Twitch's new CEO donated more than $160,000 to MAGA-aligned politicians and PACs over the past 4 years",
-          "url": "https://www.pcgamer.com/hardware/streaming/twitchs-new-ceo-donated-more-than-usd160-000-to-maga-aligned-politicians-and-pacs-over-the-past-4-years/"
+          "title": "WoW: Forever's profession overhaul needs a lot more care before it exists as-promised",
+          "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forevers-profession-overhaul-needs-a-lot-more-care-before-it-exists-as-promised/"
         }
       ],
-      "lastSuccess": "2026-12-05T08:01:44.198770+00:00",
+      "lastSuccess": "2026-12-05T20:41:20.755660+00:00",
       "unavailable": false
     },
     "Technology": {
@@ -75,9 +75,9 @@
           "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/"
         }
       ],
-      "lastSuccess": "2026-12-05T08:01:44.198770+00:00",
+      "lastSuccess": "2026-12-05T20:41:20.755660+00:00",
       "unavailable": false
     }
   },
-  "lastChecked": "2026-12-05T08:01:44.198770+00:00"
+  "lastChecked": "2026-12-05T20:41:20.755660+00:00"
 }

@@ -28,7 +28,7 @@
 ## What I’m following
 
 <!-- NEWS:START -->
-<sub>Checked Dec 05, 2026 at 08:01 UTC. Refreshes approximately every six hours.</sub>
+<sub>Checked Dec 05, 2026 at 20:41 UTC. Refreshes approximately every six hours.</sub>
 
 ### Technology
 
@@ -37,19 +37,19 @@
 
 ### AI
 
-* [In new SEC filing, Nvidia faults its own bosses as Huang probe continues](<https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/>) · TechCrunch · Dec 05, 2026
-* [OpenAI’s annualized revenue reportedly hovers at $50B](<https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/>) · TechCrunch · Dec 05, 2026
-* [Expanding AI access for California’s public servants](<https://openai.com/index/expanding-ai-access-california-government>) · OpenAI · Dec 04, 2026
+* [OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’](<https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/>) · TechCrunch · Dec 05, 2026
+* [YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts](<https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/>) · TechCrunch · Dec 05, 2026
+* [Joint statement from OpenAI and Anthropic on recent advances in cryptography](<https://openai.com/index/joint-statement-recent-advances-cryptography>) · OpenAI · Dec 05, 2026
 
 ### Business and markets
 
+* [Trump just signed a law to speed up energy projects. What it means for consumers and businesses](<https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html>) · CNBC · Dec 05, 2026
 * [Odds that Jensen Huang departs Nvidia again rise after congressional testimony](<https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html>) · CNBC · Dec 04, 2026
-* [Top Chinese golf courses shut abruptly in 'biggest scale' crackdown](<https://www.cnbc.com/2026/12/04/china-golf-course-shutdown.html>) · CNBC · Dec 04, 2026
 
 ### Gaming
 
-* [A new technology 'that will literally change your future' will be revealed at The Game Awards, says Geoff Keighley](<https://www.pcgamer.com/gaming-industry/events-conferences/a-new-technology-that-will-literally-change-your-future-will-be-revealed-at-the-game-awards-says-geoff-keighley/>) · PC Gamer · Dec 05, 2026
-* [Twitch's new CEO donated more than $160,000 to MAGA-aligned politicians and PACs over the past 4 years](<https://www.pcgamer.com/hardware/streaming/twitchs-new-ceo-donated-more-than-usd160-000-to-maga-aligned-politicians-and-pacs-over-the-past-4-years/>) · PC Gamer · Dec 04, 2026
+* [How to install fan missions in Thief Remastered, with or without Steam Workshop](<https://www.pcgamer.com/games/fps/how-to-install-fan-missions-in-thief-remastered-with-or-without-steam-workshop/>) · PC Gamer · Dec 05, 2026
+* [WoW: Forever's profession overhaul needs a lot more care before it exists as-promised](<https://www.pcgamer.com/games/world-of-warcraft/wow-forevers-profession-overhaul-needs-a-lot-more-care-before-it-exists-as-promised/>) · PC Gamer · Dec 05, 2026
 <!-- NEWS:END -->
 
 ## A little perspective
