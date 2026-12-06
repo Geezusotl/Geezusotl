@@ -3,16 +3,16 @@
     "AI": {
       "items": [
         {
-          "published": "2026-12-05T20:22:40+00:00",
+          "published": "2026-12-06T20:29:22+00:00",
           "source": "TechCrunch",
-          "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-          "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+          "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+          "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/"
         },
         {
-          "published": "2026-12-05T18:51:03+00:00",
+          "published": "2026-12-06T16:32:36+00:00",
           "source": "TechCrunch",
-          "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-          "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
+          "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+          "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/"
         },
         {
           "published": "2026-12-05T09:00:00+00:00",
@@ -21,7 +21,7 @@
           "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
         }
       ],
-      "lastSuccess": "2026-12-06T07:48:41.994732+00:00",
+      "lastSuccess": "2026-12-06T20:42:25.595898+00:00",
       "unavailable": false
     },
     "Business and markets": {
@@ -39,25 +39,25 @@
           "url": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html"
         }
       ],
-      "lastSuccess": "2026-12-06T07:48:41.994732+00:00",
+      "lastSuccess": "2026-12-06T20:42:25.595898+00:00",
       "unavailable": false
     },
     "Gaming": {
       "items": [
         {
-          "published": "2026-12-06T02:39:00+00:00",
+          "published": "2026-12-06T19:39:10+00:00",
           "source": "PC Gamer",
-          "title": "Stardew Valley players are theorizing next year's 1.7 update will expand the soulless corporate JojaMart route",
-          "url": "https://www.pcgamer.com/games/life-sim/stardew-valley-players-are-theorizing-next-years-1-7-update-will-expand-the-soulless-corporate-jojamart-route/"
+          "title": "GTA 6 gave Steam a weaker November than the previous year for the first time ever and 83% of new Steam games failed to crack 10 concurrent players, but it's still on track for a record-breaking 2026",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-gave-steam-a-weaker-november-than-the-previous-year-for-the-first-time-ever-and-83-percent-of-new-steam-games-failed-to-crack-10-concurrent-players-but-its-still-on-track-for-a-record-breaking-2026/"
         },
         {
-          "published": "2026-12-06T00:14:51+00:00",
+          "published": "2026-12-06T18:27:58+00:00",
           "source": "PC Gamer",
-          "title": "Jensen Huang said 'I don't know' and 'I do not recall' a total of 260 times during closed-door testimony",
-          "url": "https://www.pcgamer.com/software/ai/jensen-huang-said-i-dont-know-and-i-do-not-recall-a-total-of-260-times-during-closed-door-testimony/"
+          "title": "Modder breaks into GTA 6's zombie minigame as Jason & Lucia to discover shockingly detailed city",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/modder-breaks-into-gta-6s-zombie-minigame-as-jason-and-lucia-to-discover-shockingly-detailed-city/"
         }
       ],
-      "lastSuccess": "2026-12-06T07:48:41.994732+00:00",
+      "lastSuccess": "2026-12-06T20:42:25.595898+00:00",
       "unavailable": false
     },
     "Technology": {
@@ -75,9 +75,9 @@
           "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/"
         }
       ],
-      "lastSuccess": "2026-12-06T07:48:41.994732+00:00",
+      "lastSuccess": "2026-12-06T20:42:25.595898+00:00",
       "unavailable": false
     }
   },
-  "lastChecked": "2026-12-06T07:48:41.994732+00:00"
+  "lastChecked": "2026-12-06T20:42:25.595898+00:00"
 }
