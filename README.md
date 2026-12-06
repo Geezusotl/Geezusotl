@@ -28,7 +28,7 @@
 ## What I’m following
 
 <!-- NEWS:START -->
-<sub>Checked Dec 05, 2026 at 20:41 UTC. Refreshes approximately every six hours.</sub>
+<sub>Checked Dec 06, 2026 at 07:48 UTC. Refreshes approximately every six hours.</sub>
 
 ### Technology
 
@@ -48,8 +48,8 @@
 
 ### Gaming
 
-* [How to install fan missions in Thief Remastered, with or without Steam Workshop](<https://www.pcgamer.com/games/fps/how-to-install-fan-missions-in-thief-remastered-with-or-without-steam-workshop/>) · PC Gamer · Dec 05, 2026
-* [WoW: Forever's profession overhaul needs a lot more care before it exists as-promised](<https://www.pcgamer.com/games/world-of-warcraft/wow-forevers-profession-overhaul-needs-a-lot-more-care-before-it-exists-as-promised/>) · PC Gamer · Dec 05, 2026
+* [Stardew Valley players are theorizing next year's 1.7 update will expand the soulless corporate JojaMart route](<https://www.pcgamer.com/games/life-sim/stardew-valley-players-are-theorizing-next-years-1-7-update-will-expand-the-soulless-corporate-jojamart-route/>) · PC Gamer · Dec 06, 2026
+* [Jensen Huang said 'I don't know' and 'I do not recall' a total of 260 times during closed-door testimony](<https://www.pcgamer.com/software/ai/jensen-huang-said-i-dont-know-and-i-do-not-recall-a-total-of-260-times-during-closed-door-testimony/>) · PC Gamer · Dec 06, 2026
 <!-- NEWS:END -->
 
 ## A little perspective

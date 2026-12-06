@@ -21,7 +21,7 @@
           "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
         }
       ],
-      "lastSuccess": "2026-12-05T20:41:20.755660+00:00",
+      "lastSuccess": "2026-12-06T07:48:41.994732+00:00",
       "unavailable": false
     },
     "Business and markets": {
@@ -39,25 +39,25 @@
           "url": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html"
         }
       ],
-      "lastSuccess": "2026-12-05T20:41:20.755660+00:00",
+      "lastSuccess": "2026-12-06T07:48:41.994732+00:00",
       "unavailable": false
     },
     "Gaming": {
       "items": [
         {
-          "published": "2026-12-05T18:48:47+00:00",
+          "published": "2026-12-06T02:39:00+00:00",
           "source": "PC Gamer",
-          "title": "How to install fan missions in Thief Remastered, with or without Steam Workshop",
-          "url": "https://www.pcgamer.com/games/fps/how-to-install-fan-missions-in-thief-remastered-with-or-without-steam-workshop/"
+          "title": "Stardew Valley players are theorizing next year's 1.7 update will expand the soulless corporate JojaMart route",
+          "url": "https://www.pcgamer.com/games/life-sim/stardew-valley-players-are-theorizing-next-years-1-7-update-will-expand-the-soulless-corporate-jojamart-route/"
         },
         {
-          "published": "2026-12-05T18:00:00+00:00",
+          "published": "2026-12-06T00:14:51+00:00",
           "source": "PC Gamer",
-          "title": "WoW: Forever's profession overhaul needs a lot more care before it exists as-promised",
-          "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forevers-profession-overhaul-needs-a-lot-more-care-before-it-exists-as-promised/"
+          "title": "Jensen Huang said 'I don't know' and 'I do not recall' a total of 260 times during closed-door testimony",
+          "url": "https://www.pcgamer.com/software/ai/jensen-huang-said-i-dont-know-and-i-do-not-recall-a-total-of-260-times-during-closed-door-testimony/"
         }
       ],
-      "lastSuccess": "2026-12-05T20:41:20.755660+00:00",
+      "lastSuccess": "2026-12-06T07:48:41.994732+00:00",
       "unavailable": false
     },
     "Technology": {
@@ -75,9 +75,9 @@
           "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/"
         }
       ],
-      "lastSuccess": "2026-12-05T20:41:20.755660+00:00",
+      "lastSuccess": "2026-12-06T07:48:41.994732+00:00",
       "unavailable": false
     }
   },
-  "lastChecked": "2026-12-05T20:41:20.755660+00:00"
+  "lastChecked": "2026-12-06T07:48:41.994732+00:00"
 }
