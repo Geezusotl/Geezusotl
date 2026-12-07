@@ -28,7 +28,7 @@
 ## What I’m following
 
 <!-- NEWS:START -->
-<sub>Checked Dec 06, 2026 at 20:42 UTC. Refreshes approximately every six hours.</sub>
+<sub>Checked Dec 07, 2026 at 08:34 UTC. Refreshes approximately every six hours.</sub>
 
 ### Technology
 
@@ -37,19 +37,19 @@
 
 ### AI
 
+* [Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation](<https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/>) · TechCrunch · Dec 06, 2026
 * [Attorney General Todd Blanche doesn’t think Nvidia committed any crimes](<https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/>) · TechCrunch · Dec 06, 2026
-* [Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’](<https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/>) · TechCrunch · Dec 06, 2026
 * [Joint statement from OpenAI and Anthropic on recent advances in cryptography](<https://openai.com/index/joint-statement-recent-advances-cryptography>) · OpenAI · Dec 05, 2026
 
 ### Business and markets
 
+* [China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’](<https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html>) · CNBC · Dec 07, 2026
 * [Trump just signed a law to speed up energy projects. What it means for consumers and businesses](<https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html>) · CNBC · Dec 05, 2026
-* [Odds that Jensen Huang departs Nvidia again rise after congressional testimony](<https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html>) · CNBC · Dec 04, 2026
 
 ### Gaming
 
-* [GTA 6 gave Steam a weaker November than the previous year for the first time ever and 83% of new Steam games failed to crack 10 concurrent players, but it's still on track for a record-breaking 2026](<https://www.pcgamer.com/games/grand-theft-auto/gta-6-gave-steam-a-weaker-november-than-the-previous-year-for-the-first-time-ever-and-83-percent-of-new-steam-games-failed-to-crack-10-concurrent-players-but-its-still-on-track-for-a-record-breaking-2026/>) · PC Gamer · Dec 06, 2026
-* [Modder breaks into GTA 6's zombie minigame as Jason &amp; Lucia to discover shockingly detailed city](<https://www.pcgamer.com/games/grand-theft-auto/modder-breaks-into-gta-6s-zombie-minigame-as-jason-and-lucia-to-discover-shockingly-detailed-city/>) · PC Gamer · Dec 06, 2026
+* [Co-op card game Arkham Horror is getting a digital edition that 'fully implements the award-winning tabletop game, card for card and ruling for ruling'](<https://www.pcgamer.com/games/card-games/co-op-card-game-arkham-horror-is-getting-a-digital-edition-that-fully-implements-the-award-winning-tabletop-game-card-for-card-and-ruling-for-ruling/>) · PC Gamer · Dec 07, 2026
+* [Bethesda flew an Elder Scrolls fan with cancer out to play an early Sentinel build: 'Every question I asked about what I wanted, was already planned to be in it or in it'](<https://www.pcgamer.com/games/the-elder-scrolls/bethesda-flew-an-elder-scrolls-fan-with-cancer-out-to-play-an-early-sentinel-build-every-question-i-asked-about-what-i-wanted-was-already-planned-to-be-in-it-or-in-it/>) · PC Gamer · Dec 06, 2026
 <!-- NEWS:END -->
 
 ## A little perspective
