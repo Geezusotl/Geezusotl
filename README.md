@@ -28,7 +28,7 @@
 ## What I’m following
 
 <!-- NEWS:START -->
-<sub>Checked Dec 07, 2026 at 08:34 UTC. Refreshes approximately every six hours.</sub>
+<sub>Checked Dec 08, 2026 at 02:17 UTC. Refreshes approximately every six hours.</sub>
 
 ### Technology
 
@@ -37,19 +37,19 @@
 
 ### AI
 
-* [Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation](<https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/>) · TechCrunch · Dec 06, 2026
-* [Attorney General Todd Blanche doesn’t think Nvidia committed any crimes](<https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/>) · TechCrunch · Dec 06, 2026
+* [Instinct and DoorDash team up for agent-led deliveries](<https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/>) · TechCrunch · Dec 07, 2026
+* [Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up](<https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/>) · TechCrunch · Dec 07, 2026
 * [Joint statement from OpenAI and Anthropic on recent advances in cryptography](<https://openai.com/index/joint-statement-recent-advances-cryptography>) · OpenAI · Dec 05, 2026
 
 ### Business and markets
 
-* [China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’](<https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html>) · CNBC · Dec 07, 2026
-* [Trump just signed a law to speed up energy projects. What it means for consumers and businesses](<https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html>) · CNBC · Dec 05, 2026
+* [The Fed's looming interest rate increase is the easy part. What comes next will be harder](<https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html>) · CNBC · Dec 07, 2026
+* [Kalshi wants the Supreme Court to punt on sports prediction markets case](<https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html>) · CNBC · Dec 07, 2026
 
 ### Gaming
 
-* [Co-op card game Arkham Horror is getting a digital edition that 'fully implements the award-winning tabletop game, card for card and ruling for ruling'](<https://www.pcgamer.com/games/card-games/co-op-card-game-arkham-horror-is-getting-a-digital-edition-that-fully-implements-the-award-winning-tabletop-game-card-for-card-and-ruling-for-ruling/>) · PC Gamer · Dec 07, 2026
-* [Bethesda flew an Elder Scrolls fan with cancer out to play an early Sentinel build: 'Every question I asked about what I wanted, was already planned to be in it or in it'](<https://www.pcgamer.com/games/the-elder-scrolls/bethesda-flew-an-elder-scrolls-fan-with-cancer-out-to-play-an-early-sentinel-build-every-question-i-asked-about-what-i-wanted-was-already-planned-to-be-in-it-or-in-it/>) · PC Gamer · Dec 06, 2026
+* [Someone hid an anti-AI message in Rayman Legends Retold: 'You will never reach the same level of love, soul, and passion in your game'](<https://www.pcgamer.com/software/ai/someone-hid-an-anti-ai-message-in-rayman-legends-retold-you-will-never-reach-the-same-level-of-love-soul-and-passion-in-your-game/>) · PC Gamer · Dec 08, 2026
+* [How to get the Buckingham Windsor Drop in GTA 6](<https://www.pcgamer.com/games/grand-theft-auto/gta-6-buckingham-windsor-drop-location/>) · PC Gamer · Dec 07, 2026
 <!-- NEWS:END -->
 
 ## A little perspective
