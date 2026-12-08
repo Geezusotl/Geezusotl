@@ -28,7 +28,7 @@
 ## What I’m following
 
 <!-- NEWS:START -->
-<sub>Checked Dec 08, 2026 at 02:17 UTC. Refreshes approximately every six hours.</sub>
+<sub>Checked Dec 08, 2026 at 18:46 UTC. Refreshes approximately every six hours.</sub>
 
 ### Technology
 
@@ -37,19 +37,19 @@
 
 ### AI
 
-* [Instinct and DoorDash team up for agent-led deliveries](<https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/>) · TechCrunch · Dec 07, 2026
-* [Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up](<https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/>) · TechCrunch · Dec 07, 2026
-* [Joint statement from OpenAI and Anthropic on recent advances in cryptography](<https://openai.com/index/joint-statement-recent-advances-cryptography>) · OpenAI · Dec 05, 2026
+* [Quiver debuts a newsreader that uses AI to organize articles by topic](<https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/>) · TechCrunch · Dec 08, 2026
+* [Canva launches Cora, a new AI assistant, after layoffs and slowing growth](<https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/>) · TechCrunch · Dec 08, 2026
+* [Perplexity builds and secures AI search with Codex and Daybreak](<https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex>) · OpenAI · Dec 08, 2026
 
 ### Business and markets
 
-* [The Fed's looming interest rate increase is the easy part. What comes next will be harder](<https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html>) · CNBC · Dec 07, 2026
-* [Kalshi wants the Supreme Court to punt on sports prediction markets case](<https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html>) · CNBC · Dec 07, 2026
+* [Kalshi wants the Supreme Court to punt on sports prediction markets case](<https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html>) · CNBC · Dec 08, 2026
+* [Kalshi and Wall Street are building sports indexes, claiming that hedging helps manage risk](<https://www.cnbc.com/2026/12/08/sports-indexes-kalshi-cme-nba.html>) · CNBC · Dec 08, 2026
 
 ### Gaming
 
-* [Someone hid an anti-AI message in Rayman Legends Retold: 'You will never reach the same level of love, soul, and passion in your game'](<https://www.pcgamer.com/software/ai/someone-hid-an-anti-ai-message-in-rayman-legends-retold-you-will-never-reach-the-same-level-of-love-soul-and-passion-in-your-game/>) · PC Gamer · Dec 08, 2026
-* [How to get the Buckingham Windsor Drop in GTA 6](<https://www.pcgamer.com/games/grand-theft-auto/gta-6-buckingham-windsor-drop-location/>) · PC Gamer · Dec 07, 2026
+* [Back 4 Blood 2 leaked by SteamDB beta test listing](<https://www.pcgamer.com/games/fps/back-4-blood-2-leaked-by-steamdb-beta-test-listing/>) · PC Gamer · Dec 08, 2026
+* [Valve disables Portal 2's 'Find a Friend' matchmaking, and it sure looks like a newly-discovered Source engine exploit is to blame](<https://www.pcgamer.com/games/puzzle/valve-disables-portal-2s-find-a-friend-matchmaking-and-it-sure-looks-like-a-newly-discovered-source-engine-exploit-is-to-blame/>) · PC Gamer · Dec 08, 2026
 <!-- NEWS:END -->
 
 ## A little perspective
