@@ -28,28 +28,28 @@
 ## What I’m following
 
 <!-- NEWS:START -->
-<sub>Checked Dec 08, 2026 at 18:46 UTC. Refreshes approximately every six hours.</sub>
+<sub>Checked Dec 09, 2026 at 11:41 UTC. Refreshes approximately every six hours.</sub>
 
 ### Technology
 
+* [Microsoft president says AI models converse using "language" humans don't understand](<https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/>) · Ars Technica · Dec 08, 2026
 * [NSA advises immediate transition to quantum-safe crypto. What you should know.](<https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/>) · Ars Technica · Dec 03, 2026
-* [Forget the hyperbole. Here's what Anthropic's encryption paper really means.](<https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/>) · Ars Technica · Dec 01, 2026
 
 ### AI
 
-* [Quiver debuts a newsreader that uses AI to organize articles by topic](<https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/>) · TechCrunch · Dec 08, 2026
-* [Canva launches Cora, a new AI assistant, after layoffs and slowing growth](<https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/>) · TechCrunch · Dec 08, 2026
-* [Perplexity builds and secures AI search with Codex and Daybreak](<https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex>) · OpenAI · Dec 08, 2026
+* [Microsoft calls for AI laws, warning that agents are slipping out of human control](<https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/>) · TechCrunch · Dec 08, 2026
+* [Concept raises $18M to teach AI agents how to be good coworkers](<https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/>) · TechCrunch · Dec 08, 2026
+* [Scaling a coordinated response to critical vulnerabilities](<https://openai.com/index/vulnerability-response-with-ai>) · OpenAI · Dec 08, 2026
 
 ### Business and markets
 
-* [Kalshi wants the Supreme Court to punt on sports prediction markets case](<https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html>) · CNBC · Dec 08, 2026
-* [Kalshi and Wall Street are building sports indexes, claiming that hedging helps manage risk](<https://www.cnbc.com/2026/12/08/sports-indexes-kalshi-cme-nba.html>) · CNBC · Dec 08, 2026
+* [Jamie Dimon, David Solomon to attend White House AI security meeting](<https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html>) · CNBC · Dec 09, 2026
+* [Jensen Huang spotlight hides bigger shift in U.S.-China tech race](<https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html>) · CNBC · Dec 09, 2026
 
 ### Gaming
 
-* [Back 4 Blood 2 leaked by SteamDB beta test listing](<https://www.pcgamer.com/games/fps/back-4-blood-2-leaked-by-steamdb-beta-test-listing/>) · PC Gamer · Dec 08, 2026
-* [Valve disables Portal 2's 'Find a Friend' matchmaking, and it sure looks like a newly-discovered Source engine exploit is to blame](<https://www.pcgamer.com/games/puzzle/valve-disables-portal-2s-find-a-friend-matchmaking-and-it-sure-looks-like-a-newly-discovered-source-engine-exploit-is-to-blame/>) · PC Gamer · Dec 08, 2026
+* [WoW: Forever makes one of its new systems actually worthwhile in its latest hotfix](<https://www.pcgamer.com/games/world-of-warcraft/wow-forever-makes-one-of-its-new-systems-actually-worthwhile-in-its-latest-hotfix/>) · PC Gamer · Dec 09, 2026
+* ['You thought you were just playing Solitaire': Ex-Microsoft engineer Dave Plummer explains how Windows games weren't just for fun but had real purpose](<https://www.pcgamer.com/software/windows/you-thought-you-were-just-playing-solitaire-ex-microsoft-engineer-dave-plummer-explains-how-windows-games-werent-just-for-fun-but-had-real-purpose/>) · PC Gamer · Dec 09, 2026
 <!-- NEWS:END -->
 
 ## A little perspective
