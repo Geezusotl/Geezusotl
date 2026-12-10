@@ -3,81 +3,81 @@
     "AI": {
       "items": [
         {
-          "published": "2026-12-10T02:00:00+00:00",
+          "published": "2026-12-10T21:20:03+00:00",
           "source": "TechCrunch",
-          "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
-          "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/"
+          "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+          "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/"
         },
         {
-          "published": "2026-12-10T00:38:14+00:00",
+          "published": "2026-12-10T21:14:59+00:00",
           "source": "TechCrunch",
-          "title": "Nvidia just issued a slew of new warnings about problems with its business",
-          "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/"
+          "title": "Google engineer resigns over ‘reckless pace of AI development’",
+          "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/"
         },
         {
-          "published": "2026-12-09T18:00:00+00:00",
+          "published": "2026-12-10T15:00:00+00:00",
           "source": "OpenAI",
-          "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-          "url": "https://openai.com/index/violence-interventions-in-chatgpt"
+          "title": "Investing in San Francisco",
+          "url": "https://openai.com/index/investing-in-san-francisco-housing"
         }
       ],
-      "lastSuccess": "2026-12-10T03:20:21.488583+00:00",
+      "lastSuccess": "2026-12-10T23:06:37.638228+00:00",
       "unavailable": false
     },
     "Business and markets": {
       "items": [
         {
-          "published": "2026-12-09T22:31:06+00:00",
+          "published": "2026-12-10T21:12:47+00:00",
           "source": "CNBC",
-          "title": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
-          "url": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html"
+          "title": "Prediction markets whiff on Time ‘Person of the Year’ after Dario Amodei revealed as winner",
+          "url": "https://www.cnbc.com/2026/12/10/time-person-year-dario-amodei-prediction-markets.html"
         },
         {
-          "published": "2026-12-09T22:10:57+00:00",
+          "published": "2026-12-10T15:04:52+00:00",
           "source": "CNBC",
-          "title": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
-          "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html"
+          "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
+          "url": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html"
         }
       ],
-      "lastSuccess": "2026-12-10T03:20:21.488583+00:00",
+      "lastSuccess": "2026-12-10T23:06:37.638228+00:00",
       "unavailable": false
     },
     "Gaming": {
       "items": [
         {
-          "published": "2026-12-10T03:00:00+00:00",
+          "published": "2026-12-10T22:50:38+00:00",
           "source": "PC Gamer",
-          "title": "When does Silksong: Sea of Sorrow release?",
-          "url": "https://www.pcgamer.com/games/action/silksong-sea-of-sorrow-release-date-launch-time/"
+          "title": "The Game Awards 2026 live coverage: Every reveal and announcement as it happens",
+          "url": "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
         },
         {
-          "published": "2026-12-10T02:00:00+00:00",
+          "published": "2026-12-10T21:26:45+00:00",
           "source": "PC Gamer",
-          "title": "The Game Awards premieres live on Thursday, here's exactly when and where to watch and what to expect",
-          "url": "https://www.pcgamer.com/gaming-industry/events-conferences/what-time-is-the-game-awards-2026/"
+          "title": "WoW: Forever's new raid is demolishing players more than Blizzard intended: 'I think it's pretty safe to say the raids were a bit harder than we expected'",
+          "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forevers-new-raid-is-demolishing-players-more-than-blizzard-intended-i-think-its-pretty-safe-to-say-the-raids-were-a-bit-harder-than-we-expected/"
         }
       ],
-      "lastSuccess": "2026-12-10T03:20:21.488583+00:00",
+      "lastSuccess": "2026-12-10T23:06:37.638228+00:00",
       "unavailable": false
     },
     "Technology": {
       "items": [
         {
+          "published": "2026-12-10T21:02:53+00:00",
+          "source": "Ars Technica",
+          "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
+          "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/"
+        },
+        {
           "published": "2026-12-09T19:24:38+00:00",
           "source": "Ars Technica",
           "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
           "url": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/"
-        },
-        {
-          "published": "2026-12-08T19:44:47+00:00",
-          "source": "Ars Technica",
-          "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
-          "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/"
         }
       ],
-      "lastSuccess": "2026-12-10T03:20:21.488583+00:00",
+      "lastSuccess": "2026-12-10T23:06:37.638228+00:00",
       "unavailable": false
     }
   },
-  "lastChecked": "2026-12-10T03:20:21.488583+00:00"
+  "lastChecked": "2026-12-10T23:06:37.638228+00:00"
 }

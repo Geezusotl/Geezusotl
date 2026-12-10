@@ -28,28 +28,28 @@
 ## What I’m following
 
 <!-- NEWS:START -->
-<sub>Checked Dec 10, 2026 at 03:20 UTC. Refreshes approximately every six hours.</sub>
+<sub>Checked Dec 10, 2026 at 23:06 UTC. Refreshes approximately every six hours.</sub>
 
 ### Technology
 
+* [Critical Windows vulnerability is under mass exploitation by a hacker free-for-all](<https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/>) · Ars Technica · Dec 10, 2026
 * [Backblaze customer found a tracking pixel that sent user file names to LinkedIn](<https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/>) · Ars Technica · Dec 09, 2026
-* [Microsoft president says AI models converse using "language" humans don't understand](<https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/>) · Ars Technica · Dec 08, 2026
 
 ### AI
 
-* [Nothing plans to be more than a challenger in AI wearables, says Carl Pei](<https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/>) · TechCrunch · Dec 10, 2026
-* [Nvidia just issued a slew of new warnings about problems with its business](<https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/>) · TechCrunch · Dec 10, 2026
-* [OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm](<https://openai.com/index/violence-interventions-in-chatgpt>) · OpenAI · Dec 09, 2026
+* [Here is Jensen Huang’s plan to stop Nvidia chip diversion](<https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/>) · TechCrunch · Dec 10, 2026
+* [Google engineer resigns over ‘reckless pace of AI development’](<https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/>) · TechCrunch · Dec 10, 2026
+* [Investing in San Francisco](<https://openai.com/index/investing-in-san-francisco-housing>) · OpenAI · Dec 10, 2026
 
 ### Business and markets
 
-* [DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead](<https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html>) · CNBC · Dec 09, 2026
-* [Here are the five key takeaways from the Fed rate decision and Warsh's press conference](<https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html>) · CNBC · Dec 09, 2026
+* [Prediction markets whiff on Time ‘Person of the Year’ after Dario Amodei revealed as winner](<https://www.cnbc.com/2026/12/10/time-person-year-dario-amodei-prediction-markets.html>) · CNBC · Dec 10, 2026
+* [Trump just signed a law to speed up energy projects. What it means for consumers and businesses](<https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html>) · CNBC · Dec 10, 2026
 
 ### Gaming
 
-* [When does Silksong: Sea of Sorrow release?](<https://www.pcgamer.com/games/action/silksong-sea-of-sorrow-release-date-launch-time/>) · PC Gamer · Dec 10, 2026
-* [The Game Awards premieres live on Thursday, here's exactly when and where to watch and what to expect](<https://www.pcgamer.com/gaming-industry/events-conferences/what-time-is-the-game-awards-2026/>) · PC Gamer · Dec 10, 2026
+* [The Game Awards 2026 live coverage: Every reveal and announcement as it happens](<https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/>) · PC Gamer · Dec 10, 2026
+* [WoW: Forever's new raid is demolishing players more than Blizzard intended: 'I think it's pretty safe to say the raids were a bit harder than we expected'](<https://www.pcgamer.com/games/world-of-warcraft/wow-forevers-new-raid-is-demolishing-players-more-than-blizzard-intended-i-think-its-pretty-safe-to-say-the-raids-were-a-bit-harder-than-we-expected/>) · PC Gamer · Dec 10, 2026
 <!-- NEWS:END -->
 
 ## A little perspective
