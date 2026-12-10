@@ -3,81 +3,81 @@
     "AI": {
       "items": [
         {
-          "published": "2026-12-08T23:06:51+00:00",
+          "published": "2026-12-10T02:00:00+00:00",
           "source": "TechCrunch",
-          "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
-          "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/"
+          "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+          "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/"
         },
         {
-          "published": "2026-12-08T20:32:13+00:00",
+          "published": "2026-12-10T00:38:14+00:00",
           "source": "TechCrunch",
-          "title": "Concept raises $18M to teach AI agents how to be good coworkers",
-          "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/"
+          "title": "Nvidia just issued a slew of new warnings about problems with its business",
+          "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/"
         },
         {
-          "published": "2026-12-08T18:00:00+00:00",
+          "published": "2026-12-09T18:00:00+00:00",
           "source": "OpenAI",
-          "title": "Scaling a coordinated response to critical vulnerabilities",
-          "url": "https://openai.com/index/vulnerability-response-with-ai"
+          "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+          "url": "https://openai.com/index/violence-interventions-in-chatgpt"
         }
       ],
-      "lastSuccess": "2026-12-09T11:41:36.084822+00:00",
+      "lastSuccess": "2026-12-10T03:20:21.488583+00:00",
       "unavailable": false
     },
     "Business and markets": {
       "items": [
         {
-          "published": "2026-12-09T08:47:35+00:00",
+          "published": "2026-12-09T22:31:06+00:00",
           "source": "CNBC",
-          "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
-          "url": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html"
+          "title": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
+          "url": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html"
         },
         {
-          "published": "2026-12-09T02:19:47+00:00",
+          "published": "2026-12-09T22:10:57+00:00",
           "source": "CNBC",
-          "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
-          "url": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html"
+          "title": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
+          "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html"
         }
       ],
-      "lastSuccess": "2026-12-09T11:41:36.084822+00:00",
+      "lastSuccess": "2026-12-10T03:20:21.488583+00:00",
       "unavailable": false
     },
     "Gaming": {
       "items": [
         {
-          "published": "2026-12-09T11:28:40+00:00",
+          "published": "2026-12-10T03:00:00+00:00",
           "source": "PC Gamer",
-          "title": "WoW: Forever makes one of its new systems actually worthwhile in its latest hotfix",
-          "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-makes-one-of-its-new-systems-actually-worthwhile-in-its-latest-hotfix/"
+          "title": "When does Silksong: Sea of Sorrow release?",
+          "url": "https://www.pcgamer.com/games/action/silksong-sea-of-sorrow-release-date-launch-time/"
         },
         {
-          "published": "2026-12-09T11:13:59+00:00",
+          "published": "2026-12-10T02:00:00+00:00",
           "source": "PC Gamer",
-          "title": "'You thought you were just playing Solitaire': Ex-Microsoft engineer Dave Plummer explains how Windows games weren't just for fun but had real purpose",
-          "url": "https://www.pcgamer.com/software/windows/you-thought-you-were-just-playing-solitaire-ex-microsoft-engineer-dave-plummer-explains-how-windows-games-werent-just-for-fun-but-had-real-purpose/"
+          "title": "The Game Awards premieres live on Thursday, here's exactly when and where to watch and what to expect",
+          "url": "https://www.pcgamer.com/gaming-industry/events-conferences/what-time-is-the-game-awards-2026/"
         }
       ],
-      "lastSuccess": "2026-12-09T11:41:36.084822+00:00",
+      "lastSuccess": "2026-12-10T03:20:21.488583+00:00",
       "unavailable": false
     },
     "Technology": {
       "items": [
         {
+          "published": "2026-12-09T19:24:38+00:00",
+          "source": "Ars Technica",
+          "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
+          "url": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/"
+        },
+        {
           "published": "2026-12-08T19:44:47+00:00",
           "source": "Ars Technica",
           "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
           "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/"
-        },
-        {
-          "published": "2026-12-03T19:28:02+00:00",
-          "source": "Ars Technica",
-          "title": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
-          "url": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/"
         }
       ],
-      "lastSuccess": "2026-12-09T11:41:36.084822+00:00",
+      "lastSuccess": "2026-12-10T03:20:21.488583+00:00",
       "unavailable": false
     }
   },
-  "lastChecked": "2026-12-09T11:41:36.084822+00:00"
+  "lastChecked": "2026-12-10T03:20:21.488583+00:00"
 }

@@ -28,28 +28,28 @@
 ## What I’m following
 
 <!-- NEWS:START -->
-<sub>Checked Dec 09, 2026 at 11:41 UTC. Refreshes approximately every six hours.</sub>
+<sub>Checked Dec 10, 2026 at 03:20 UTC. Refreshes approximately every six hours.</sub>
 
 ### Technology
 
+* [Backblaze customer found a tracking pixel that sent user file names to LinkedIn](<https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/>) · Ars Technica · Dec 09, 2026
 * [Microsoft president says AI models converse using "language" humans don't understand](<https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/>) · Ars Technica · Dec 08, 2026
-* [NSA advises immediate transition to quantum-safe crypto. What you should know.](<https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/>) · Ars Technica · Dec 03, 2026
 
 ### AI
 
-* [Microsoft calls for AI laws, warning that agents are slipping out of human control](<https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/>) · TechCrunch · Dec 08, 2026
-* [Concept raises $18M to teach AI agents how to be good coworkers](<https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/>) · TechCrunch · Dec 08, 2026
-* [Scaling a coordinated response to critical vulnerabilities](<https://openai.com/index/vulnerability-response-with-ai>) · OpenAI · Dec 08, 2026
+* [Nothing plans to be more than a challenger in AI wearables, says Carl Pei](<https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/>) · TechCrunch · Dec 10, 2026
+* [Nvidia just issued a slew of new warnings about problems with its business](<https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/>) · TechCrunch · Dec 10, 2026
+* [OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm](<https://openai.com/index/violence-interventions-in-chatgpt>) · OpenAI · Dec 09, 2026
 
 ### Business and markets
 
-* [Jamie Dimon, David Solomon to attend White House AI security meeting](<https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html>) · CNBC · Dec 09, 2026
-* [Jensen Huang spotlight hides bigger shift in U.S.-China tech race](<https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html>) · CNBC · Dec 09, 2026
+* [DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead](<https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html>) · CNBC · Dec 09, 2026
+* [Here are the five key takeaways from the Fed rate decision and Warsh's press conference](<https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html>) · CNBC · Dec 09, 2026
 
 ### Gaming
 
-* [WoW: Forever makes one of its new systems actually worthwhile in its latest hotfix](<https://www.pcgamer.com/games/world-of-warcraft/wow-forever-makes-one-of-its-new-systems-actually-worthwhile-in-its-latest-hotfix/>) · PC Gamer · Dec 09, 2026
-* ['You thought you were just playing Solitaire': Ex-Microsoft engineer Dave Plummer explains how Windows games weren't just for fun but had real purpose](<https://www.pcgamer.com/software/windows/you-thought-you-were-just-playing-solitaire-ex-microsoft-engineer-dave-plummer-explains-how-windows-games-werent-just-for-fun-but-had-real-purpose/>) · PC Gamer · Dec 09, 2026
+* [When does Silksong: Sea of Sorrow release?](<https://www.pcgamer.com/games/action/silksong-sea-of-sorrow-release-date-launch-time/>) · PC Gamer · Dec 10, 2026
+* [The Game Awards premieres live on Thursday, here's exactly when and where to watch and what to expect](<https://www.pcgamer.com/gaming-industry/events-conferences/what-time-is-the-game-awards-2026/>) · PC Gamer · Dec 10, 2026
 <!-- NEWS:END -->
 
 ## A little perspective
