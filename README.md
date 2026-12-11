@@ -28,7 +28,7 @@
 ## What I’m following
 
 <!-- NEWS:START -->
-<sub>Checked Dec 10, 2026 at 23:06 UTC. Refreshes approximately every six hours.</sub>
+<sub>Checked Dec 11, 2026 at 15:23 UTC. Refreshes approximately every six hours.</sub>
 
 ### Technology
 
@@ -37,19 +37,19 @@
 
 ### AI
 
-* [Here is Jensen Huang’s plan to stop Nvidia chip diversion](<https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/>) · TechCrunch · Dec 10, 2026
-* [Google engineer resigns over ‘reckless pace of AI development’](<https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/>) · TechCrunch · Dec 10, 2026
+* [AI agent Instinct rolls out its own app ahead of WhatsApp removal](<https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/>) · TechCrunch · Dec 11, 2026
+* [Nvidia’s stock gives back its Huang bump entirely](<https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/>) · TechCrunch · Dec 11, 2026
 * [Investing in San Francisco](<https://openai.com/index/investing-in-san-francisco-housing>) · OpenAI · Dec 10, 2026
 
 ### Business and markets
 
+* [Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap](<https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html>) · CNBC · Dec 11, 2026
 * [Prediction markets whiff on Time ‘Person of the Year’ after Dario Amodei revealed as winner](<https://www.cnbc.com/2026/12/10/time-person-year-dario-amodei-prediction-markets.html>) · CNBC · Dec 10, 2026
-* [Trump just signed a law to speed up energy projects. What it means for consumers and businesses](<https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html>) · CNBC · Dec 10, 2026
 
 ### Gaming
 
-* [The Game Awards 2026 live coverage: Every reveal and announcement as it happens](<https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/>) · PC Gamer · Dec 10, 2026
-* [WoW: Forever's new raid is demolishing players more than Blizzard intended: 'I think it's pretty safe to say the raids were a bit harder than we expected'](<https://www.pcgamer.com/games/world-of-warcraft/wow-forevers-new-raid-is-demolishing-players-more-than-blizzard-intended-i-think-its-pretty-safe-to-say-the-raids-were-a-bit-harder-than-we-expected/>) · PC Gamer · Dec 10, 2026
+* [Behold, $300 off the competitive FPS gamer's completely overkill dream, a 1,000 Hz gaming monitor we rated highly](<https://www.pcgamer.com/hardware/gaming-monitors/behold-usd300-off-the-competitive-fps-gamers-completely-overkill-dream-a-1-000-hz-gaming-monitor-we-rated-highly/>) · PC Gamer · Dec 11, 2026
+* [That's five weeks of DDR5 spot price drops, people, is the memory crisis coming to an end? I wish it were so…](<https://www.pcgamer.com/hardware/memory/thats-five-weeks-of-ddr5-spot-price-drops-people-is-the-memory-crisis-coming-to-an-end-i-wish-it-were-so/>) · PC Gamer · Dec 11, 2026
 <!-- NEWS:END -->
 
 ## A little perspective

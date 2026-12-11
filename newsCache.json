@@ -3,16 +3,16 @@
     "AI": {
       "items": [
         {
-          "published": "2026-12-10T21:20:03+00:00",
+          "published": "2026-12-11T07:41:20+00:00",
           "source": "TechCrunch",
-          "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
-          "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/"
+          "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+          "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/"
         },
         {
-          "published": "2026-12-10T21:14:59+00:00",
+          "published": "2026-12-11T00:55:42+00:00",
           "source": "TechCrunch",
-          "title": "Google engineer resigns over ‘reckless pace of AI development’",
-          "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/"
+          "title": "Nvidia’s stock gives back its Huang bump entirely",
+          "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/"
         },
         {
           "published": "2026-12-10T15:00:00+00:00",
@@ -21,43 +21,43 @@
           "url": "https://openai.com/index/investing-in-san-francisco-housing"
         }
       ],
-      "lastSuccess": "2026-12-10T23:06:37.638228+00:00",
+      "lastSuccess": "2026-12-11T15:23:39.732764+00:00",
       "unavailable": false
     },
     "Business and markets": {
       "items": [
         {
+          "published": "2026-12-11T01:35:49+00:00",
+          "source": "CNBC",
+          "title": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
+          "url": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html"
+        },
+        {
           "published": "2026-12-10T21:12:47+00:00",
           "source": "CNBC",
           "title": "Prediction markets whiff on Time ‘Person of the Year’ after Dario Amodei revealed as winner",
           "url": "https://www.cnbc.com/2026/12/10/time-person-year-dario-amodei-prediction-markets.html"
-        },
-        {
-          "published": "2026-12-10T15:04:52+00:00",
-          "source": "CNBC",
-          "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
-          "url": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html"
         }
       ],
-      "lastSuccess": "2026-12-10T23:06:37.638228+00:00",
+      "lastSuccess": "2026-12-11T15:23:39.732764+00:00",
       "unavailable": false
     },
     "Gaming": {
       "items": [
         {
-          "published": "2026-12-10T22:50:38+00:00",
+          "published": "2026-12-11T15:16:25+00:00",
           "source": "PC Gamer",
-          "title": "The Game Awards 2026 live coverage: Every reveal and announcement as it happens",
-          "url": "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+          "title": "Behold, $300 off the competitive FPS gamer's completely overkill dream, a 1,000 Hz gaming monitor we rated highly",
+          "url": "https://www.pcgamer.com/hardware/gaming-monitors/behold-usd300-off-the-competitive-fps-gamers-completely-overkill-dream-a-1-000-hz-gaming-monitor-we-rated-highly/"
         },
         {
-          "published": "2026-12-10T21:26:45+00:00",
+          "published": "2026-12-11T14:19:27+00:00",
           "source": "PC Gamer",
-          "title": "WoW: Forever's new raid is demolishing players more than Blizzard intended: 'I think it's pretty safe to say the raids were a bit harder than we expected'",
-          "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forevers-new-raid-is-demolishing-players-more-than-blizzard-intended-i-think-its-pretty-safe-to-say-the-raids-were-a-bit-harder-than-we-expected/"
+          "title": "That's five weeks of DDR5 spot price drops, people, is the memory crisis coming to an end? I wish it were so…",
+          "url": "https://www.pcgamer.com/hardware/memory/thats-five-weeks-of-ddr5-spot-price-drops-people-is-the-memory-crisis-coming-to-an-end-i-wish-it-were-so/"
         }
       ],
-      "lastSuccess": "2026-12-10T23:06:37.638228+00:00",
+      "lastSuccess": "2026-12-11T15:23:39.732764+00:00",
       "unavailable": false
     },
     "Technology": {
@@ -75,9 +75,9 @@
           "url": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/"
         }
       ],
-      "lastSuccess": "2026-12-10T23:06:37.638228+00:00",
+      "lastSuccess": "2026-12-11T15:23:39.732764+00:00",
       "unavailable": false
     }
   },
-  "lastChecked": "2026-12-10T23:06:37.638228+00:00"
+  "lastChecked": "2026-12-11T15:23:39.732764+00:00"
 }
