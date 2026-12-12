@@ -28,28 +28,28 @@
 ## What I’m following
 
 <!-- NEWS:START -->
-<sub>Checked Dec 11, 2026 at 15:23 UTC. Refreshes approximately every six hours.</sub>
+<sub>Checked Dec 12, 2026 at 09:45 UTC. Refreshes approximately every six hours.</sub>
 
 ### Technology
 
+* [VMware now requires “entitlement-verified logins” to access support articles](<https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/>) · Ars Technica · Dec 11, 2026
 * [Critical Windows vulnerability is under mass exploitation by a hacker free-for-all](<https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/>) · Ars Technica · Dec 10, 2026
-* [Backblaze customer found a tracking pixel that sent user file names to LinkedIn](<https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/>) · Ars Technica · Dec 09, 2026
 
 ### AI
 
+* [Introducing GPT‑6.3 Astra](<https://openai.com/index/introducing-gpt-6-3-astra>) · OpenAI · Dec 11, 2026
+* [Sex, drugs, and security clearances: The trouble with nationalizing AI](<https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/>) · TechCrunch · Dec 11, 2026
 * [AI agent Instinct rolls out its own app ahead of WhatsApp removal](<https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/>) · TechCrunch · Dec 11, 2026
-* [Nvidia’s stock gives back its Huang bump entirely](<https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/>) · TechCrunch · Dec 11, 2026
-* [Investing in San Francisco](<https://openai.com/index/investing-in-san-francisco-housing>) · OpenAI · Dec 10, 2026
 
 ### Business and markets
 
+* [Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes](<https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html>) · CNBC · Dec 11, 2026
 * [Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap](<https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html>) · CNBC · Dec 11, 2026
-* [Prediction markets whiff on Time ‘Person of the Year’ after Dario Amodei revealed as winner](<https://www.cnbc.com/2026/12/10/time-person-year-dario-amodei-prediction-markets.html>) · CNBC · Dec 10, 2026
 
 ### Gaming
 
-* [Behold, $300 off the competitive FPS gamer's completely overkill dream, a 1,000 Hz gaming monitor we rated highly](<https://www.pcgamer.com/hardware/gaming-monitors/behold-usd300-off-the-competitive-fps-gamers-completely-overkill-dream-a-1-000-hz-gaming-monitor-we-rated-highly/>) · PC Gamer · Dec 11, 2026
-* [That's five weeks of DDR5 spot price drops, people, is the memory crisis coming to an end? I wish it were so…](<https://www.pcgamer.com/hardware/memory/thats-five-weeks-of-ddr5-spot-price-drops-people-is-the-memory-crisis-coming-to-an-end-i-wish-it-were-so/>) · PC Gamer · Dec 11, 2026
+* [The BioShock remake will 'fully realize' Rapture in a way the original game never could: 'There were so many places where we scaled back our ambitions ... now, we can bring that vision fully to life'](<https://www.pcgamer.com/games/fps/the-bioshock-remake-will-fully-realize-rapture-in-a-way-the-original-game-never-could-there-were-so-many-places-where-we-scaled-back-our-ambitions-now-we-can-bring-that-vision-fully-to-life/>) · PC Gamer · Dec 11, 2026
+* [Sea of Sorrow sends Silksong back up the Steam charts with over 250,000 concurrent patch day players](<https://www.pcgamer.com/games/action/sea-of-sorrow-sends-silksong-back-up-the-steam-charts-with-over-250-000-concurrent-patch-day-players/>) · PC Gamer · Dec 11, 2026
 <!-- NEWS:END -->
 
 ## A little perspective

@@ -3,81 +3,81 @@
     "AI": {
       "items": [
         {
+          "published": "2026-12-11T19:00:00+00:00",
+          "source": "OpenAI",
+          "title": "Introducing GPT‑6.3 Astra",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+        },
+        {
+          "published": "2026-12-11T16:05:06+00:00",
+          "source": "TechCrunch",
+          "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+          "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/"
+        },
+        {
           "published": "2026-12-11T07:41:20+00:00",
           "source": "TechCrunch",
           "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
           "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/"
-        },
-        {
-          "published": "2026-12-11T00:55:42+00:00",
-          "source": "TechCrunch",
-          "title": "Nvidia’s stock gives back its Huang bump entirely",
-          "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/"
-        },
-        {
-          "published": "2026-12-10T15:00:00+00:00",
-          "source": "OpenAI",
-          "title": "Investing in San Francisco",
-          "url": "https://openai.com/index/investing-in-san-francisco-housing"
         }
       ],
-      "lastSuccess": "2026-12-11T15:23:39.732764+00:00",
+      "lastSuccess": "2026-12-12T09:45:06.477766+00:00",
       "unavailable": false
     },
     "Business and markets": {
       "items": [
         {
+          "published": "2026-12-11T19:52:02+00:00",
+          "source": "CNBC",
+          "title": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
+          "url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html"
+        },
+        {
           "published": "2026-12-11T01:35:49+00:00",
           "source": "CNBC",
           "title": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
           "url": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html"
-        },
-        {
-          "published": "2026-12-10T21:12:47+00:00",
-          "source": "CNBC",
-          "title": "Prediction markets whiff on Time ‘Person of the Year’ after Dario Amodei revealed as winner",
-          "url": "https://www.cnbc.com/2026/12/10/time-person-year-dario-amodei-prediction-markets.html"
         }
       ],
-      "lastSuccess": "2026-12-11T15:23:39.732764+00:00",
+      "lastSuccess": "2026-12-12T09:45:06.477766+00:00",
       "unavailable": false
     },
     "Gaming": {
       "items": [
         {
-          "published": "2026-12-11T15:16:25+00:00",
+          "published": "2026-12-11T22:48:52+00:00",
           "source": "PC Gamer",
-          "title": "Behold, $300 off the competitive FPS gamer's completely overkill dream, a 1,000 Hz gaming monitor we rated highly",
-          "url": "https://www.pcgamer.com/hardware/gaming-monitors/behold-usd300-off-the-competitive-fps-gamers-completely-overkill-dream-a-1-000-hz-gaming-monitor-we-rated-highly/"
+          "title": "The BioShock remake will 'fully realize' Rapture in a way the original game never could: 'There were so many places where we scaled back our ambitions ... now, we can bring that vision fully to life'",
+          "url": "https://www.pcgamer.com/games/fps/the-bioshock-remake-will-fully-realize-rapture-in-a-way-the-original-game-never-could-there-were-so-many-places-where-we-scaled-back-our-ambitions-now-we-can-bring-that-vision-fully-to-life/"
         },
         {
-          "published": "2026-12-11T14:19:27+00:00",
+          "published": "2026-12-11T20:56:18+00:00",
           "source": "PC Gamer",
-          "title": "That's five weeks of DDR5 spot price drops, people, is the memory crisis coming to an end? I wish it were so…",
-          "url": "https://www.pcgamer.com/hardware/memory/thats-five-weeks-of-ddr5-spot-price-drops-people-is-the-memory-crisis-coming-to-an-end-i-wish-it-were-so/"
+          "title": "Sea of Sorrow sends Silksong back up the Steam charts with over 250,000 concurrent patch day players",
+          "url": "https://www.pcgamer.com/games/action/sea-of-sorrow-sends-silksong-back-up-the-steam-charts-with-over-250-000-concurrent-patch-day-players/"
         }
       ],
-      "lastSuccess": "2026-12-11T15:23:39.732764+00:00",
+      "lastSuccess": "2026-12-12T09:45:06.477766+00:00",
       "unavailable": false
     },
     "Technology": {
       "items": [
         {
+          "published": "2026-12-11T21:21:37+00:00",
+          "source": "Ars Technica",
+          "title": "VMware now requires “entitlement-verified logins” to access support articles",
+          "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/"
+        },
+        {
           "published": "2026-12-10T21:02:53+00:00",
           "source": "Ars Technica",
           "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
           "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/"
-        },
-        {
-          "published": "2026-12-09T19:24:38+00:00",
-          "source": "Ars Technica",
-          "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
-          "url": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/"
         }
       ],
-      "lastSuccess": "2026-12-11T15:23:39.732764+00:00",
+      "lastSuccess": "2026-12-12T09:45:06.477766+00:00",
       "unavailable": false
     }
   },
-  "lastChecked": "2026-12-11T15:23:39.732764+00:00"
+  "lastChecked": "2026-12-12T09:45:06.477766+00:00"
 }
