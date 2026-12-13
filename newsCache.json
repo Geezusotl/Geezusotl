@@ -3,16 +3,16 @@
     "AI": {
       "items": [
         {
-          "published": "2026-12-12T18:00:00+00:00",
+          "published": "2026-12-13T19:33:17+00:00",
           "source": "TechCrunch",
-          "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-          "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
+          "title": "Claude users’ biggest request is AI safety",
+          "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
         },
         {
-          "published": "2026-12-12T17:27:55+00:00",
+          "published": "2026-12-13T16:00:00+00:00",
           "source": "TechCrunch",
-          "title": "OpenAI reportedly sees major revenue slowdown",
-          "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+          "title": "There’s more to the AI viking slop that’s circulating the internet",
+          "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/"
         },
         {
           "published": "2026-12-11T19:00:00+00:00",
@@ -21,7 +21,7 @@
           "url": "https://openai.com/index/introducing-gpt-6-3-astra"
         }
       ],
-      "lastSuccess": "2026-12-13T04:40:41.266001+00:00",
+      "lastSuccess": "2026-12-13T21:56:11.203783+00:00",
       "unavailable": false
     },
     "Business and markets": {
@@ -39,25 +39,25 @@
           "url": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html"
         }
       ],
-      "lastSuccess": "2026-12-13T04:40:41.266001+00:00",
+      "lastSuccess": "2026-12-13T21:56:11.203783+00:00",
       "unavailable": false
     },
     "Gaming": {
       "items": [
         {
-          "published": "2026-12-13T04:00:56+00:00",
+          "published": "2026-12-13T19:31:40+00:00",
           "source": "PC Gamer",
-          "title": "Sega wants you to vote on which games will be brought 'back into the spotlight' in the 'Sega Universe'",
-          "url": "https://www.pcgamer.com/gaming-industry/sega-wants-you-to-vote-on-which-games-will-be-brought-back-into-the-spotlight-in-the-sega-universe/"
+          "title": "Was Doom really 3D or was it '2.5D'? The creators of the most influential FPS ever discuss their bold promise to create 'the biggest PC breakthrough ever'",
+          "url": "https://www.pcgamer.com/games/fps/was-doom-really-3d-or-was-it-2-5d-the-creators-of-the-most-influential-fps-ever-discuss-their-bold-promise-to-create-the-biggest-pc-breakthrough-ever/"
         },
         {
-          "published": "2026-12-13T01:41:30+00:00",
+          "published": "2026-12-13T18:41:21+00:00",
           "source": "PC Gamer",
-          "title": "The Witcher 4's narrative director says, 'The books are our Bible'",
-          "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-narrative-director-says-the-books-are-our-bible/"
+          "title": "If you're having trouble navigating Thief Remastered, one modder already has a great QoL compass mod",
+          "url": "https://www.pcgamer.com/games/sim/if-youre-having-trouble-navigating-thief-remastered-one-modder-already-has-a-great-qol-compass-mod/"
         }
       ],
-      "lastSuccess": "2026-12-13T04:40:41.266001+00:00",
+      "lastSuccess": "2026-12-13T21:56:11.203783+00:00",
       "unavailable": false
     },
     "Technology": {
@@ -75,9 +75,9 @@
           "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/"
         }
       ],
-      "lastSuccess": "2026-12-13T04:40:41.266001+00:00",
+      "lastSuccess": "2026-12-13T21:56:11.203783+00:00",
       "unavailable": false
     }
   },
-  "lastChecked": "2026-12-13T04:40:41.266001+00:00"
+  "lastChecked": "2026-12-13T21:56:11.203783+00:00"
 }

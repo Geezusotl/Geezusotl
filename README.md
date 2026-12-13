@@ -28,7 +28,7 @@
 ## What I’m following
 
 <!-- NEWS:START -->
-<sub>Checked Dec 13, 2026 at 04:40 UTC. Refreshes approximately every six hours.</sub>
+<sub>Checked Dec 13, 2026 at 21:56 UTC. Refreshes approximately every six hours.</sub>
 
 ### Technology
 
@@ -37,8 +37,8 @@
 
 ### AI
 
-* [Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers](<https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/>) · TechCrunch · Dec 12, 2026
-* [OpenAI reportedly sees major revenue slowdown](<https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/>) · TechCrunch · Dec 12, 2026
+* [Claude users’ biggest request is AI safety](<https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/>) · TechCrunch · Dec 13, 2026
+* [There’s more to the AI viking slop that’s circulating the internet](<https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/>) · TechCrunch · Dec 13, 2026
 * [Introducing GPT‑6.3 Astra](<https://openai.com/index/introducing-gpt-6-3-astra>) · OpenAI · Dec 11, 2026
 
 ### Business and markets
@@ -48,8 +48,8 @@
 
 ### Gaming
 
-* [Sega wants you to vote on which games will be brought 'back into the spotlight' in the 'Sega Universe'](<https://www.pcgamer.com/gaming-industry/sega-wants-you-to-vote-on-which-games-will-be-brought-back-into-the-spotlight-in-the-sega-universe/>) · PC Gamer · Dec 13, 2026
-* [The Witcher 4's narrative director says, 'The books are our Bible'](<https://www.pcgamer.com/games/the-witcher/the-witcher-4s-narrative-director-says-the-books-are-our-bible/>) · PC Gamer · Dec 13, 2026
+* [Was Doom really 3D or was it '2.5D'? The creators of the most influential FPS ever discuss their bold promise to create 'the biggest PC breakthrough ever'](<https://www.pcgamer.com/games/fps/was-doom-really-3d-or-was-it-2-5d-the-creators-of-the-most-influential-fps-ever-discuss-their-bold-promise-to-create-the-biggest-pc-breakthrough-ever/>) · PC Gamer · Dec 13, 2026
+* [If you're having trouble navigating Thief Remastered, one modder already has a great QoL compass mod](<https://www.pcgamer.com/games/sim/if-youre-having-trouble-navigating-thief-remastered-one-modder-already-has-a-great-qol-compass-mod/>) · PC Gamer · Dec 13, 2026
 <!-- NEWS:END -->
 
 ## A little perspective
