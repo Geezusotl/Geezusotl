@@ -28,7 +28,7 @@
 ## What I’m following
 
 <!-- NEWS:START -->
-<sub>Checked Dec 12, 2026 at 09:45 UTC. Refreshes approximately every six hours.</sub>
+<sub>Checked Dec 13, 2026 at 04:40 UTC. Refreshes approximately every six hours.</sub>
 
 ### Technology
 
@@ -37,19 +37,19 @@
 
 ### AI
 
+* [Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers](<https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/>) · TechCrunch · Dec 12, 2026
+* [OpenAI reportedly sees major revenue slowdown](<https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/>) · TechCrunch · Dec 12, 2026
 * [Introducing GPT‑6.3 Astra](<https://openai.com/index/introducing-gpt-6-3-astra>) · OpenAI · Dec 11, 2026
-* [Sex, drugs, and security clearances: The trouble with nationalizing AI](<https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/>) · TechCrunch · Dec 11, 2026
-* [AI agent Instinct rolls out its own app ahead of WhatsApp removal](<https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/>) · TechCrunch · Dec 11, 2026
 
 ### Business and markets
 
-* [Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes](<https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html>) · CNBC · Dec 11, 2026
-* [Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap](<https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html>) · CNBC · Dec 11, 2026
+* ['Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb](<https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html>) · CNBC · Dec 12, 2026
+* ['Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility](<https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html>) · CNBC · Dec 12, 2026
 
 ### Gaming
 
-* [The BioShock remake will 'fully realize' Rapture in a way the original game never could: 'There were so many places where we scaled back our ambitions ... now, we can bring that vision fully to life'](<https://www.pcgamer.com/games/fps/the-bioshock-remake-will-fully-realize-rapture-in-a-way-the-original-game-never-could-there-were-so-many-places-where-we-scaled-back-our-ambitions-now-we-can-bring-that-vision-fully-to-life/>) · PC Gamer · Dec 11, 2026
-* [Sea of Sorrow sends Silksong back up the Steam charts with over 250,000 concurrent patch day players](<https://www.pcgamer.com/games/action/sea-of-sorrow-sends-silksong-back-up-the-steam-charts-with-over-250-000-concurrent-patch-day-players/>) · PC Gamer · Dec 11, 2026
+* [Sega wants you to vote on which games will be brought 'back into the spotlight' in the 'Sega Universe'](<https://www.pcgamer.com/gaming-industry/sega-wants-you-to-vote-on-which-games-will-be-brought-back-into-the-spotlight-in-the-sega-universe/>) · PC Gamer · Dec 13, 2026
+* [The Witcher 4's narrative director says, 'The books are our Bible'](<https://www.pcgamer.com/games/the-witcher/the-witcher-4s-narrative-director-says-the-books-are-our-bible/>) · PC Gamer · Dec 13, 2026
 <!-- NEWS:END -->
 
 ## A little perspective

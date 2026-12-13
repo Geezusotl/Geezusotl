@@ -3,61 +3,61 @@
     "AI": {
       "items": [
         {
+          "published": "2026-12-12T18:00:00+00:00",
+          "source": "TechCrunch",
+          "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+          "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
+        },
+        {
+          "published": "2026-12-12T17:27:55+00:00",
+          "source": "TechCrunch",
+          "title": "OpenAI reportedly sees major revenue slowdown",
+          "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+        },
+        {
           "published": "2026-12-11T19:00:00+00:00",
           "source": "OpenAI",
           "title": "Introducing GPT‑6.3 Astra",
           "url": "https://openai.com/index/introducing-gpt-6-3-astra"
-        },
-        {
-          "published": "2026-12-11T16:05:06+00:00",
-          "source": "TechCrunch",
-          "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-          "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/"
-        },
-        {
-          "published": "2026-12-11T07:41:20+00:00",
-          "source": "TechCrunch",
-          "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-          "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/"
         }
       ],
-      "lastSuccess": "2026-12-12T09:45:06.477766+00:00",
+      "lastSuccess": "2026-12-13T04:40:41.266001+00:00",
       "unavailable": false
     },
     "Business and markets": {
       "items": [
         {
-          "published": "2026-12-11T19:52:02+00:00",
+          "published": "2026-12-12T18:00:01+00:00",
           "source": "CNBC",
-          "title": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
-          "url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html"
+          "title": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
+          "url": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html"
         },
         {
-          "published": "2026-12-11T01:35:49+00:00",
+          "published": "2026-12-12T16:00:01+00:00",
           "source": "CNBC",
-          "title": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
-          "url": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html"
+          "title": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
+          "url": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html"
         }
       ],
-      "lastSuccess": "2026-12-12T09:45:06.477766+00:00",
+      "lastSuccess": "2026-12-13T04:40:41.266001+00:00",
       "unavailable": false
     },
     "Gaming": {
       "items": [
         {
-          "published": "2026-12-11T22:48:52+00:00",
+          "published": "2026-12-13T04:00:56+00:00",
           "source": "PC Gamer",
-          "title": "The BioShock remake will 'fully realize' Rapture in a way the original game never could: 'There were so many places where we scaled back our ambitions ... now, we can bring that vision fully to life'",
-          "url": "https://www.pcgamer.com/games/fps/the-bioshock-remake-will-fully-realize-rapture-in-a-way-the-original-game-never-could-there-were-so-many-places-where-we-scaled-back-our-ambitions-now-we-can-bring-that-vision-fully-to-life/"
+          "title": "Sega wants you to vote on which games will be brought 'back into the spotlight' in the 'Sega Universe'",
+          "url": "https://www.pcgamer.com/gaming-industry/sega-wants-you-to-vote-on-which-games-will-be-brought-back-into-the-spotlight-in-the-sega-universe/"
         },
         {
-          "published": "2026-12-11T20:56:18+00:00",
+          "published": "2026-12-13T01:41:30+00:00",
           "source": "PC Gamer",
-          "title": "Sea of Sorrow sends Silksong back up the Steam charts with over 250,000 concurrent patch day players",
-          "url": "https://www.pcgamer.com/games/action/sea-of-sorrow-sends-silksong-back-up-the-steam-charts-with-over-250-000-concurrent-patch-day-players/"
+          "title": "The Witcher 4's narrative director says, 'The books are our Bible'",
+          "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-narrative-director-says-the-books-are-our-bible/"
         }
       ],
-      "lastSuccess": "2026-12-12T09:45:06.477766+00:00",
+      "lastSuccess": "2026-12-13T04:40:41.266001+00:00",
       "unavailable": false
     },
     "Technology": {
@@ -75,9 +75,9 @@
           "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/"
         }
       ],
-      "lastSuccess": "2026-12-12T09:45:06.477766+00:00",
+      "lastSuccess": "2026-12-13T04:40:41.266001+00:00",
       "unavailable": false
     }
   },
-  "lastChecked": "2026-12-12T09:45:06.477766+00:00"
+  "lastChecked": "2026-12-13T04:40:41.266001+00:00"
 }
