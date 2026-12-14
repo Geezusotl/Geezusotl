@@ -28,7 +28,7 @@
 ## What I’m following
 
 <!-- NEWS:START -->
-<sub>Checked Dec 13, 2026 at 21:56 UTC. Refreshes approximately every six hours.</sub>
+<sub>Checked Dec 14, 2026 at 14:30 UTC. Refreshes approximately every six hours.</sub>
 
 ### Technology
 
@@ -43,13 +43,13 @@
 
 ### Business and markets
 
-* ['Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb](<https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html>) · CNBC · Dec 12, 2026
-* ['Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility](<https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html>) · CNBC · Dec 12, 2026
+* [AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&amp;A chief says](<https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html>) · CNBC · Dec 14, 2026
+* [St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation](<https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html>) · CNBC · Dec 14, 2026
 
 ### Gaming
 
-* [Was Doom really 3D or was it '2.5D'? The creators of the most influential FPS ever discuss their bold promise to create 'the biggest PC breakthrough ever'](<https://www.pcgamer.com/games/fps/was-doom-really-3d-or-was-it-2-5d-the-creators-of-the-most-influential-fps-ever-discuss-their-bold-promise-to-create-the-biggest-pc-breakthrough-ever/>) · PC Gamer · Dec 13, 2026
-* [If you're having trouble navigating Thief Remastered, one modder already has a great QoL compass mod](<https://www.pcgamer.com/games/sim/if-youre-having-trouble-navigating-thief-remastered-one-modder-already-has-a-great-qol-compass-mod/>) · PC Gamer · Dec 13, 2026
+* [Ciri's actor for The Witcher 4 says she's been 'battling with my own imposter syndrome' but that 'it ties in quite well with Ciri's path to becoming a Witcher'](<https://www.pcgamer.com/games/the-witcher/ciris-actor-for-the-witcher-4-says-shes-been-battling-with-my-own-imposter-syndrome-but-that-it-ties-in-quite-well-with-ciris-path-to-becoming-a-witcher/>) · PC Gamer · Dec 14, 2026
+* [The KOTOR Remake won't be word-for-word retelling the original: 'It's the same characters, it's the same story, but some things are a little bit different'](<https://www.pcgamer.com/games/rpg/the-kotor-remake-wont-be-word-for-word-retelling-the-original-its-the-same-characters-its-the-same-story-but-some-things-are-a-little-bit-different/>) · PC Gamer · Dec 14, 2026
 <!-- NEWS:END -->
 
 ## A little perspective
