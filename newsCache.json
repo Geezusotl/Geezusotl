@@ -3,81 +3,81 @@
     "AI": {
       "items": [
         {
-          "published": "2026-12-13T19:33:17+00:00",
+          "published": "2026-12-15T12:41:58+00:00",
           "source": "TechCrunch",
-          "title": "Claude users’ biggest request is AI safety",
-          "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
+          "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+          "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/"
         },
         {
-          "published": "2026-12-13T16:00:00+00:00",
+          "published": "2026-12-15T00:46:47+00:00",
           "source": "TechCrunch",
-          "title": "There’s more to the AI viking slop that’s circulating the internet",
-          "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/"
+          "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
+          "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/"
         },
         {
-          "published": "2026-12-11T19:00:00+00:00",
+          "published": "2026-12-14T20:00:00+00:00",
           "source": "OpenAI",
-          "title": "Introducing GPT‑6.3 Astra",
-          "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+          "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+          "url": "https://openai.com/index/norad-tracks-santa-2026"
         }
       ],
-      "lastSuccess": "2026-12-14T14:30:47.649383+00:00",
+      "lastSuccess": "2026-12-15T14:10:06.964635+00:00",
       "unavailable": false
     },
     "Business and markets": {
       "items": [
         {
-          "published": "2026-12-14T14:15:01+00:00",
+          "published": "2026-12-15T03:30:00+00:00",
           "source": "CNBC",
-          "title": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says",
-          "url": "https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html"
+          "title": "China's economy shows continued weakness in November as key economic indicators disappoint",
+          "url": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html"
         },
         {
-          "published": "2026-12-14T14:00:44+00:00",
+          "published": "2026-12-15T00:06:26+00:00",
           "source": "CNBC",
-          "title": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
-          "url": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html"
+          "title": "Coalition of 24 states seek to halt federal regulator’s prediction market rule",
+          "url": "https://www.cnbc.com/2026/12/14/24-states-challenge-cftcs-prediction-market-rule.html"
         }
       ],
-      "lastSuccess": "2026-12-14T14:30:47.649383+00:00",
+      "lastSuccess": "2026-12-15T14:10:06.964635+00:00",
       "unavailable": false
     },
     "Gaming": {
       "items": [
         {
-          "published": "2026-12-14T14:21:26+00:00",
+          "published": "2026-12-15T13:57:31+00:00",
           "source": "PC Gamer",
-          "title": "Ciri's actor for The Witcher 4 says she's been 'battling with my own imposter syndrome' but that 'it ties in quite well with Ciri's path to becoming a Witcher'",
-          "url": "https://www.pcgamer.com/games/the-witcher/ciris-actor-for-the-witcher-4-says-shes-been-battling-with-my-own-imposter-syndrome-but-that-it-ties-in-quite-well-with-ciris-path-to-becoming-a-witcher/"
+          "title": "Saros actor Rahul Kohli isn't looking for another videogame role after toxic fans have put him off the industry: 'I don't like the community'",
+          "url": "https://www.pcgamer.com/gaming-industry/saros-actor-rahul-kohli-isnt-looking-for-another-videogame-role-after-toxic-fans-have-put-him-off-the-industry-i-dont-like-the-community/"
         },
         {
-          "published": "2026-12-14T14:00:00+00:00",
+          "published": "2026-12-15T12:51:24+00:00",
           "source": "PC Gamer",
-          "title": "The KOTOR Remake won't be word-for-word retelling the original: 'It's the same characters, it's the same story, but some things are a little bit different'",
-          "url": "https://www.pcgamer.com/games/rpg/the-kotor-remake-wont-be-word-for-word-retelling-the-original-its-the-same-characters-its-the-same-story-but-some-things-are-a-little-bit-different/"
+          "title": "Spyro: A Realm Beyond was made in 2 years without generative AI: 'We move like a speedboat'",
+          "url": "https://www.pcgamer.com/games/action/spyro-a-realm-beyond-was-made-in-2-years-without-generative-ai-we-move-like-a-speedboat/"
         }
       ],
-      "lastSuccess": "2026-12-14T14:30:47.649383+00:00",
+      "lastSuccess": "2026-12-15T14:10:06.964635+00:00",
       "unavailable": false
     },
     "Technology": {
       "items": [
         {
+          "published": "2026-12-14T21:38:06+00:00",
+          "source": "Ars Technica",
+          "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
+          "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/"
+        },
+        {
           "published": "2026-12-11T21:21:37+00:00",
           "source": "Ars Technica",
           "title": "VMware now requires “entitlement-verified logins” to access support articles",
           "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/"
-        },
-        {
-          "published": "2026-12-10T21:02:53+00:00",
-          "source": "Ars Technica",
-          "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
-          "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/"
         }
       ],
-      "lastSuccess": "2026-12-14T14:30:47.649383+00:00",
+      "lastSuccess": "2026-12-15T14:10:06.964635+00:00",
       "unavailable": false
     }
   },
-  "lastChecked": "2026-12-14T14:30:47.649383+00:00"
+  "lastChecked": "2026-12-15T14:10:06.964635+00:00"
 }

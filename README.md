@@ -28,28 +28,28 @@
 ## What I’m following
 
 <!-- NEWS:START -->
-<sub>Checked Dec 14, 2026 at 14:30 UTC. Refreshes approximately every six hours.</sub>
+<sub>Checked Dec 15, 2026 at 14:10 UTC. Refreshes approximately every six hours.</sub>
 
 ### Technology
 
+* [One of the most critical Windows vulnerabilities ever keeps getting hammered](<https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/>) · Ars Technica · Dec 14, 2026
 * [VMware now requires “entitlement-verified logins” to access support articles](<https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/>) · Ars Technica · Dec 11, 2026
-* [Critical Windows vulnerability is under mass exploitation by a hacker free-for-all](<https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/>) · Ars Technica · Dec 10, 2026
 
 ### AI
 
-* [Claude users’ biggest request is AI safety](<https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/>) · TechCrunch · Dec 13, 2026
-* [There’s more to the AI viking slop that’s circulating the internet](<https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/>) · TechCrunch · Dec 13, 2026
-* [Introducing GPT‑6.3 Astra](<https://openai.com/index/introducing-gpt-6-3-astra>) · OpenAI · Dec 11, 2026
+* [UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct](<https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/>) · TechCrunch · Dec 15, 2026
+* [Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out](<https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/>) · TechCrunch · Dec 15, 2026
+* [OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”](<https://openai.com/index/norad-tracks-santa-2026>) · OpenAI · Dec 14, 2026
 
 ### Business and markets
 
-* [AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&amp;A chief says](<https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html>) · CNBC · Dec 14, 2026
-* [St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation](<https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html>) · CNBC · Dec 14, 2026
+* [China's economy shows continued weakness in November as key economic indicators disappoint](<https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html>) · CNBC · Dec 15, 2026
+* [Coalition of 24 states seek to halt federal regulator’s prediction market rule](<https://www.cnbc.com/2026/12/14/24-states-challenge-cftcs-prediction-market-rule.html>) · CNBC · Dec 15, 2026
 
 ### Gaming
 
-* [Ciri's actor for The Witcher 4 says she's been 'battling with my own imposter syndrome' but that 'it ties in quite well with Ciri's path to becoming a Witcher'](<https://www.pcgamer.com/games/the-witcher/ciris-actor-for-the-witcher-4-says-shes-been-battling-with-my-own-imposter-syndrome-but-that-it-ties-in-quite-well-with-ciris-path-to-becoming-a-witcher/>) · PC Gamer · Dec 14, 2026
-* [The KOTOR Remake won't be word-for-word retelling the original: 'It's the same characters, it's the same story, but some things are a little bit different'](<https://www.pcgamer.com/games/rpg/the-kotor-remake-wont-be-word-for-word-retelling-the-original-its-the-same-characters-its-the-same-story-but-some-things-are-a-little-bit-different/>) · PC Gamer · Dec 14, 2026
+* [Saros actor Rahul Kohli isn't looking for another videogame role after toxic fans have put him off the industry: 'I don't like the community'](<https://www.pcgamer.com/gaming-industry/saros-actor-rahul-kohli-isnt-looking-for-another-videogame-role-after-toxic-fans-have-put-him-off-the-industry-i-dont-like-the-community/>) · PC Gamer · Dec 15, 2026
+* [Spyro: A Realm Beyond was made in 2 years without generative AI: 'We move like a speedboat'](<https://www.pcgamer.com/games/action/spyro-a-realm-beyond-was-made-in-2-years-without-generative-ai-we-move-like-a-speedboat/>) · PC Gamer · Dec 15, 2026
 <!-- NEWS:END -->
 
 ## A little perspective
