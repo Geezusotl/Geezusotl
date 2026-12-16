@@ -28,7 +28,7 @@
 ## What I’m following
 
 <!-- NEWS:START -->
-<sub>Checked Dec 16, 2026 at 08:41 UTC. Refreshes approximately every six hours.</sub>
+<sub>Checked Dec 16, 2026 at 21:13 UTC. Refreshes approximately every six hours.</sub>
 
 ### Technology
 
@@ -37,19 +37,19 @@
 
 ### AI
 
-* [Allstate finally admits massive tech outage was caused by AI-driven cyberattacks](<https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/>) · TechCrunch · Dec 15, 2026
-* [Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation](<https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/>) · TechCrunch · Dec 15, 2026
-* [The judgement bubble](<https://openai.com/index/the-judgement-bubble>) · OpenAI · Dec 15, 2026
+* [State AGs say they don’t need new laws to rein in frontier AI](<https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/>) · TechCrunch · Dec 16, 2026
+* [Muse arrives on Meta AI glasses in the US](<https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/>) · TechCrunch · Dec 16, 2026
+* [How Deutsche Telekom turns conversation into connection](<https://openai.com/business/customer-stories/deutsche-telekom-iaw>) · OpenAI · Dec 16, 2026
 
 ### Business and markets
 
-* [New York Fed President Williams points to more rate hikes, cites AI's impact](<https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html>) · CNBC · Dec 15, 2026
-* [Prediction markets see a lower likelihood of the S&amp;P 500 ending the year in positive territory](<https://www.cnbc.com/2026/12/15/prediction-markets-sp-500-year-end-performance.html>) · CNBC · Dec 15, 2026
+* [Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken](<https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html>) · CNBC · Dec 16, 2026
+* [Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry](<https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html>) · CNBC · Dec 16, 2026
 
 ### Gaming
 
-* [Steam Replay returns to shame us with the number of hours we spent in idle and incremental games](<https://www.pcgamer.com/software/platforms/steam-replay-returns-to-shame-us-with-the-number-of-hours-we-spent-in-idle-and-incremental-games/>) · PC Gamer · Dec 15, 2026
-* ['We seriously considered shutting the company down': 1047 Games founders lay out what went wrong with Splitgate 2, that 'Make FPS Great Again' hat, and where they go from here](<https://www.pcgamer.com/games/fps/we-seriously-considered-shutting-the-company-down-1047-games-founders-lay-out-what-went-wrong-with-splitgate-2-that-make-fps-great-again-hat-and-where-they-go-from-here/>) · PC Gamer · Dec 15, 2026
+* [After 92 hours of grinding, Path of Exile 2 player sacrifices level 100 character to become the first martyr of its 1.0 release](<https://www.pcgamer.com/games/rpg/after-92-hours-of-grinding-path-of-exile-2-player-sacrifices-level-100-character-to-become-the-first-martyr-of-its-1-0-release/>) · PC Gamer · Dec 16, 2026
+* [Marathon is getting a free 'Starter Edition' in early 2027](<https://www.pcgamer.com/games/fps/marathon-is-getting-a-free-starter-edition-in-early-2027/>) · PC Gamer · Dec 16, 2026
 <!-- NEWS:END -->
 
 ## A little perspective
