@@ -3,61 +3,61 @@
     "AI": {
       "items": [
         {
-          "published": "2026-12-15T12:41:58+00:00",
+          "published": "2026-12-15T23:48:41+00:00",
           "source": "TechCrunch",
-          "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
-          "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/"
+          "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+          "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/"
         },
         {
-          "published": "2026-12-15T00:46:47+00:00",
+          "published": "2026-12-15T23:35:00+00:00",
           "source": "TechCrunch",
-          "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
-          "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/"
+          "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+          "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/"
         },
         {
-          "published": "2026-12-14T20:00:00+00:00",
+          "published": "2026-12-15T18:00:00+00:00",
           "source": "OpenAI",
-          "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-          "url": "https://openai.com/index/norad-tracks-santa-2026"
+          "title": "The judgement bubble",
+          "url": "https://openai.com/index/the-judgement-bubble"
         }
       ],
-      "lastSuccess": "2026-12-15T14:10:06.964635+00:00",
+      "lastSuccess": "2026-12-16T08:41:57.389978+00:00",
       "unavailable": false
     },
     "Business and markets": {
       "items": [
         {
-          "published": "2026-12-15T03:30:00+00:00",
+          "published": "2026-12-15T20:34:26+00:00",
           "source": "CNBC",
-          "title": "China's economy shows continued weakness in November as key economic indicators disappoint",
-          "url": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html"
+          "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
+          "url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html"
         },
         {
-          "published": "2026-12-15T00:06:26+00:00",
+          "published": "2026-12-15T19:25:23+00:00",
           "source": "CNBC",
-          "title": "Coalition of 24 states seek to halt federal regulator’s prediction market rule",
-          "url": "https://www.cnbc.com/2026/12/14/24-states-challenge-cftcs-prediction-market-rule.html"
+          "title": "Prediction markets see a lower likelihood of the S&P 500 ending the year in positive territory",
+          "url": "https://www.cnbc.com/2026/12/15/prediction-markets-sp-500-year-end-performance.html"
         }
       ],
-      "lastSuccess": "2026-12-15T14:10:06.964635+00:00",
+      "lastSuccess": "2026-12-16T08:41:57.389978+00:00",
       "unavailable": false
     },
     "Gaming": {
       "items": [
         {
-          "published": "2026-12-15T13:57:31+00:00",
+          "published": "2026-12-15T23:32:02+00:00",
           "source": "PC Gamer",
-          "title": "Saros actor Rahul Kohli isn't looking for another videogame role after toxic fans have put him off the industry: 'I don't like the community'",
-          "url": "https://www.pcgamer.com/gaming-industry/saros-actor-rahul-kohli-isnt-looking-for-another-videogame-role-after-toxic-fans-have-put-him-off-the-industry-i-dont-like-the-community/"
+          "title": "Steam Replay returns to shame us with the number of hours we spent in idle and incremental games",
+          "url": "https://www.pcgamer.com/software/platforms/steam-replay-returns-to-shame-us-with-the-number-of-hours-we-spent-in-idle-and-incremental-games/"
         },
         {
-          "published": "2026-12-15T12:51:24+00:00",
+          "published": "2026-12-15T22:25:04+00:00",
           "source": "PC Gamer",
-          "title": "Spyro: A Realm Beyond was made in 2 years without generative AI: 'We move like a speedboat'",
-          "url": "https://www.pcgamer.com/games/action/spyro-a-realm-beyond-was-made-in-2-years-without-generative-ai-we-move-like-a-speedboat/"
+          "title": "'We seriously considered shutting the company down': 1047 Games founders lay out what went wrong with Splitgate 2, that 'Make FPS Great Again' hat, and where they go from here",
+          "url": "https://www.pcgamer.com/games/fps/we-seriously-considered-shutting-the-company-down-1047-games-founders-lay-out-what-went-wrong-with-splitgate-2-that-make-fps-great-again-hat-and-where-they-go-from-here/"
         }
       ],
-      "lastSuccess": "2026-12-15T14:10:06.964635+00:00",
+      "lastSuccess": "2026-12-16T08:41:57.389978+00:00",
       "unavailable": false
     },
     "Technology": {
@@ -75,9 +75,9 @@
           "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/"
         }
       ],
-      "lastSuccess": "2026-12-15T14:10:06.964635+00:00",
+      "lastSuccess": "2026-12-16T08:41:57.389978+00:00",
       "unavailable": false
     }
   },
-  "lastChecked": "2026-12-15T14:10:06.964635+00:00"
+  "lastChecked": "2026-12-16T08:41:57.389978+00:00"
 }

@@ -28,7 +28,7 @@
 ## What I’m following
 
 <!-- NEWS:START -->
-<sub>Checked Dec 15, 2026 at 14:10 UTC. Refreshes approximately every six hours.</sub>
+<sub>Checked Dec 16, 2026 at 08:41 UTC. Refreshes approximately every six hours.</sub>
 
 ### Technology
 
@@ -37,19 +37,19 @@
 
 ### AI
 
-* [UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct](<https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/>) · TechCrunch · Dec 15, 2026
-* [Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out](<https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/>) · TechCrunch · Dec 15, 2026
-* [OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”](<https://openai.com/index/norad-tracks-santa-2026>) · OpenAI · Dec 14, 2026
+* [Allstate finally admits massive tech outage was caused by AI-driven cyberattacks](<https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/>) · TechCrunch · Dec 15, 2026
+* [Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation](<https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/>) · TechCrunch · Dec 15, 2026
+* [The judgement bubble](<https://openai.com/index/the-judgement-bubble>) · OpenAI · Dec 15, 2026
 
 ### Business and markets
 
-* [China's economy shows continued weakness in November as key economic indicators disappoint](<https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html>) · CNBC · Dec 15, 2026
-* [Coalition of 24 states seek to halt federal regulator’s prediction market rule](<https://www.cnbc.com/2026/12/14/24-states-challenge-cftcs-prediction-market-rule.html>) · CNBC · Dec 15, 2026
+* [New York Fed President Williams points to more rate hikes, cites AI's impact](<https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html>) · CNBC · Dec 15, 2026
+* [Prediction markets see a lower likelihood of the S&amp;P 500 ending the year in positive territory](<https://www.cnbc.com/2026/12/15/prediction-markets-sp-500-year-end-performance.html>) · CNBC · Dec 15, 2026
 
 ### Gaming
 
-* [Saros actor Rahul Kohli isn't looking for another videogame role after toxic fans have put him off the industry: 'I don't like the community'](<https://www.pcgamer.com/gaming-industry/saros-actor-rahul-kohli-isnt-looking-for-another-videogame-role-after-toxic-fans-have-put-him-off-the-industry-i-dont-like-the-community/>) · PC Gamer · Dec 15, 2026
-* [Spyro: A Realm Beyond was made in 2 years without generative AI: 'We move like a speedboat'](<https://www.pcgamer.com/games/action/spyro-a-realm-beyond-was-made-in-2-years-without-generative-ai-we-move-like-a-speedboat/>) · PC Gamer · Dec 15, 2026
+* [Steam Replay returns to shame us with the number of hours we spent in idle and incremental games](<https://www.pcgamer.com/software/platforms/steam-replay-returns-to-shame-us-with-the-number-of-hours-we-spent-in-idle-and-incremental-games/>) · PC Gamer · Dec 15, 2026
+* ['We seriously considered shutting the company down': 1047 Games founders lay out what went wrong with Splitgate 2, that 'Make FPS Great Again' hat, and where they go from here](<https://www.pcgamer.com/games/fps/we-seriously-considered-shutting-the-company-down-1047-games-founders-lay-out-what-went-wrong-with-splitgate-2-that-make-fps-great-again-hat-and-where-they-go-from-here/>) · PC Gamer · Dec 15, 2026
 <!-- NEWS:END -->
 
 ## A little perspective
