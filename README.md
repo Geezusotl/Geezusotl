@@ -28,7 +28,7 @@
 ## What I’m following
 
 <!-- NEWS:START -->
-<sub>Checked Dec 17, 2026 at 06:07 UTC. Refreshes approximately every six hours.</sub>
+<sub>Checked Dec 17, 2026 at 13:27 UTC. Refreshes approximately every six hours.</sub>
 
 ### Technology
 
@@ -39,17 +39,17 @@
 
 * [How Higgsfield built a fast-growing business around AI video](<https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/>) · TechCrunch · Dec 17, 2026
 * [Meta’s Muse can now make images and videos, so brace for holiday AI slop](<https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/>) · TechCrunch · Dec 17, 2026
-* [How Deutsche Telekom turns conversation into connection](<https://openai.com/business/customer-stories/deutsche-telekom-iaw>) · OpenAI · Dec 16, 2026
+* [PerfectTed is making AI everyone’s advantage](<https://openai.com/business/customer-stories/perfectted>) · OpenAI · Dec 17, 2026
 
 ### Business and markets
 
+* [Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why](<https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html>) · CNBC · Dec 17, 2026
 * [Small businesses are betting against their own losses. Here’s how it could pay off](<https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html>) · CNBC · Dec 17, 2026
-* [Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken](<https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html>) · CNBC · Dec 16, 2026
 
 ### Gaming
 
-* [Everything we know about Exodus, the space RPG from former Mass Effect devs](<https://www.pcgamer.com/games/rpg/exodus-guide/>) · PC Gamer · Dec 17, 2026
-* [WoW: Forever sleuth discovers 'Dwarf lips' hidden in elf hair texture, horrifying everyone](<https://www.pcgamer.com/games/world-of-warcraft/wow-forever-sleuth-discovers-dwarf-lips-hidden-in-elf-hair-texture-horrifying-everyone/>) · PC Gamer · Dec 16, 2026
+* [It’s not just you, some Windows updates are getting to 99% and failing this month](<https://www.pcgamer.com/software/windows/its-not-just-you-some-windows-updates-are-getting-to-99-percent-and-failing-this-month/>) · PC Gamer · Dec 17, 2026
+* [Hinterland just released the first gameplay footage of The Long Dark 2, and building a fire looks so complicated that I'm definitely going to freeze to death](<https://www.pcgamer.com/games/survival-crafting/hinterland-just-released-the-first-gameplay-footage-of-the-long-dark-2-and-building-a-fire-looks-so-complicated-that-im-definitely-going-to-freeze-to-death/>) · PC Gamer · Dec 17, 2026
 <!-- NEWS:END -->
 
 ## A little perspective
