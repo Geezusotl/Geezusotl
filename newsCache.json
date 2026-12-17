@@ -3,61 +3,61 @@
     "AI": {
       "items": [
         {
-          "published": "2026-12-17T04:53:24+00:00",
+          "published": "2026-12-17T20:52:29+00:00",
           "source": "TechCrunch",
-          "title": "How Higgsfield built a fast-growing business around AI video",
-          "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/"
+          "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+          "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/"
         },
         {
-          "published": "2026-12-17T01:09:22+00:00",
+          "published": "2026-12-17T18:29:37+00:00",
           "source": "TechCrunch",
-          "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-          "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/"
+          "title": "Mistral takes aim at China’s open AI dominance with two new models",
+          "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
         },
         {
-          "published": "2026-12-17T00:00:00+00:00",
+          "published": "2026-12-17T17:00:00+00:00",
           "source": "OpenAI",
-          "title": "PerfectTed is making AI everyone’s advantage",
-          "url": "https://openai.com/business/customer-stories/perfectted"
+          "title": "Global post-election report",
+          "url": "https://openai.com/index/global-post-election-report"
         }
       ],
-      "lastSuccess": "2026-12-17T13:27:50.218695+00:00",
+      "lastSuccess": "2026-12-17T22:15:00.802114+00:00",
       "unavailable": false
     },
     "Business and markets": {
       "items": [
         {
-          "published": "2026-12-17T12:00:01+00:00",
+          "published": "2026-12-17T19:40:59+00:00",
           "source": "CNBC",
-          "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
-          "url": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html"
+          "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
+          "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html"
         },
         {
-          "published": "2026-12-17T05:07:40+00:00",
+          "published": "2026-12-17T14:30:01+00:00",
           "source": "CNBC",
-          "title": "Small businesses are betting against their own losses. Here’s how it could pay off",
-          "url": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html"
+          "title": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
+          "url": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html"
         }
       ],
-      "lastSuccess": "2026-12-17T13:27:50.218695+00:00",
+      "lastSuccess": "2026-12-17T22:15:00.802114+00:00",
       "unavailable": false
     },
     "Gaming": {
       "items": [
         {
-          "published": "2026-12-17T12:43:33+00:00",
+          "published": "2026-12-17T21:04:26+00:00",
           "source": "PC Gamer",
-          "title": "It’s not just you, some Windows updates are getting to 99% and failing this month",
-          "url": "https://www.pcgamer.com/software/windows/its-not-just-you-some-windows-updates-are-getting-to-99-percent-and-failing-this-month/"
+          "title": "Paradox employees told to embrace AI or else: 'Be ready to show where AI is part of your work and to explain where it is not'",
+          "url": "https://www.pcgamer.com/software/ai/paradox-employees-told-to-embrace-ai-or-else-be-ready-to-show-where-ai-is-part-of-your-work-and-to-explain-where-it-is-not/"
         },
         {
-          "published": "2026-12-17T12:41:30+00:00",
+          "published": "2026-12-17T21:02:52+00:00",
           "source": "PC Gamer",
-          "title": "Hinterland just released the first gameplay footage of The Long Dark 2, and building a fire looks so complicated that I'm definitely going to freeze to death",
-          "url": "https://www.pcgamer.com/games/survival-crafting/hinterland-just-released-the-first-gameplay-footage-of-the-long-dark-2-and-building-a-fire-looks-so-complicated-that-im-definitely-going-to-freeze-to-death/"
+          "title": "'This is going to be a bloodbath': WoW: Forever's upcoming permadeath mode has players worried Blizzard is dropping it too early",
+          "url": "https://www.pcgamer.com/games/world-of-warcraft/this-is-going-to-be-a-bloodbath-wow-forevers-upcoming-permadeath-mode-has-players-worried-blizzard-is-dropping-it-too-early/"
         }
       ],
-      "lastSuccess": "2026-12-17T13:27:50.218695+00:00",
+      "lastSuccess": "2026-12-17T22:15:00.802114+00:00",
       "unavailable": false
     },
     "Technology": {
@@ -75,9 +75,9 @@
           "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/"
         }
       ],
-      "lastSuccess": "2026-12-17T13:27:50.218695+00:00",
+      "lastSuccess": "2026-12-17T22:15:00.802114+00:00",
       "unavailable": false
     }
   },
-  "lastChecked": "2026-12-17T13:27:50.218695+00:00"
+  "lastChecked": "2026-12-17T22:15:00.802114+00:00"
 }

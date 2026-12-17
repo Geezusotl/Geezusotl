@@ -28,7 +28,7 @@
 ## What I’m following
 
 <!-- NEWS:START -->
-<sub>Checked Dec 17, 2026 at 13:27 UTC. Refreshes approximately every six hours.</sub>
+<sub>Checked Dec 17, 2026 at 22:15 UTC. Refreshes approximately every six hours.</sub>
 
 ### Technology
 
@@ -37,19 +37,19 @@
 
 ### AI
 
-* [How Higgsfield built a fast-growing business around AI video](<https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/>) · TechCrunch · Dec 17, 2026
-* [Meta’s Muse can now make images and videos, so brace for holiday AI slop](<https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/>) · TechCrunch · Dec 17, 2026
-* [PerfectTed is making AI everyone’s advantage](<https://openai.com/business/customer-stories/perfectted>) · OpenAI · Dec 17, 2026
+* [Lutnick stands by embattled Nvidia CEO Jensen Huang](<https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/>) · TechCrunch · Dec 17, 2026
+* [Mistral takes aim at China’s open AI dominance with two new models](<https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/>) · TechCrunch · Dec 17, 2026
+* [Global post-election report](<https://openai.com/index/global-post-election-report>) · OpenAI · Dec 17, 2026
 
 ### Business and markets
 
-* [Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why](<https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html>) · CNBC · Dec 17, 2026
-* [Small businesses are betting against their own losses. Here’s how it could pay off](<https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html>) · CNBC · Dec 17, 2026
+* [Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat](<https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html>) · CNBC · Dec 17, 2026
+* [JPMorgan's bankers for the ultra rich are getting a small army of AI agents](<https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html>) · CNBC · Dec 17, 2026
 
 ### Gaming
 
-* [It’s not just you, some Windows updates are getting to 99% and failing this month](<https://www.pcgamer.com/software/windows/its-not-just-you-some-windows-updates-are-getting-to-99-percent-and-failing-this-month/>) · PC Gamer · Dec 17, 2026
-* [Hinterland just released the first gameplay footage of The Long Dark 2, and building a fire looks so complicated that I'm definitely going to freeze to death](<https://www.pcgamer.com/games/survival-crafting/hinterland-just-released-the-first-gameplay-footage-of-the-long-dark-2-and-building-a-fire-looks-so-complicated-that-im-definitely-going-to-freeze-to-death/>) · PC Gamer · Dec 17, 2026
+* [Paradox employees told to embrace AI or else: 'Be ready to show where AI is part of your work and to explain where it is not'](<https://www.pcgamer.com/software/ai/paradox-employees-told-to-embrace-ai-or-else-be-ready-to-show-where-ai-is-part-of-your-work-and-to-explain-where-it-is-not/>) · PC Gamer · Dec 17, 2026
+* ['This is going to be a bloodbath': WoW: Forever's upcoming permadeath mode has players worried Blizzard is dropping it too early](<https://www.pcgamer.com/games/world-of-warcraft/this-is-going-to-be-a-bloodbath-wow-forevers-upcoming-permadeath-mode-has-players-worried-blizzard-is-dropping-it-too-early/>) · PC Gamer · Dec 17, 2026
 <!-- NEWS:END -->
 
 ## A little perspective
