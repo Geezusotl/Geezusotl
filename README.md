@@ -28,7 +28,7 @@
 ## What I’m following
 
 <!-- NEWS:START -->
-<sub>Checked Dec 16, 2026 at 21:13 UTC. Refreshes approximately every six hours.</sub>
+<sub>Checked Dec 17, 2026 at 06:07 UTC. Refreshes approximately every six hours.</sub>
 
 ### Technology
 
@@ -37,19 +37,19 @@
 
 ### AI
 
-* [State AGs say they don’t need new laws to rein in frontier AI](<https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/>) · TechCrunch · Dec 16, 2026
-* [Muse arrives on Meta AI glasses in the US](<https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/>) · TechCrunch · Dec 16, 2026
+* [How Higgsfield built a fast-growing business around AI video](<https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/>) · TechCrunch · Dec 17, 2026
+* [Meta’s Muse can now make images and videos, so brace for holiday AI slop](<https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/>) · TechCrunch · Dec 17, 2026
 * [How Deutsche Telekom turns conversation into connection](<https://openai.com/business/customer-stories/deutsche-telekom-iaw>) · OpenAI · Dec 16, 2026
 
 ### Business and markets
 
+* [Small businesses are betting against their own losses. Here’s how it could pay off](<https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html>) · CNBC · Dec 17, 2026
 * [Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken](<https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html>) · CNBC · Dec 16, 2026
-* [Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry](<https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html>) · CNBC · Dec 16, 2026
 
 ### Gaming
 
-* [After 92 hours of grinding, Path of Exile 2 player sacrifices level 100 character to become the first martyr of its 1.0 release](<https://www.pcgamer.com/games/rpg/after-92-hours-of-grinding-path-of-exile-2-player-sacrifices-level-100-character-to-become-the-first-martyr-of-its-1-0-release/>) · PC Gamer · Dec 16, 2026
-* [Marathon is getting a free 'Starter Edition' in early 2027](<https://www.pcgamer.com/games/fps/marathon-is-getting-a-free-starter-edition-in-early-2027/>) · PC Gamer · Dec 16, 2026
+* [Everything we know about Exodus, the space RPG from former Mass Effect devs](<https://www.pcgamer.com/games/rpg/exodus-guide/>) · PC Gamer · Dec 17, 2026
+* [WoW: Forever sleuth discovers 'Dwarf lips' hidden in elf hair texture, horrifying everyone](<https://www.pcgamer.com/games/world-of-warcraft/wow-forever-sleuth-discovers-dwarf-lips-hidden-in-elf-hair-texture-horrifying-everyone/>) · PC Gamer · Dec 16, 2026
 <!-- NEWS:END -->
 
 ## A little perspective

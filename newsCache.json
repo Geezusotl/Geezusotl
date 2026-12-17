@@ -3,16 +3,16 @@
     "AI": {
       "items": [
         {
-          "published": "2026-12-16T20:48:54+00:00",
+          "published": "2026-12-17T04:53:24+00:00",
           "source": "TechCrunch",
-          "title": "State AGs say they don’t need new laws to rein in frontier AI",
-          "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/"
+          "title": "How Higgsfield built a fast-growing business around AI video",
+          "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/"
         },
         {
-          "published": "2026-12-16T20:38:07+00:00",
+          "published": "2026-12-17T01:09:22+00:00",
           "source": "TechCrunch",
-          "title": "Muse arrives on Meta AI glasses in the US",
-          "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/"
+          "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+          "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/"
         },
         {
           "published": "2026-12-16T00:00:00+00:00",
@@ -21,43 +21,43 @@
           "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
         }
       ],
-      "lastSuccess": "2026-12-16T21:13:49.818380+00:00",
+      "lastSuccess": "2026-12-17T06:07:29.556133+00:00",
       "unavailable": false
     },
     "Business and markets": {
       "items": [
         {
-          "published": "2026-12-16T20:13:36+00:00",
+          "published": "2026-12-17T05:07:40+00:00",
+          "source": "CNBC",
+          "title": "Small businesses are betting against their own losses. Here’s how it could pay off",
+          "url": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html"
+        },
+        {
+          "published": "2026-12-16T23:48:39+00:00",
           "source": "CNBC",
           "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
           "url": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html"
-        },
-        {
-          "published": "2026-12-16T19:37:50+00:00",
-          "source": "CNBC",
-          "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
-          "url": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html"
         }
       ],
-      "lastSuccess": "2026-12-16T21:13:49.818380+00:00",
+      "lastSuccess": "2026-12-17T06:07:29.556133+00:00",
       "unavailable": false
     },
     "Gaming": {
       "items": [
         {
-          "published": "2026-12-16T21:05:07+00:00",
+          "published": "2026-12-17T01:59:34+00:00",
           "source": "PC Gamer",
-          "title": "After 92 hours of grinding, Path of Exile 2 player sacrifices level 100 character to become the first martyr of its 1.0 release",
-          "url": "https://www.pcgamer.com/games/rpg/after-92-hours-of-grinding-path-of-exile-2-player-sacrifices-level-100-character-to-become-the-first-martyr-of-its-1-0-release/"
+          "title": "Everything we know about Exodus, the space RPG from former Mass Effect devs",
+          "url": "https://www.pcgamer.com/games/rpg/exodus-guide/"
         },
         {
-          "published": "2026-12-16T20:25:45+00:00",
+          "published": "2026-12-16T22:36:48+00:00",
           "source": "PC Gamer",
-          "title": "Marathon is getting a free 'Starter Edition' in early 2027",
-          "url": "https://www.pcgamer.com/games/fps/marathon-is-getting-a-free-starter-edition-in-early-2027/"
+          "title": "WoW: Forever sleuth discovers 'Dwarf lips' hidden in elf hair texture, horrifying everyone",
+          "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-sleuth-discovers-dwarf-lips-hidden-in-elf-hair-texture-horrifying-everyone/"
         }
       ],
-      "lastSuccess": "2026-12-16T21:13:49.818380+00:00",
+      "lastSuccess": "2026-12-17T06:07:29.556133+00:00",
       "unavailable": false
     },
     "Technology": {
@@ -75,9 +75,9 @@
           "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/"
         }
       ],
-      "lastSuccess": "2026-12-16T21:13:49.818380+00:00",
+      "lastSuccess": "2026-12-17T06:07:29.556133+00:00",
       "unavailable": false
     }
   },
-  "lastChecked": "2026-12-16T21:13:49.818380+00:00"
+  "lastChecked": "2026-12-17T06:07:29.556133+00:00"
 }
