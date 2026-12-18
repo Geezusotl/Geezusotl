@@ -28,7 +28,7 @@
 ## What I’m following
 
 <!-- NEWS:START -->
-<sub>Checked Dec 18, 2026 at 05:37 UTC. Refreshes approximately every six hours.</sub>
+<sub>Checked Dec 18, 2026 at 13:00 UTC. Refreshes approximately every six hours.</sub>
 
 ### Technology
 
@@ -37,7 +37,7 @@
 
 ### AI
 
-* [Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it](<https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/>) · TechCrunch · Dec 18, 2026
+* [Thinking Machines launches its real-time AI model in limited preview](<https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/>) · TechCrunch · Dec 18, 2026
 * [Lutnick stands by embattled Nvidia CEO Jensen Huang](<https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/>) · TechCrunch · Dec 17, 2026
 * [Global post-election report](<https://openai.com/index/global-post-election-report>) · OpenAI · Dec 17, 2026
 
@@ -48,8 +48,8 @@
 
 ### Gaming
 
-* [6 underappreciated games to buy in the Steam Winter Sale](<https://www.pcgamer.com/games/6-underappreciated-games-to-buy-in-the-steam-winter-sale/>) · PC Gamer · Dec 18, 2026
-* [Paradox employees told to embrace AI or else: 'Be ready to show where AI is part of your work and to explain where it is not'](<https://www.pcgamer.com/software/ai/paradox-employees-told-to-embrace-ai-or-else-be-ready-to-show-where-ai-is-part-of-your-work-and-to-explain-where-it-is-not/>) · PC Gamer · Dec 17, 2026
+* [Destiny 2 restoration projects cease development after meeting with Bungie to discuss the game's future: 'This is something we have chosen to do out of our own volition'](<https://www.pcgamer.com/games/fps/destiny-2-restoration-projects-cease-development-after-meeting-with-bungie-to-discuss-the-games-future-this-is-something-we-have-chosen-to-do-out-of-our-own-volition/>) · PC Gamer · Dec 18, 2026
+* [Holy crap, that Intel chip is mostly cache now. I guess someone finally told them we like AMD's X3D processors](<https://www.pcgamer.com/hardware/processors/holy-crap-that-intel-chip-is-mostly-cache-now-i-guess-someone-finally-told-them-we-like-amds-x3d-processors/>) · PC Gamer · Dec 18, 2026
 <!-- NEWS:END -->
 
 ## A little perspective

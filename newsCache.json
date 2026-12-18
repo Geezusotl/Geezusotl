@@ -5,7 +5,7 @@
         {
           "published": "2026-12-18T01:32:25+00:00",
           "source": "TechCrunch",
-          "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+          "title": "Thinking Machines launches its real-time AI model in limited preview",
           "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
         },
         {
@@ -21,7 +21,7 @@
           "url": "https://openai.com/index/global-post-election-report"
         }
       ],
-      "lastSuccess": "2026-12-18T05:37:41.533457+00:00",
+      "lastSuccess": "2026-12-18T13:00:07.238818+00:00",
       "unavailable": false
     },
     "Business and markets": {
@@ -39,25 +39,25 @@
           "url": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html"
         }
       ],
-      "lastSuccess": "2026-12-18T05:37:41.533457+00:00",
+      "lastSuccess": "2026-12-18T13:00:07.238818+00:00",
       "unavailable": false
     },
     "Gaming": {
       "items": [
         {
-          "published": "2026-12-18T00:27:20+00:00",
+          "published": "2026-12-18T12:39:00+00:00",
           "source": "PC Gamer",
-          "title": "6 underappreciated games to buy in the Steam Winter Sale",
-          "url": "https://www.pcgamer.com/games/6-underappreciated-games-to-buy-in-the-steam-winter-sale/"
+          "title": "Destiny 2 restoration projects cease development after meeting with Bungie to discuss the game's future: 'This is something we have chosen to do out of our own volition'",
+          "url": "https://www.pcgamer.com/games/fps/destiny-2-restoration-projects-cease-development-after-meeting-with-bungie-to-discuss-the-games-future-this-is-something-we-have-chosen-to-do-out-of-our-own-volition/"
         },
         {
-          "published": "2026-12-17T21:04:26+00:00",
+          "published": "2026-12-18T11:45:34+00:00",
           "source": "PC Gamer",
-          "title": "Paradox employees told to embrace AI or else: 'Be ready to show where AI is part of your work and to explain where it is not'",
-          "url": "https://www.pcgamer.com/software/ai/paradox-employees-told-to-embrace-ai-or-else-be-ready-to-show-where-ai-is-part-of-your-work-and-to-explain-where-it-is-not/"
+          "title": "Holy crap, that Intel chip is mostly cache now. I guess someone finally told them we like AMD's X3D processors",
+          "url": "https://www.pcgamer.com/hardware/processors/holy-crap-that-intel-chip-is-mostly-cache-now-i-guess-someone-finally-told-them-we-like-amds-x3d-processors/"
         }
       ],
-      "lastSuccess": "2026-12-18T05:37:41.533457+00:00",
+      "lastSuccess": "2026-12-18T13:00:07.238818+00:00",
       "unavailable": false
     },
     "Technology": {
@@ -75,9 +75,9 @@
           "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/"
         }
       ],
-      "lastSuccess": "2026-12-18T05:37:41.533457+00:00",
+      "lastSuccess": "2026-12-18T13:00:07.238818+00:00",
       "unavailable": false
     }
   },
-  "lastChecked": "2026-12-18T05:37:41.533457+00:00"
+  "lastChecked": "2026-12-18T13:00:07.238818+00:00"
 }
