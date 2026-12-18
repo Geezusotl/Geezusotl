@@ -28,28 +28,28 @@
 ## What I’m following
 
 <!-- NEWS:START -->
-<sub>Checked Dec 18, 2026 at 13:00 UTC. Refreshes approximately every six hours.</sub>
+<sub>Checked Dec 18, 2026 at 22:11 UTC. Refreshes approximately every six hours.</sub>
 
 ### Technology
 
+* [A new era of meaner, stealthier payment card skimming attacks is dawning](<https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/>) · Ars Technica · Dec 18, 2026
 * [One of the most critical Windows vulnerabilities ever keeps getting hammered](<https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/>) · Ars Technica · Dec 14, 2026
-* [VMware now requires “entitlement-verified logins” to access support articles](<https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/>) · Ars Technica · Dec 11, 2026
 
 ### AI
 
-* [Thinking Machines launches its real-time AI model in limited preview](<https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/>) · TechCrunch · Dec 18, 2026
-* [Lutnick stands by embattled Nvidia CEO Jensen Huang](<https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/>) · TechCrunch · Dec 17, 2026
-* [Global post-election report](<https://openai.com/index/global-post-election-report>) · OpenAI · Dec 17, 2026
+* [Anthropic wants to pace AI development. Wall Street is betting on acceleration.](<https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/>) · TechCrunch · Dec 18, 2026
+* [OpenAI adds live video chat to ChatGPT](<https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/>) · TechCrunch · Dec 18, 2026
+* [Staying in the loop: Measuring human oversight of agent-mediated AI research](<https://openai.com/index/human-oversight-of-ai-research>) · OpenAI · Dec 18, 2026
 
 ### Business and markets
 
-* [Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat](<https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html>) · CNBC · Dec 17, 2026
-* [JPMorgan's bankers for the ultra rich are getting a small army of AI agents](<https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html>) · CNBC · Dec 17, 2026
+* [New York Fed President Williams says AI-driven inflation likely will require higher interest rates](<https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html>) · CNBC · Dec 18, 2026
+* [The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?](<https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html>) · CNBC · Dec 18, 2026
 
 ### Gaming
 
-* [Destiny 2 restoration projects cease development after meeting with Bungie to discuss the game's future: 'This is something we have chosen to do out of our own volition'](<https://www.pcgamer.com/games/fps/destiny-2-restoration-projects-cease-development-after-meeting-with-bungie-to-discuss-the-games-future-this-is-something-we-have-chosen-to-do-out-of-our-own-volition/>) · PC Gamer · Dec 18, 2026
-* [Holy crap, that Intel chip is mostly cache now. I guess someone finally told them we like AMD's X3D processors](<https://www.pcgamer.com/hardware/processors/holy-crap-that-intel-chip-is-mostly-cache-now-i-guess-someone-finally-told-them-we-like-amds-x3d-processors/>) · PC Gamer · Dec 18, 2026
+* [Ace Combat 8: Wings of Theve launches a free demo on Steam](<https://www.pcgamer.com/games/sim/ace-combat-8-wings-of-theve-launches-a-free-demo-on-steam/>) · PC Gamer · Dec 18, 2026
+* ['We messed something up,' Epic says, as it removes Palworld from its store just 3 days after launch and cancels a planned Fortnite crossover](<https://www.pcgamer.com/software/platforms/we-messed-something-up-epic-says-as-it-removes-palworld-from-its-store-just-3-days-after-launch-and-cancels-a-planned-fortnite-crossover/>) · PC Gamer · Dec 18, 2026
 <!-- NEWS:END -->
 
 ## A little perspective

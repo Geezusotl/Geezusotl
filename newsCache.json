@@ -3,81 +3,81 @@
     "AI": {
       "items": [
         {
-          "published": "2026-12-18T01:32:25+00:00",
+          "published": "2026-12-18T20:48:26+00:00",
           "source": "TechCrunch",
-          "title": "Thinking Machines launches its real-time AI model in limited preview",
-          "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
+          "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+          "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/"
         },
         {
-          "published": "2026-12-17T20:52:29+00:00",
+          "published": "2026-12-18T16:00:00+00:00",
           "source": "TechCrunch",
-          "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
-          "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/"
+          "title": "OpenAI adds live video chat to ChatGPT",
+          "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
         },
         {
-          "published": "2026-12-17T17:00:00+00:00",
+          "published": "2026-12-18T11:30:00+00:00",
           "source": "OpenAI",
-          "title": "Global post-election report",
-          "url": "https://openai.com/index/global-post-election-report"
+          "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+          "url": "https://openai.com/index/human-oversight-of-ai-research"
         }
       ],
-      "lastSuccess": "2026-12-18T13:00:07.238818+00:00",
+      "lastSuccess": "2026-12-18T22:11:04.354762+00:00",
       "unavailable": false
     },
     "Business and markets": {
       "items": [
         {
-          "published": "2026-12-17T19:40:59+00:00",
+          "published": "2026-12-18T19:54:20+00:00",
           "source": "CNBC",
-          "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
-          "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html"
+          "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+          "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html"
         },
         {
-          "published": "2026-12-17T14:30:01+00:00",
+          "published": "2026-12-18T17:11:02+00:00",
           "source": "CNBC",
-          "title": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
-          "url": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html"
+          "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
+          "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html"
         }
       ],
-      "lastSuccess": "2026-12-18T13:00:07.238818+00:00",
+      "lastSuccess": "2026-12-18T22:11:04.354762+00:00",
       "unavailable": false
     },
     "Gaming": {
       "items": [
         {
-          "published": "2026-12-18T12:39:00+00:00",
+          "published": "2026-12-18T20:04:21+00:00",
           "source": "PC Gamer",
-          "title": "Destiny 2 restoration projects cease development after meeting with Bungie to discuss the game's future: 'This is something we have chosen to do out of our own volition'",
-          "url": "https://www.pcgamer.com/games/fps/destiny-2-restoration-projects-cease-development-after-meeting-with-bungie-to-discuss-the-games-future-this-is-something-we-have-chosen-to-do-out-of-our-own-volition/"
+          "title": "Ace Combat 8: Wings of Theve launches a free demo on Steam",
+          "url": "https://www.pcgamer.com/games/sim/ace-combat-8-wings-of-theve-launches-a-free-demo-on-steam/"
         },
         {
-          "published": "2026-12-18T11:45:34+00:00",
+          "published": "2026-12-18T18:10:17+00:00",
           "source": "PC Gamer",
-          "title": "Holy crap, that Intel chip is mostly cache now. I guess someone finally told them we like AMD's X3D processors",
-          "url": "https://www.pcgamer.com/hardware/processors/holy-crap-that-intel-chip-is-mostly-cache-now-i-guess-someone-finally-told-them-we-like-amds-x3d-processors/"
+          "title": "'We messed something up,' Epic says, as it removes Palworld from its store just 3 days after launch and cancels a planned Fortnite crossover",
+          "url": "https://www.pcgamer.com/software/platforms/we-messed-something-up-epic-says-as-it-removes-palworld-from-its-store-just-3-days-after-launch-and-cancels-a-planned-fortnite-crossover/"
         }
       ],
-      "lastSuccess": "2026-12-18T13:00:07.238818+00:00",
+      "lastSuccess": "2026-12-18T22:11:04.354762+00:00",
       "unavailable": false
     },
     "Technology": {
       "items": [
         {
+          "published": "2026-12-18T17:23:52+00:00",
+          "source": "Ars Technica",
+          "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
+          "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/"
+        },
+        {
           "published": "2026-12-14T21:38:06+00:00",
           "source": "Ars Technica",
           "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
           "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/"
-        },
-        {
-          "published": "2026-12-11T21:21:37+00:00",
-          "source": "Ars Technica",
-          "title": "VMware now requires “entitlement-verified logins” to access support articles",
-          "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/"
         }
       ],
-      "lastSuccess": "2026-12-18T13:00:07.238818+00:00",
+      "lastSuccess": "2026-12-18T22:11:04.354762+00:00",
       "unavailable": false
     }
   },
-  "lastChecked": "2026-12-18T13:00:07.238818+00:00"
+  "lastChecked": "2026-12-18T22:11:04.354762+00:00"
 }
