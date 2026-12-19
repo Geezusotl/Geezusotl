@@ -28,28 +28,28 @@
 ## What I’m following
 
 <!-- NEWS:START -->
-<sub>Checked Dec 18, 2026 at 22:11 UTC. Refreshes approximately every six hours.</sub>
+<sub>Checked Dec 19, 2026 at 05:27 UTC. Refreshes approximately every six hours.</sub>
 
 ### Technology
 
+* [PBS station learned “important lessons” after losing access to 50TB of data](<https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/>) · Ars Technica · Dec 18, 2026
 * [A new era of meaner, stealthier payment card skimming attacks is dawning](<https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/>) · Ars Technica · Dec 18, 2026
-* [One of the most critical Windows vulnerabilities ever keeps getting hammered](<https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/>) · Ars Technica · Dec 14, 2026
 
 ### AI
 
-* [Anthropic wants to pace AI development. Wall Street is betting on acceleration.](<https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/>) · TechCrunch · Dec 18, 2026
-* [OpenAI adds live video chat to ChatGPT](<https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/>) · TechCrunch · Dec 18, 2026
+* [a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse](<https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/>) · TechCrunch · Dec 18, 2026
+* [EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension](<https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/>) · TechCrunch · Dec 18, 2026
 * [Staying in the loop: Measuring human oversight of agent-mediated AI research](<https://openai.com/index/human-oversight-of-ai-research>) · OpenAI · Dec 18, 2026
 
 ### Business and markets
 
-* [New York Fed President Williams says AI-driven inflation likely will require higher interest rates](<https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html>) · CNBC · Dec 18, 2026
-* [The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?](<https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html>) · CNBC · Dec 18, 2026
+* [U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid](<https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html>) · CNBC · Dec 19, 2026
+* [Prediction market odds of Lutnick leaving Commerce fall after Senate hearing](<https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html>) · CNBC · Dec 18, 2026
 
 ### Gaming
 
-* [Ace Combat 8: Wings of Theve launches a free demo on Steam](<https://www.pcgamer.com/games/sim/ace-combat-8-wings-of-theve-launches-a-free-demo-on-steam/>) · PC Gamer · Dec 18, 2026
-* ['We messed something up,' Epic says, as it removes Palworld from its store just 3 days after launch and cancels a planned Fortnite crossover](<https://www.pcgamer.com/software/platforms/we-messed-something-up-epic-says-as-it-removes-palworld-from-its-store-just-3-days-after-launch-and-cancels-a-planned-fortnite-crossover/>) · PC Gamer · Dec 18, 2026
+* [Dean Hall has a new submarine management game out, and a new games platform to launch it on](<https://www.pcgamer.com/games/survival-crafting/dean-hall-has-a-new-submarine-management-game-out-and-a-new-games-platform-to-launch-it-on/>) · PC Gamer · Dec 19, 2026
+* [Steam won't allow third-party events to fill in for the cancelled Next Fest because of the same 'build review process and backlog' that caused the Next Fest to be cancelled in the first place](<https://www.pcgamer.com/software/platforms/steam-wont-allow-third-party-events-to-fill-in-for-the-cancelled-next-fest-because-of-the-same-build-review-process-and-backlog-that-caused-the-next-fest-to-be-cancelled-in-the-first-place/>) · PC Gamer · Dec 18, 2026
 <!-- NEWS:END -->
 
 ## A little perspective

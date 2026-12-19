@@ -3,16 +3,16 @@
     "AI": {
       "items": [
         {
-          "published": "2026-12-18T20:48:26+00:00",
+          "published": "2026-12-18T23:43:27+00:00",
           "source": "TechCrunch",
-          "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-          "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/"
+          "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+          "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
         },
         {
-          "published": "2026-12-18T16:00:00+00:00",
+          "published": "2026-12-18T22:19:44+00:00",
           "source": "TechCrunch",
-          "title": "OpenAI adds live video chat to ChatGPT",
-          "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
+          "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+          "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/"
         },
         {
           "published": "2026-12-18T11:30:00+00:00",
@@ -21,63 +21,63 @@
           "url": "https://openai.com/index/human-oversight-of-ai-research"
         }
       ],
-      "lastSuccess": "2026-12-18T22:11:04.354762+00:00",
+      "lastSuccess": "2026-12-19T05:27:46.773676+00:00",
       "unavailable": false
     },
     "Business and markets": {
       "items": [
         {
-          "published": "2026-12-18T19:54:20+00:00",
+          "published": "2026-12-19T04:28:46+00:00",
           "source": "CNBC",
-          "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
-          "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html"
+          "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
+          "url": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html"
         },
         {
-          "published": "2026-12-18T17:11:02+00:00",
+          "published": "2026-12-18T22:43:03+00:00",
           "source": "CNBC",
-          "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
-          "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html"
+          "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
+          "url": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html"
         }
       ],
-      "lastSuccess": "2026-12-18T22:11:04.354762+00:00",
+      "lastSuccess": "2026-12-19T05:27:46.773676+00:00",
       "unavailable": false
     },
     "Gaming": {
       "items": [
         {
-          "published": "2026-12-18T20:04:21+00:00",
+          "published": "2026-12-19T00:11:02+00:00",
           "source": "PC Gamer",
-          "title": "Ace Combat 8: Wings of Theve launches a free demo on Steam",
-          "url": "https://www.pcgamer.com/games/sim/ace-combat-8-wings-of-theve-launches-a-free-demo-on-steam/"
+          "title": "Dean Hall has a new submarine management game out, and a new games platform to launch it on",
+          "url": "https://www.pcgamer.com/games/survival-crafting/dean-hall-has-a-new-submarine-management-game-out-and-a-new-games-platform-to-launch-it-on/"
         },
         {
-          "published": "2026-12-18T18:10:17+00:00",
+          "published": "2026-12-18T22:18:01+00:00",
           "source": "PC Gamer",
-          "title": "'We messed something up,' Epic says, as it removes Palworld from its store just 3 days after launch and cancels a planned Fortnite crossover",
-          "url": "https://www.pcgamer.com/software/platforms/we-messed-something-up-epic-says-as-it-removes-palworld-from-its-store-just-3-days-after-launch-and-cancels-a-planned-fortnite-crossover/"
+          "title": "Steam won't allow third-party events to fill in for the cancelled Next Fest because of the same 'build review process and backlog' that caused the Next Fest to be cancelled in the first place",
+          "url": "https://www.pcgamer.com/software/platforms/steam-wont-allow-third-party-events-to-fill-in-for-the-cancelled-next-fest-because-of-the-same-build-review-process-and-backlog-that-caused-the-next-fest-to-be-cancelled-in-the-first-place/"
         }
       ],
-      "lastSuccess": "2026-12-18T22:11:04.354762+00:00",
+      "lastSuccess": "2026-12-19T05:27:46.773676+00:00",
       "unavailable": false
     },
     "Technology": {
       "items": [
         {
+          "published": "2026-12-18T22:55:08+00:00",
+          "source": "Ars Technica",
+          "title": "PBS station learned “important lessons” after losing access to 50TB of data",
+          "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/"
+        },
+        {
           "published": "2026-12-18T17:23:52+00:00",
           "source": "Ars Technica",
           "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
           "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/"
-        },
-        {
-          "published": "2026-12-14T21:38:06+00:00",
-          "source": "Ars Technica",
-          "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
-          "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/"
         }
       ],
-      "lastSuccess": "2026-12-18T22:11:04.354762+00:00",
+      "lastSuccess": "2026-12-19T05:27:46.773676+00:00",
       "unavailable": false
     }
   },
-  "lastChecked": "2026-12-18T22:11:04.354762+00:00"
+  "lastChecked": "2026-12-19T05:27:46.773676+00:00"
 }
