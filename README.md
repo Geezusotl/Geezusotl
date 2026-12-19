@@ -28,7 +28,7 @@
 ## What I’m following
 
 <!-- NEWS:START -->
-<sub>Checked Dec 19, 2026 at 12:31 UTC. Refreshes approximately every six hours.</sub>
+<sub>Checked Dec 19, 2026 at 21:28 UTC. Refreshes approximately every six hours.</sub>
 
 ### Technology
 
@@ -37,8 +37,8 @@
 
 ### AI
 
-* [a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse](<https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/>) · TechCrunch · Dec 18, 2026
-* [EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension](<https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/>) · TechCrunch · Dec 18, 2026
+* [FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’](<https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/>) · TechCrunch · Dec 19, 2026
+* [Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?](<https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/>) · TechCrunch · Dec 19, 2026
 * [Staying in the loop: Measuring human oversight of agent-mediated AI research](<https://openai.com/index/human-oversight-of-ai-research>) · OpenAI · Dec 18, 2026
 
 ### Business and markets
@@ -48,8 +48,8 @@
 
 ### Gaming
 
-* [Four years since it left early access, popular survival sim Raft is getting its first expansion](<https://www.pcgamer.com/games/survival-crafting/four-years-since-it-left-early-access-popular-survival-sim-raft-is-getting-its-first-expansion/>) · PC Gamer · Dec 19, 2026
-* [Vampire Survivors dev surprise launches a party game where you throw rocks as each other, and it's free until Sunday](<https://www.pcgamer.com/games/vampire-survivors-dev-surprise-launches-a-party-game-where-you-throw-rocks-as-each-other-and-its-free-until-sunday/>) · PC Gamer · Dec 19, 2026
+* [Guild Wars 3 reveals final playable race: glowing elves with a 'sorrowful' history that ended 'well before the age of Guild Wars 1 and 2'](<https://www.pcgamer.com/games/mmo/guild-wars-3-reveals-final-playable-race-glowing-elves-with-a-sorrowful-history-that-ended-well-before-the-age-of-guild-wars-1-and-2/>) · PC Gamer · Dec 19, 2026
+* [The Witcher 4 is still all about cool sidequests: 'This is something that people really like in our games'](<https://www.pcgamer.com/games/the-witcher/the-witcher-4-is-still-all-about-cool-sidequests-this-is-something-that-people-really-like-in-our-games/>) · PC Gamer · Dec 19, 2026
 <!-- NEWS:END -->
 
 ## A little perspective
