@@ -28,7 +28,7 @@
 ## What I’m following
 
 <!-- NEWS:START -->
-<sub>Checked Dec 19, 2026 at 05:27 UTC. Refreshes approximately every six hours.</sub>
+<sub>Checked Dec 19, 2026 at 12:31 UTC. Refreshes approximately every six hours.</sub>
 
 ### Technology
 
@@ -48,8 +48,8 @@
 
 ### Gaming
 
-* [Dean Hall has a new submarine management game out, and a new games platform to launch it on](<https://www.pcgamer.com/games/survival-crafting/dean-hall-has-a-new-submarine-management-game-out-and-a-new-games-platform-to-launch-it-on/>) · PC Gamer · Dec 19, 2026
-* [Steam won't allow third-party events to fill in for the cancelled Next Fest because of the same 'build review process and backlog' that caused the Next Fest to be cancelled in the first place](<https://www.pcgamer.com/software/platforms/steam-wont-allow-third-party-events-to-fill-in-for-the-cancelled-next-fest-because-of-the-same-build-review-process-and-backlog-that-caused-the-next-fest-to-be-cancelled-in-the-first-place/>) · PC Gamer · Dec 18, 2026
+* [Four years since it left early access, popular survival sim Raft is getting its first expansion](<https://www.pcgamer.com/games/survival-crafting/four-years-since-it-left-early-access-popular-survival-sim-raft-is-getting-its-first-expansion/>) · PC Gamer · Dec 19, 2026
+* [Vampire Survivors dev surprise launches a party game where you throw rocks as each other, and it's free until Sunday](<https://www.pcgamer.com/games/vampire-survivors-dev-surprise-launches-a-party-game-where-you-throw-rocks-as-each-other-and-its-free-until-sunday/>) · PC Gamer · Dec 19, 2026
 <!-- NEWS:END -->
 
 ## A little perspective
