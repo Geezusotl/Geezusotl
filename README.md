@@ -28,7 +28,7 @@
 ## What I’m following
 
 <!-- NEWS:START -->
-<sub>Checked Dec 19, 2026 at 21:28 UTC. Refreshes approximately every six hours.</sub>
+<sub>Checked Dec 20, 2026 at 05:18 UTC. Refreshes approximately every six hours.</sub>
 
 ### Technology
 
@@ -48,8 +48,8 @@
 
 ### Gaming
 
-* [Guild Wars 3 reveals final playable race: glowing elves with a 'sorrowful' history that ended 'well before the age of Guild Wars 1 and 2'](<https://www.pcgamer.com/games/mmo/guild-wars-3-reveals-final-playable-race-glowing-elves-with-a-sorrowful-history-that-ended-well-before-the-age-of-guild-wars-1-and-2/>) · PC Gamer · Dec 19, 2026
-* [The Witcher 4 is still all about cool sidequests: 'This is something that people really like in our games'](<https://www.pcgamer.com/games/the-witcher/the-witcher-4-is-still-all-about-cool-sidequests-this-is-something-that-people-really-like-in-our-games/>) · PC Gamer · Dec 19, 2026
+* [Ken Levine says he's 'not meaningfully involved' with the BioShock remake, 'But I'm psyched to check it out'](<https://www.pcgamer.com/games/fps/ken-levine-says-hes-not-meaningfully-involved-with-the-bioshock-remake-but-im-psyched-to-check-it-out/>) · PC Gamer · Dec 20, 2026
+* [The Halo show and Warcraft movie went nowhere, so Xbox announces a Halo movie and Warcraft show instead](<https://www.pcgamer.com/movies-tv/the-halo-show-and-warcraft-movie-went-nowhere-so-xbox-announces-a-halo-movie-and-warcraft-show-instead/>) · PC Gamer · Dec 19, 2026
 <!-- NEWS:END -->
 
 ## A little perspective
