@@ -28,7 +28,7 @@
 ## What I’m following
 
 <!-- NEWS:START -->
-<sub>Checked Dec 20, 2026 at 12:37 UTC. Refreshes approximately every six hours.</sub>
+<sub>Checked Dec 20, 2026 at 21:45 UTC. Refreshes approximately every six hours.</sub>
 
 ### Technology
 
@@ -37,8 +37,8 @@
 
 ### AI
 
-* [FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’](<https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/>) · TechCrunch · Dec 19, 2026
-* [Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?](<https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/>) · TechCrunch · Dec 19, 2026
+* [Timothée Chalamet closes SNL with a plea for AI guardrails](<https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/>) · TechCrunch · Dec 20, 2026
+* [a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld](<https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/>) · TechCrunch · Dec 20, 2026
 * [Staying in the loop: Measuring human oversight of agent-mediated AI research](<https://openai.com/index/human-oversight-of-ai-research>) · OpenAI · Dec 18, 2026
 
 ### Business and markets
@@ -48,8 +48,8 @@
 
 ### Gaming
 
-* [Arrowhead Games is finally addressing Helldivers 2's most annoying pair of problems: 'these systems were starting to crumble under their own weight'](<https://www.pcgamer.com/games/third-person-shooter/arrowhead-games-is-finally-addressing-helldivers-2s-most-annoying-pair-of-problems-these-systems-were-starting-to-crumble-under-their-own-weight/>) · PC Gamer · Dec 20, 2026
-* [Ken Levine says he's 'not meaningfully involved' with the BioShock remake, 'But I'm psyched to check it out'](<https://www.pcgamer.com/games/fps/ken-levine-says-hes-not-meaningfully-involved-with-the-bioshock-remake-but-im-psyched-to-check-it-out/>) · PC Gamer · Dec 20, 2026
+* [Hooded Horse execs say any success for a niche genre helps everyone: 'We don't really see other companies as rivals'](<https://www.pcgamer.com/games/strategy/hooded-horse-execs-say-any-success-for-a-niche-genre-helps-everyone-we-dont-really-see-other-companies-as-rivals/>) · PC Gamer · Dec 20, 2026
+* [The Pearl Abyss game that looks like a creature collecting GTA re-emerges after 5 years to confirm a 2028 release window](<https://www.pcgamer.com/games/adventure/the-pearl-abyss-game-that-looks-like-a-creature-collecting-gta-re-emerges-after-5-years-to-confirm-a-2028-release-window/>) · PC Gamer · Dec 20, 2026
 <!-- NEWS:END -->
 
 ## A little perspective

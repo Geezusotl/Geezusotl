@@ -3,16 +3,16 @@
     "AI": {
       "items": [
         {
-          "published": "2026-12-19T20:43:28+00:00",
+          "published": "2026-12-20T17:26:34+00:00",
           "source": "TechCrunch",
-          "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-          "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
+          "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+          "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/"
         },
         {
-          "published": "2026-12-19T20:05:57+00:00",
+          "published": "2026-12-20T16:10:00+00:00",
           "source": "TechCrunch",
-          "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-          "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
+          "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+          "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/"
         },
         {
           "published": "2026-12-18T11:30:00+00:00",
@@ -21,7 +21,7 @@
           "url": "https://openai.com/index/human-oversight-of-ai-research"
         }
       ],
-      "lastSuccess": "2026-12-20T12:37:35.552549+00:00",
+      "lastSuccess": "2026-12-20T21:45:40.352311+00:00",
       "unavailable": false
     },
     "Business and markets": {
@@ -39,25 +39,25 @@
           "url": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html"
         }
       ],
-      "lastSuccess": "2026-12-20T12:37:35.552549+00:00",
+      "lastSuccess": "2026-12-20T21:45:40.352311+00:00",
       "unavailable": false
     },
     "Gaming": {
       "items": [
         {
-          "published": "2026-12-20T11:09:28+00:00",
+          "published": "2026-12-20T21:27:12+00:00",
           "source": "PC Gamer",
-          "title": "Arrowhead Games is finally addressing Helldivers 2's most annoying pair of problems: 'these systems were starting to crumble under their own weight'",
-          "url": "https://www.pcgamer.com/games/third-person-shooter/arrowhead-games-is-finally-addressing-helldivers-2s-most-annoying-pair-of-problems-these-systems-were-starting-to-crumble-under-their-own-weight/"
+          "title": "Hooded Horse execs say any success for a niche genre helps everyone: 'We don't really see other companies as rivals'",
+          "url": "https://www.pcgamer.com/games/strategy/hooded-horse-execs-say-any-success-for-a-niche-genre-helps-everyone-we-dont-really-see-other-companies-as-rivals/"
         },
         {
-          "published": "2026-12-20T00:19:38+00:00",
+          "published": "2026-12-20T20:41:10+00:00",
           "source": "PC Gamer",
-          "title": "Ken Levine says he's 'not meaningfully involved' with the BioShock remake, 'But I'm psyched to check it out'",
-          "url": "https://www.pcgamer.com/games/fps/ken-levine-says-hes-not-meaningfully-involved-with-the-bioshock-remake-but-im-psyched-to-check-it-out/"
+          "title": "The Pearl Abyss game that looks like a creature collecting GTA re-emerges after 5 years to confirm a 2028 release window",
+          "url": "https://www.pcgamer.com/games/adventure/the-pearl-abyss-game-that-looks-like-a-creature-collecting-gta-re-emerges-after-5-years-to-confirm-a-2028-release-window/"
         }
       ],
-      "lastSuccess": "2026-12-20T12:37:35.552549+00:00",
+      "lastSuccess": "2026-12-20T21:45:40.352311+00:00",
       "unavailable": false
     },
     "Technology": {
@@ -75,9 +75,9 @@
           "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/"
         }
       ],
-      "lastSuccess": "2026-12-20T12:37:35.552549+00:00",
+      "lastSuccess": "2026-12-20T21:45:40.352311+00:00",
       "unavailable": false
     }
   },
-  "lastChecked": "2026-12-20T12:37:35.552549+00:00"
+  "lastChecked": "2026-12-20T21:45:40.352311+00:00"
 }
