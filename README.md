@@ -28,7 +28,7 @@
 ## What I’m following
 
 <!-- NEWS:START -->
-<sub>Checked Dec 20, 2026 at 05:18 UTC. Refreshes approximately every six hours.</sub>
+<sub>Checked Dec 20, 2026 at 12:37 UTC. Refreshes approximately every six hours.</sub>
 
 ### Technology
 
@@ -48,8 +48,8 @@
 
 ### Gaming
 
+* [Arrowhead Games is finally addressing Helldivers 2's most annoying pair of problems: 'these systems were starting to crumble under their own weight'](<https://www.pcgamer.com/games/third-person-shooter/arrowhead-games-is-finally-addressing-helldivers-2s-most-annoying-pair-of-problems-these-systems-were-starting-to-crumble-under-their-own-weight/>) · PC Gamer · Dec 20, 2026
 * [Ken Levine says he's 'not meaningfully involved' with the BioShock remake, 'But I'm psyched to check it out'](<https://www.pcgamer.com/games/fps/ken-levine-says-hes-not-meaningfully-involved-with-the-bioshock-remake-but-im-psyched-to-check-it-out/>) · PC Gamer · Dec 20, 2026
-* [The Halo show and Warcraft movie went nowhere, so Xbox announces a Halo movie and Warcraft show instead](<https://www.pcgamer.com/movies-tv/the-halo-show-and-warcraft-movie-went-nowhere-so-xbox-announces-a-halo-movie-and-warcraft-show-instead/>) · PC Gamer · Dec 19, 2026
 <!-- NEWS:END -->
 
 ## A little perspective
