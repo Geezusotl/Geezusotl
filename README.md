@@ -28,7 +28,7 @@
 ## What I’m following
 
 <!-- NEWS:START -->
-<sub>Checked Dec 20, 2026 at 21:45 UTC. Refreshes approximately every six hours.</sub>
+<sub>Checked Dec 21, 2026 at 05:54 UTC. Refreshes approximately every six hours.</sub>
 
 ### Technology
 
@@ -37,8 +37,8 @@
 
 ### AI
 
-* [Timothée Chalamet closes SNL with a plea for AI guardrails](<https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/>) · TechCrunch · Dec 20, 2026
-* [a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld](<https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/>) · TechCrunch · Dec 20, 2026
+* [In India, astrology apps have overtaken dating apps, with a boost from AI](<https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/>) · TechCrunch · Dec 21, 2026
+* [‘Dune’ director says ‘there’s no AI in the film’](<https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/>) · TechCrunch · Dec 20, 2026
 * [Staying in the loop: Measuring human oversight of agent-mediated AI research](<https://openai.com/index/human-oversight-of-ai-research>) · OpenAI · Dec 18, 2026
 
 ### Business and markets
@@ -48,8 +48,8 @@
 
 ### Gaming
 
-* [Hooded Horse execs say any success for a niche genre helps everyone: 'We don't really see other companies as rivals'](<https://www.pcgamer.com/games/strategy/hooded-horse-execs-say-any-success-for-a-niche-genre-helps-everyone-we-dont-really-see-other-companies-as-rivals/>) · PC Gamer · Dec 20, 2026
-* [The Pearl Abyss game that looks like a creature collecting GTA re-emerges after 5 years to confirm a 2028 release window](<https://www.pcgamer.com/games/adventure/the-pearl-abyss-game-that-looks-like-a-creature-collecting-gta-re-emerges-after-5-years-to-confirm-a-2028-release-window/>) · PC Gamer · Dec 20, 2026
+* [PS1 classics show up on Steam without mention of their original creators, players accuse them of being 'low effort vibe coded' ports](<https://www.pcgamer.com/software/ai/ps1-classics-show-up-on-steam-without-mention-of-their-original-creators-players-accuse-them-of-being-low-effort-vibe-coded-ports/>) · PC Gamer · Dec 21, 2026
+* [Witcher 4 director says there is 'a promise' to the shot of Ciri fighting alongside newcomer Zayin: 'There is some light and hope in the people that we are coping with'](<https://www.pcgamer.com/games/the-witcher/witcher-4-director-says-there-is-a-promise-to-the-shot-of-ciri-fighting-alongside-newcomer-zayin-there-is-some-light-and-hope-in-the-people-that-we-are-coping-with/>) · PC Gamer · Dec 20, 2026
 <!-- NEWS:END -->
 
 ## A little perspective
