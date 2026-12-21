@@ -28,7 +28,7 @@
 ## What I’m following
 
 <!-- NEWS:START -->
-<sub>Checked Dec 21, 2026 at 05:54 UTC. Refreshes approximately every six hours.</sub>
+<sub>Checked Dec 21, 2026 at 15:47 UTC. Refreshes approximately every six hours.</sub>
 
 ### Technology
 
@@ -37,19 +37,19 @@
 
 ### AI
 
-* [In India, astrology apps have overtaken dating apps, with a boost from AI](<https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/>) · TechCrunch · Dec 21, 2026
-* [‘Dune’ director says ‘there’s no AI in the film’](<https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/>) · TechCrunch · Dec 20, 2026
-* [Staying in the loop: Measuring human oversight of agent-mediated AI research](<https://openai.com/index/human-oversight-of-ai-research>) · OpenAI · Dec 18, 2026
+* [AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out](<https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/>) · TechCrunch · Dec 21, 2026
+* [OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots](<https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/>) · TechCrunch · Dec 21, 2026
+* [Introducing OpenAI Voyager](<https://openai.com/index/voyager>) · OpenAI · Dec 21, 2026
 
 ### Business and markets
 
+* [Capital One to buy Cars.com for about $993 million](<https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html>) · CNBC · Dec 21, 2026
 * [U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid](<https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html>) · CNBC · Dec 19, 2026
-* [Prediction market odds of Lutnick leaving Commerce fall after Senate hearing](<https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html>) · CNBC · Dec 18, 2026
 
 ### Gaming
 
-* [PS1 classics show up on Steam without mention of their original creators, players accuse them of being 'low effort vibe coded' ports](<https://www.pcgamer.com/software/ai/ps1-classics-show-up-on-steam-without-mention-of-their-original-creators-players-accuse-them-of-being-low-effort-vibe-coded-ports/>) · PC Gamer · Dec 21, 2026
-* [Witcher 4 director says there is 'a promise' to the shot of Ciri fighting alongside newcomer Zayin: 'There is some light and hope in the people that we are coping with'](<https://www.pcgamer.com/games/the-witcher/witcher-4-director-says-there-is-a-promise-to-the-shot-of-ciri-fighting-alongside-newcomer-zayin-there-is-some-light-and-hope-in-the-people-that-we-are-coping-with/>) · PC Gamer · Dec 20, 2026
+* [It's a Christmas miracle! The last AMD GPU price hike of the year has been cancelled... to save more misery until 2027](<https://www.pcgamer.com/hardware/graphics-cards/its-a-christmas-miracle-the-last-amd-gpu-price-hike-of-the-year-has-been-cancelled-to-save-more-misery-until-2027/>) · PC Gamer · Dec 21, 2026
+* [IO Interactive confirms that its First Light sequel won't be related to Robert Pattinson's James Bond films: 'They're two completely different things'](<https://www.pcgamer.com/games/action/io-interactive-confirms-that-its-first-light-sequel-wont-be-related-to-robert-pattinsons-james-bond-films-theyre-two-completely-different-things/>) · PC Gamer · Dec 21, 2026
 <!-- NEWS:END -->
 
 ## A little perspective

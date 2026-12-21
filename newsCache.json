@@ -3,61 +3,61 @@
     "AI": {
       "items": [
         {
-          "published": "2026-12-21T01:00:00+00:00",
+          "published": "2026-12-21T14:52:36+00:00",
           "source": "TechCrunch",
-          "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-          "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/"
+          "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+          "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/"
         },
         {
-          "published": "2026-12-20T21:48:42+00:00",
+          "published": "2026-12-21T14:34:10+00:00",
           "source": "TechCrunch",
-          "title": "‘Dune’ director says ‘there’s no AI in the film’",
-          "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/"
+          "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
+          "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
         },
         {
-          "published": "2026-12-18T11:30:00+00:00",
+          "published": "2026-12-21T14:00:00+00:00",
           "source": "OpenAI",
-          "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-          "url": "https://openai.com/index/human-oversight-of-ai-research"
+          "title": "Introducing OpenAI Voyager",
+          "url": "https://openai.com/index/voyager"
         }
       ],
-      "lastSuccess": "2026-12-21T05:54:16.596785+00:00",
+      "lastSuccess": "2026-12-21T15:47:16.767705+00:00",
       "unavailable": false
     },
     "Business and markets": {
       "items": [
         {
+          "published": "2026-12-21T14:43:00+00:00",
+          "source": "CNBC",
+          "title": "Capital One to buy Cars.com for about $993 million",
+          "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html"
+        },
+        {
           "published": "2026-12-19T04:28:46+00:00",
           "source": "CNBC",
           "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
           "url": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html"
-        },
-        {
-          "published": "2026-12-18T22:43:03+00:00",
-          "source": "CNBC",
-          "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
-          "url": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html"
         }
       ],
-      "lastSuccess": "2026-12-21T05:54:16.596785+00:00",
+      "lastSuccess": "2026-12-21T15:47:16.767705+00:00",
       "unavailable": false
     },
     "Gaming": {
       "items": [
         {
-          "published": "2026-12-21T01:05:14+00:00",
+          "published": "2026-12-21T15:35:22+00:00",
           "source": "PC Gamer",
-          "title": "PS1 classics show up on Steam without mention of their original creators, players accuse them of being 'low effort vibe coded' ports",
-          "url": "https://www.pcgamer.com/software/ai/ps1-classics-show-up-on-steam-without-mention-of-their-original-creators-players-accuse-them-of-being-low-effort-vibe-coded-ports/"
+          "title": "It's a Christmas miracle! The last AMD GPU price hike of the year has been cancelled... to save more misery until 2027",
+          "url": "https://www.pcgamer.com/hardware/graphics-cards/its-a-christmas-miracle-the-last-amd-gpu-price-hike-of-the-year-has-been-cancelled-to-save-more-misery-until-2027/"
         },
         {
-          "published": "2026-12-20T22:13:44+00:00",
+          "published": "2026-12-21T15:29:37+00:00",
           "source": "PC Gamer",
-          "title": "Witcher 4 director says there is 'a promise' to the shot of Ciri fighting alongside newcomer Zayin: 'There is some light and hope in the people that we are coping with'",
-          "url": "https://www.pcgamer.com/games/the-witcher/witcher-4-director-says-there-is-a-promise-to-the-shot-of-ciri-fighting-alongside-newcomer-zayin-there-is-some-light-and-hope-in-the-people-that-we-are-coping-with/"
+          "title": "IO Interactive confirms that its First Light sequel won't be related to Robert Pattinson's James Bond films: 'They're two completely different things'",
+          "url": "https://www.pcgamer.com/games/action/io-interactive-confirms-that-its-first-light-sequel-wont-be-related-to-robert-pattinsons-james-bond-films-theyre-two-completely-different-things/"
         }
       ],
-      "lastSuccess": "2026-12-21T05:54:16.596785+00:00",
+      "lastSuccess": "2026-12-21T15:47:16.767705+00:00",
       "unavailable": false
     },
     "Technology": {
@@ -75,9 +75,9 @@
           "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/"
         }
       ],
-      "lastSuccess": "2026-12-21T05:54:16.596785+00:00",
+      "lastSuccess": "2026-12-21T15:47:16.767705+00:00",
       "unavailable": false
     }
   },
-  "lastChecked": "2026-12-21T05:54:16.596785+00:00"
+  "lastChecked": "2026-12-21T15:47:16.767705+00:00"
 }
