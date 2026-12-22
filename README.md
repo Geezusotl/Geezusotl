@@ -28,7 +28,7 @@
 ## What I’m following
 
 <!-- NEWS:START -->
-<sub>Checked Dec 22, 2026 at 14:20 UTC. Refreshes approximately every six hours.</sub>
+<sub>Checked Dec 22, 2026 at 23:18 UTC. Refreshes approximately every six hours.</sub>
 
 ### Technology
 
@@ -37,9 +37,9 @@
 
 ### AI
 
-* [Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed](<https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/>) · TechCrunch · Dec 22, 2026
-* [Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it](<https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/>) · TechCrunch · Dec 21, 2026
-* [Introducing OpenAI Voyager](<https://openai.com/index/voyager>) · OpenAI · Dec 21, 2026
+* [Friend’s AI pendant now does errands — for a whopping $999 a month](<https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/>) · TechCrunch · Dec 22, 2026
+* [AI agents are asking questions about their consciousness](<https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/>) · TechCrunch · Dec 22, 2026
+* [The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra](<https://openai.com/index/chatgpt-financial-services-updates>) · OpenAI · Dec 22, 2026
 
 ### Business and markets
 
@@ -48,8 +48,8 @@
 
 ### Gaming
 
-* [Redditor builds $5 board that wakes their PC and TV with just the Steam Controller, and you can build it too](<https://www.pcgamer.com/hardware/controllers/redditor-builds-usd5-board-that-wakes-their-pc-and-tv-with-just-the-steam-controller-and-you-can-build-it-too/>) · PC Gamer · Dec 22, 2026
-* [If you’ve got everyone else’s gifts sorted, this 12-core RTX 5060 gaming laptop for $1,099 would make a great Christmas present to yourself](<https://www.pcgamer.com/hardware/gaming-laptops/if-youve-got-everyone-elses-gifts-sorted-this-12-core-rtx-5060-gaming-laptop-for-usd1-099-would-make-a-great-christmas-present-to-yourself/>) · PC Gamer · Dec 22, 2026
+* [Lost Ark players, it's time to get ready for the big handover in January](<https://www.pcgamer.com/games/mmo/lost-ark-players-its-time-to-get-ready-for-the-big-handover-in-january/>) · PC Gamer · Dec 22, 2026
+* [FTC sues Roblox over 'empty promises' about child safety](<https://www.pcgamer.com/software/platforms/ftc-sues-roblox-over-empty-promises-about-child-safety/>) · PC Gamer · Dec 22, 2026
 <!-- NEWS:END -->
 
 ## A little perspective

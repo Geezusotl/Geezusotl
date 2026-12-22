@@ -3,31 +3,31 @@
     "AI": {
       "items": [
         {
-          "published": "2026-12-22T13:33:18+00:00",
+          "published": "2026-12-22T21:13:30+00:00",
           "source": "TechCrunch",
-          "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
-          "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/"
+          "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+          "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
         },
         {
-          "published": "2026-12-21T21:55:48+00:00",
+          "published": "2026-12-22T20:43:51+00:00",
           "source": "TechCrunch",
-          "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-          "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/"
+          "title": "AI agents are asking questions about their consciousness",
+          "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/"
         },
         {
-          "published": "2026-12-21T14:00:00+00:00",
+          "published": "2026-12-22T19:00:00+00:00",
           "source": "OpenAI",
-          "title": "Introducing OpenAI Voyager",
-          "url": "https://openai.com/index/voyager"
+          "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+          "url": "https://openai.com/index/chatgpt-financial-services-updates"
         }
       ],
-      "lastSuccess": "2026-12-22T14:20:58.230863+00:00",
+      "lastSuccess": "2026-12-22T23:18:38.965351+00:00",
       "unavailable": false
     },
     "Business and markets": {
       "items": [
         {
-          "published": "2026-12-22T13:02:22+00:00",
+          "published": "2026-12-22T15:27:35+00:00",
           "source": "CNBC",
           "title": "Christmas tree indicator points to cautious consumer spending",
           "url": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html"
@@ -39,25 +39,25 @@
           "url": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html"
         }
       ],
-      "lastSuccess": "2026-12-22T14:20:58.230863+00:00",
+      "lastSuccess": "2026-12-22T23:18:38.965351+00:00",
       "unavailable": false
     },
     "Gaming": {
       "items": [
         {
-          "published": "2026-12-22T13:44:09+00:00",
+          "published": "2026-12-22T21:10:20+00:00",
           "source": "PC Gamer",
-          "title": "Redditor builds $5 board that wakes their PC and TV with just the Steam Controller, and you can build it too",
-          "url": "https://www.pcgamer.com/hardware/controllers/redditor-builds-usd5-board-that-wakes-their-pc-and-tv-with-just-the-steam-controller-and-you-can-build-it-too/"
+          "title": "Lost Ark players, it's time to get ready for the big handover in January",
+          "url": "https://www.pcgamer.com/games/mmo/lost-ark-players-its-time-to-get-ready-for-the-big-handover-in-january/"
         },
         {
-          "published": "2026-12-22T12:52:33+00:00",
+          "published": "2026-12-22T19:57:44+00:00",
           "source": "PC Gamer",
-          "title": "If you’ve got everyone else’s gifts sorted, this 12-core RTX 5060 gaming laptop for $1,099 would make a great Christmas present to yourself",
-          "url": "https://www.pcgamer.com/hardware/gaming-laptops/if-youve-got-everyone-elses-gifts-sorted-this-12-core-rtx-5060-gaming-laptop-for-usd1-099-would-make-a-great-christmas-present-to-yourself/"
+          "title": "FTC sues Roblox over 'empty promises' about child safety",
+          "url": "https://www.pcgamer.com/software/platforms/ftc-sues-roblox-over-empty-promises-about-child-safety/"
         }
       ],
-      "lastSuccess": "2026-12-22T14:20:58.230863+00:00",
+      "lastSuccess": "2026-12-22T23:18:38.965351+00:00",
       "unavailable": false
     },
     "Technology": {
@@ -75,9 +75,9 @@
           "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/"
         }
       ],
-      "lastSuccess": "2026-12-22T14:20:58.230863+00:00",
+      "lastSuccess": "2026-12-22T23:18:38.965351+00:00",
       "unavailable": false
     }
   },
-  "lastChecked": "2026-12-22T14:20:58.230863+00:00"
+  "lastChecked": "2026-12-22T23:18:38.965351+00:00"
 }
