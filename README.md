@@ -28,7 +28,7 @@
 ## What I’m following
 
 <!-- NEWS:START -->
-<sub>Checked Dec 22, 2026 at 00:48 UTC. Refreshes approximately every six hours.</sub>
+<sub>Checked Dec 22, 2026 at 14:20 UTC. Refreshes approximately every six hours.</sub>
 
 ### Technology
 
@@ -37,19 +37,19 @@
 
 ### AI
 
+* [Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed](<https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/>) · TechCrunch · Dec 22, 2026
 * [Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it](<https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/>) · TechCrunch · Dec 21, 2026
-* [OpenAI is loosening restrictions on its models for cybersecurity pros](<https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/>) · TechCrunch · Dec 21, 2026
 * [Introducing OpenAI Voyager](<https://openai.com/index/voyager>) · OpenAI · Dec 21, 2026
 
 ### Business and markets
 
-* [Christmas tree indicator points to cautious consumer spending](<https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html>) · CNBC · Dec 21, 2026
-* [Capital One to buy Cars.com for about $993 million](<https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html>) · CNBC · Dec 21, 2026
+* [Christmas tree indicator points to cautious consumer spending](<https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html>) · CNBC · Dec 22, 2026
+* [The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño](<https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html>) · CNBC · Dec 22, 2026
 
 ### Gaming
 
-* [The Half-Life 3 subreddit has gone feral](<https://www.pcgamer.com/games/fps/the-half-life-3-subreddit-has-gone-feral/>) · PC Gamer · Dec 21, 2026
-* ['Next year begins the journey to bring Destiny's future into reality,' Bungie head of product says, and he's pretty upbeat about Marathon too](<https://www.pcgamer.com/games/fps/next-year-begins-the-journey-to-bring-destinys-future-into-reality-bungie-head-of-product-says-and-hes-pretty-upbeat-about-marathon-too/>) · PC Gamer · Dec 21, 2026
+* [Redditor builds $5 board that wakes their PC and TV with just the Steam Controller, and you can build it too](<https://www.pcgamer.com/hardware/controllers/redditor-builds-usd5-board-that-wakes-their-pc-and-tv-with-just-the-steam-controller-and-you-can-build-it-too/>) · PC Gamer · Dec 22, 2026
+* [If you’ve got everyone else’s gifts sorted, this 12-core RTX 5060 gaming laptop for $1,099 would make a great Christmas present to yourself](<https://www.pcgamer.com/hardware/gaming-laptops/if-youve-got-everyone-elses-gifts-sorted-this-12-core-rtx-5060-gaming-laptop-for-usd1-099-would-make-a-great-christmas-present-to-yourself/>) · PC Gamer · Dec 22, 2026
 <!-- NEWS:END -->
 
 ## A little perspective
