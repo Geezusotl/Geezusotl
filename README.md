@@ -28,7 +28,7 @@
 ## What I’m following
 
 <!-- NEWS:START -->
-<sub>Checked Dec 21, 2026 at 15:47 UTC. Refreshes approximately every six hours.</sub>
+<sub>Checked Dec 22, 2026 at 00:48 UTC. Refreshes approximately every six hours.</sub>
 
 ### Technology
 
@@ -37,19 +37,19 @@
 
 ### AI
 
-* [AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out](<https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/>) · TechCrunch · Dec 21, 2026
-* [OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots](<https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/>) · TechCrunch · Dec 21, 2026
+* [Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it](<https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/>) · TechCrunch · Dec 21, 2026
+* [OpenAI is loosening restrictions on its models for cybersecurity pros](<https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/>) · TechCrunch · Dec 21, 2026
 * [Introducing OpenAI Voyager](<https://openai.com/index/voyager>) · OpenAI · Dec 21, 2026
 
 ### Business and markets
 
+* [Christmas tree indicator points to cautious consumer spending](<https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html>) · CNBC · Dec 21, 2026
 * [Capital One to buy Cars.com for about $993 million](<https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html>) · CNBC · Dec 21, 2026
-* [U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid](<https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html>) · CNBC · Dec 19, 2026
 
 ### Gaming
 
-* [It's a Christmas miracle! The last AMD GPU price hike of the year has been cancelled... to save more misery until 2027](<https://www.pcgamer.com/hardware/graphics-cards/its-a-christmas-miracle-the-last-amd-gpu-price-hike-of-the-year-has-been-cancelled-to-save-more-misery-until-2027/>) · PC Gamer · Dec 21, 2026
-* [IO Interactive confirms that its First Light sequel won't be related to Robert Pattinson's James Bond films: 'They're two completely different things'](<https://www.pcgamer.com/games/action/io-interactive-confirms-that-its-first-light-sequel-wont-be-related-to-robert-pattinsons-james-bond-films-theyre-two-completely-different-things/>) · PC Gamer · Dec 21, 2026
+* [The Half-Life 3 subreddit has gone feral](<https://www.pcgamer.com/games/fps/the-half-life-3-subreddit-has-gone-feral/>) · PC Gamer · Dec 21, 2026
+* ['Next year begins the journey to bring Destiny's future into reality,' Bungie head of product says, and he's pretty upbeat about Marathon too](<https://www.pcgamer.com/games/fps/next-year-begins-the-journey-to-bring-destinys-future-into-reality-bungie-head-of-product-says-and-hes-pretty-upbeat-about-marathon-too/>) · PC Gamer · Dec 21, 2026
 <!-- NEWS:END -->
 
 ## A little perspective
