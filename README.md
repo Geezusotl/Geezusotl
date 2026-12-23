@@ -28,7 +28,7 @@
 ## What I’m following
 
 <!-- NEWS:START -->
-<sub>Checked Dec 22, 2026 at 23:18 UTC. Refreshes approximately every six hours.</sub>
+<sub>Checked Dec 23, 2026 at 06:15 UTC. Refreshes approximately every six hours.</sub>
 
 ### Technology
 
@@ -48,8 +48,8 @@
 
 ### Gaming
 
-* [Lost Ark players, it's time to get ready for the big handover in January](<https://www.pcgamer.com/games/mmo/lost-ark-players-its-time-to-get-ready-for-the-big-handover-in-january/>) · PC Gamer · Dec 22, 2026
-* [FTC sues Roblox over 'empty promises' about child safety](<https://www.pcgamer.com/software/platforms/ftc-sues-roblox-over-empty-promises-about-child-safety/>) · PC Gamer · Dec 22, 2026
+* [My favorite game this year is a timely reminder about the importance of human connection](<https://www.pcgamer.com/games/visual-novel/my-favorite-game-this-year-is-a-timely-reminder-about-the-importance-of-human-connection/>) · PC Gamer · Dec 23, 2026
+* [Steam mini-hit Standard Procedures is a hostage negotiation FPS with floppy ragdolls](<https://www.pcgamer.com/games/fps/steam-mini-hit-standard-procedures-is-a-hostage-negotiation-fps-with-floppy-ragdolls/>) · PC Gamer · Dec 23, 2026
 <!-- NEWS:END -->
 
 ## A little perspective
