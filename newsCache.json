@@ -21,7 +21,7 @@
           "url": "https://openai.com/index/chatgpt-financial-services-updates"
         }
       ],
-      "lastSuccess": "2026-12-23T06:15:45.390626+00:00",
+      "lastSuccess": "2026-12-23T14:01:32.384497+00:00",
       "unavailable": false
     },
     "Business and markets": {
@@ -39,25 +39,25 @@
           "url": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html"
         }
       ],
-      "lastSuccess": "2026-12-23T06:15:45.390626+00:00",
+      "lastSuccess": "2026-12-23T14:01:32.384497+00:00",
       "unavailable": false
     },
     "Gaming": {
       "items": [
         {
-          "published": "2026-12-23T03:49:40+00:00",
+          "published": "2026-12-23T11:23:38+00:00",
           "source": "PC Gamer",
-          "title": "My favorite game this year is a timely reminder about the importance of human connection",
-          "url": "https://www.pcgamer.com/games/visual-novel/my-favorite-game-this-year-is-a-timely-reminder-about-the-importance-of-human-connection/"
+          "title": "Best cheap PC controller deals",
+          "url": "https://www.pcgamer.com/hardware/controllers/best-cheap-pc-controller-deals/"
         },
         {
-          "published": "2026-12-23T00:27:32+00:00",
+          "published": "2026-12-23T11:22:47+00:00",
           "source": "PC Gamer",
-          "title": "Steam mini-hit Standard Procedures is a hostage negotiation FPS with floppy ragdolls",
-          "url": "https://www.pcgamer.com/games/fps/steam-mini-hit-standard-procedures-is-a-hostage-negotiation-fps-with-floppy-ragdolls/"
+          "title": "Gaming keyboard deals",
+          "url": "https://www.pcgamer.com/hardware/gaming-keyboards/best-gaming-keyboard-deals-your-choice-of-thocky-chocky-or-clicky/"
         }
       ],
-      "lastSuccess": "2026-12-23T06:15:45.390626+00:00",
+      "lastSuccess": "2026-12-23T14:01:32.384497+00:00",
       "unavailable": false
     },
     "Technology": {
@@ -75,9 +75,9 @@
           "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/"
         }
       ],
-      "lastSuccess": "2026-12-23T06:15:45.390626+00:00",
+      "lastSuccess": "2026-12-23T14:01:32.384497+00:00",
       "unavailable": false
     }
   },
-  "lastChecked": "2026-12-23T06:15:45.390626+00:00"
+  "lastChecked": "2026-12-23T14:01:32.384497+00:00"
 }
