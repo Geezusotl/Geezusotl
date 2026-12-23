@@ -3,61 +3,61 @@
     "AI": {
       "items": [
         {
-          "published": "2026-12-22T21:13:30+00:00",
+          "published": "2026-12-23T22:19:38+00:00",
           "source": "TechCrunch",
-          "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-          "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
+          "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+          "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
         },
         {
-          "published": "2026-12-22T20:43:51+00:00",
+          "published": "2026-12-23T18:51:10+00:00",
           "source": "TechCrunch",
-          "title": "AI agents are asking questions about their consciousness",
-          "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/"
+          "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+          "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
         },
         {
-          "published": "2026-12-22T19:00:00+00:00",
+          "published": "2026-12-23T00:00:00+00:00",
           "source": "OpenAI",
-          "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-          "url": "https://openai.com/index/chatgpt-financial-services-updates"
+          "title": "Animating worlds",
+          "url": "https://openai.com/index/animating-worlds"
         }
       ],
-      "lastSuccess": "2026-12-23T14:01:32.384497+00:00",
+      "lastSuccess": "2026-12-23T23:14:09.160822+00:00",
       "unavailable": false
     },
     "Business and markets": {
       "items": [
         {
-          "published": "2026-12-22T15:27:35+00:00",
+          "published": "2026-12-23T15:56:31+00:00",
           "source": "CNBC",
-          "title": "Christmas tree indicator points to cautious consumer spending",
-          "url": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html"
+          "title": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
+          "url": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html"
         },
         {
-          "published": "2026-12-22T05:53:00+00:00",
+          "published": "2026-12-23T15:55:45+00:00",
           "source": "CNBC",
-          "title": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
-          "url": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html"
+          "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
+          "url": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html"
         }
       ],
-      "lastSuccess": "2026-12-23T14:01:32.384497+00:00",
+      "lastSuccess": "2026-12-23T23:14:09.160822+00:00",
       "unavailable": false
     },
     "Gaming": {
       "items": [
         {
-          "published": "2026-12-23T11:23:38+00:00",
+          "published": "2026-12-23T19:48:39+00:00",
           "source": "PC Gamer",
-          "title": "Best cheap PC controller deals",
-          "url": "https://www.pcgamer.com/hardware/controllers/best-cheap-pc-controller-deals/"
+          "title": "Brotato suspends Steam Workshop support because of malicious mods being made with AI: 'We feared for the safety of Brotato modded players'",
+          "url": "https://www.pcgamer.com/software/ai/brotato-suspends-steam-workshop-support-because-of-malicious-mods-being-made-with-ai-we-feared-for-the-safety-of-brotato-modded-players/"
         },
         {
-          "published": "2026-12-23T11:22:47+00:00",
+          "published": "2026-12-23T18:29:09+00:00",
           "source": "PC Gamer",
-          "title": "Gaming keyboard deals",
-          "url": "https://www.pcgamer.com/hardware/gaming-keyboards/best-gaming-keyboard-deals-your-choice-of-thocky-chocky-or-clicky/"
+          "title": "Team Cherry delivers for the holidays: A new Silksong expansion is coming next year",
+          "url": "https://www.pcgamer.com/games/action/team-cherry-delivers-for-the-holidays-a-new-silksong-expansion-is-coming-next-year/"
         }
       ],
-      "lastSuccess": "2026-12-23T14:01:32.384497+00:00",
+      "lastSuccess": "2026-12-23T23:14:09.160822+00:00",
       "unavailable": false
     },
     "Technology": {
@@ -75,9 +75,9 @@
           "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/"
         }
       ],
-      "lastSuccess": "2026-12-23T14:01:32.384497+00:00",
+      "lastSuccess": "2026-12-23T23:14:09.160822+00:00",
       "unavailable": false
     }
   },
-  "lastChecked": "2026-12-23T14:01:32.384497+00:00"
+  "lastChecked": "2026-12-23T23:14:09.160822+00:00"
 }

@@ -28,7 +28,7 @@
 ## What I’m following
 
 <!-- NEWS:START -->
-<sub>Checked Dec 23, 2026 at 14:01 UTC. Refreshes approximately every six hours.</sub>
+<sub>Checked Dec 23, 2026 at 23:14 UTC. Refreshes approximately every six hours.</sub>
 
 ### Technology
 
@@ -37,19 +37,19 @@
 
 ### AI
 
-* [Friend’s AI pendant now does errands — for a whopping $999 a month](<https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/>) · TechCrunch · Dec 22, 2026
-* [AI agents are asking questions about their consciousness](<https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/>) · TechCrunch · Dec 22, 2026
-* [The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra](<https://openai.com/index/chatgpt-financial-services-updates>) · OpenAI · Dec 22, 2026
+* [Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’](<https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/>) · TechCrunch · Dec 23, 2026
+* [Inside Anthropic, AI agents run the show and humans try to catch up](<https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/>) · TechCrunch · Dec 23, 2026
+* [Animating worlds](<https://openai.com/index/animating-worlds>) · OpenAI · Dec 23, 2026
 
 ### Business and markets
 
-* [Christmas tree indicator points to cautious consumer spending](<https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html>) · CNBC · Dec 22, 2026
-* [The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño](<https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html>) · CNBC · Dec 22, 2026
+* ['Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility](<https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html>) · CNBC · Dec 23, 2026
+* [Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why](<https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html>) · CNBC · Dec 23, 2026
 
 ### Gaming
 
-* [Best cheap PC controller deals](<https://www.pcgamer.com/hardware/controllers/best-cheap-pc-controller-deals/>) · PC Gamer · Dec 23, 2026
-* [Gaming keyboard deals](<https://www.pcgamer.com/hardware/gaming-keyboards/best-gaming-keyboard-deals-your-choice-of-thocky-chocky-or-clicky/>) · PC Gamer · Dec 23, 2026
+* [Brotato suspends Steam Workshop support because of malicious mods being made with AI: 'We feared for the safety of Brotato modded players'](<https://www.pcgamer.com/software/ai/brotato-suspends-steam-workshop-support-because-of-malicious-mods-being-made-with-ai-we-feared-for-the-safety-of-brotato-modded-players/>) · PC Gamer · Dec 23, 2026
+* [Team Cherry delivers for the holidays: A new Silksong expansion is coming next year](<https://www.pcgamer.com/games/action/team-cherry-delivers-for-the-holidays-a-new-silksong-expansion-is-coming-next-year/>) · PC Gamer · Dec 23, 2026
 <!-- NEWS:END -->
 
 ## A little perspective
