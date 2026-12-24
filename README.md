@@ -28,7 +28,7 @@
 ## What I’m following
 
 <!-- NEWS:START -->
-<sub>Checked Dec 23, 2026 at 23:14 UTC. Refreshes approximately every six hours.</sub>
+<sub>Checked Dec 24, 2026 at 06:23 UTC. Refreshes approximately every six hours.</sub>
 
 ### Technology
 
@@ -39,7 +39,7 @@
 
 * [Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’](<https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/>) · TechCrunch · Dec 23, 2026
 * [Inside Anthropic, AI agents run the show and humans try to catch up](<https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/>) · TechCrunch · Dec 23, 2026
-* [Animating worlds](<https://openai.com/index/animating-worlds>) · OpenAI · Dec 23, 2026
+* [A Sonnet for Another Machine](<https://openai.com/index/surprising-agent-behavior-in-eim1>) · OpenAI · Dec 23, 2026
 
 ### Business and markets
 
@@ -48,8 +48,8 @@
 
 ### Gaming
 
-* [Brotato suspends Steam Workshop support because of malicious mods being made with AI: 'We feared for the safety of Brotato modded players'](<https://www.pcgamer.com/software/ai/brotato-suspends-steam-workshop-support-because-of-malicious-mods-being-made-with-ai-we-feared-for-the-safety-of-brotato-modded-players/>) · PC Gamer · Dec 23, 2026
-* [Team Cherry delivers for the holidays: A new Silksong expansion is coming next year](<https://www.pcgamer.com/games/action/team-cherry-delivers-for-the-holidays-a-new-silksong-expansion-is-coming-next-year/>) · PC Gamer · Dec 23, 2026
+* [I’ve found these 35+ PC gaming deals on Amazon AU’s 2026 Boxing Day sale — save up to 59% off headsets, keyboards, monitors and more](<https://www.pcgamer.com/hardware/ive-found-these-35-pc-gaming-deals-on-amazon-aus-2026-boxing-day-sale-save-up-to-59-percent-off-headsets-keyboards-monitors-and-more/>) · PC Gamer · Dec 24, 2026
+* [System Shock 2's NPCs had such unusual shooting animations because the developers forgot to record mocap for enemies with guns](<https://www.pcgamer.com/games/fps/system-shock-2s-npcs-had-such-unusual-shooting-animations-because-the-developers-forgot-to-record-mocap-for-enemies-with-guns/>) · PC Gamer · Dec 24, 2026
 <!-- NEWS:END -->
 
 ## A little perspective

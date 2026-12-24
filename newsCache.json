@@ -17,11 +17,11 @@
         {
           "published": "2026-12-23T00:00:00+00:00",
           "source": "OpenAI",
-          "title": "Animating worlds",
-          "url": "https://openai.com/index/animating-worlds"
+          "title": "A Sonnet for Another Machine",
+          "url": "https://openai.com/index/surprising-agent-behavior-in-eim1"
         }
       ],
-      "lastSuccess": "2026-12-23T23:14:09.160822+00:00",
+      "lastSuccess": "2026-12-24T06:23:31.474045+00:00",
       "unavailable": false
     },
     "Business and markets": {
@@ -39,25 +39,25 @@
           "url": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html"
         }
       ],
-      "lastSuccess": "2026-12-23T23:14:09.160822+00:00",
+      "lastSuccess": "2026-12-24T06:23:31.474045+00:00",
       "unavailable": false
     },
     "Gaming": {
       "items": [
         {
-          "published": "2026-12-23T19:48:39+00:00",
+          "published": "2026-12-24T02:10:47+00:00",
           "source": "PC Gamer",
-          "title": "Brotato suspends Steam Workshop support because of malicious mods being made with AI: 'We feared for the safety of Brotato modded players'",
-          "url": "https://www.pcgamer.com/software/ai/brotato-suspends-steam-workshop-support-because-of-malicious-mods-being-made-with-ai-we-feared-for-the-safety-of-brotato-modded-players/"
+          "title": "I’ve found these 35+ PC gaming deals on Amazon AU’s 2026 Boxing Day sale — save up to 59% off headsets, keyboards, monitors and more",
+          "url": "https://www.pcgamer.com/hardware/ive-found-these-35-pc-gaming-deals-on-amazon-aus-2026-boxing-day-sale-save-up-to-59-percent-off-headsets-keyboards-monitors-and-more/"
         },
         {
-          "published": "2026-12-23T18:29:09+00:00",
+          "published": "2026-12-24T01:58:48+00:00",
           "source": "PC Gamer",
-          "title": "Team Cherry delivers for the holidays: A new Silksong expansion is coming next year",
-          "url": "https://www.pcgamer.com/games/action/team-cherry-delivers-for-the-holidays-a-new-silksong-expansion-is-coming-next-year/"
+          "title": "System Shock 2's NPCs had such unusual shooting animations because the developers forgot to record mocap for enemies with guns",
+          "url": "https://www.pcgamer.com/games/fps/system-shock-2s-npcs-had-such-unusual-shooting-animations-because-the-developers-forgot-to-record-mocap-for-enemies-with-guns/"
         }
       ],
-      "lastSuccess": "2026-12-23T23:14:09.160822+00:00",
+      "lastSuccess": "2026-12-24T06:23:31.474045+00:00",
       "unavailable": false
     },
     "Technology": {
@@ -75,9 +75,9 @@
           "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/"
         }
       ],
-      "lastSuccess": "2026-12-23T23:14:09.160822+00:00",
+      "lastSuccess": "2026-12-24T06:23:31.474045+00:00",
       "unavailable": false
     }
   },
-  "lastChecked": "2026-12-23T23:14:09.160822+00:00"
+  "lastChecked": "2026-12-24T06:23:31.474045+00:00"
 }
