@@ -28,7 +28,7 @@
 ## What I’m following
 
 <!-- NEWS:START -->
-<sub>Checked Dec 24, 2026 at 06:23 UTC. Refreshes approximately every six hours.</sub>
+<sub>Checked Dec 24, 2026 at 18:56 UTC. Refreshes approximately every six hours.</sub>
 
 ### Technology
 
@@ -43,13 +43,13 @@
 
 ### Business and markets
 
+* [Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann](<https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html>) · CNBC · Dec 24, 2026
 * ['Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility](<https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html>) · CNBC · Dec 23, 2026
-* [Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why](<https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html>) · CNBC · Dec 23, 2026
 
 ### Gaming
 
-* [I’ve found these 35+ PC gaming deals on Amazon AU’s 2026 Boxing Day sale — save up to 59% off headsets, keyboards, monitors and more](<https://www.pcgamer.com/hardware/ive-found-these-35-pc-gaming-deals-on-amazon-aus-2026-boxing-day-sale-save-up-to-59-percent-off-headsets-keyboards-monitors-and-more/>) · PC Gamer · Dec 24, 2026
-* [System Shock 2's NPCs had such unusual shooting animations because the developers forgot to record mocap for enemies with guns](<https://www.pcgamer.com/games/fps/system-shock-2s-npcs-had-such-unusual-shooting-animations-because-the-developers-forgot-to-record-mocap-for-enemies-with-guns/>) · PC Gamer · Dec 24, 2026
+* [Path of Exile 2 review: The pinnacle of modern action RPGs has arrived](<https://www.pcgamer.com/games/rpg/path-of-exile-2-review/>) · PC Gamer · Dec 24, 2026
+* [Star Wars: Galactic Racer was such a good time it gave me a blister on my thumb](<https://www.pcgamer.com/games/racing/star-wars-galactic-racer-was-such-a-good-time-it-gave-me-a-blister-on-my-thumb/>) · PC Gamer · Dec 24, 2026
 <!-- NEWS:END -->
 
 ## A little perspective

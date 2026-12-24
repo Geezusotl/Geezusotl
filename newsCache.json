@@ -21,43 +21,43 @@
           "url": "https://openai.com/index/surprising-agent-behavior-in-eim1"
         }
       ],
-      "lastSuccess": "2026-12-24T06:23:31.474045+00:00",
+      "lastSuccess": "2026-12-24T18:56:41.021469+00:00",
       "unavailable": false
     },
     "Business and markets": {
       "items": [
         {
+          "published": "2026-12-24T16:34:28+00:00",
+          "source": "CNBC",
+          "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
+          "url": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html"
+        },
+        {
           "published": "2026-12-23T15:56:31+00:00",
           "source": "CNBC",
           "title": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
           "url": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html"
-        },
-        {
-          "published": "2026-12-23T15:55:45+00:00",
-          "source": "CNBC",
-          "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
-          "url": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html"
         }
       ],
-      "lastSuccess": "2026-12-24T06:23:31.474045+00:00",
+      "lastSuccess": "2026-12-24T18:56:41.021469+00:00",
       "unavailable": false
     },
     "Gaming": {
       "items": [
         {
-          "published": "2026-12-24T02:10:47+00:00",
+          "published": "2026-12-24T18:03:33+00:00",
           "source": "PC Gamer",
-          "title": "I’ve found these 35+ PC gaming deals on Amazon AU’s 2026 Boxing Day sale — save up to 59% off headsets, keyboards, monitors and more",
-          "url": "https://www.pcgamer.com/hardware/ive-found-these-35-pc-gaming-deals-on-amazon-aus-2026-boxing-day-sale-save-up-to-59-percent-off-headsets-keyboards-monitors-and-more/"
+          "title": "Path of Exile 2 review: The pinnacle of modern action RPGs has arrived",
+          "url": "https://www.pcgamer.com/games/rpg/path-of-exile-2-review/"
         },
         {
-          "published": "2026-12-24T01:58:48+00:00",
+          "published": "2026-12-24T18:00:00+00:00",
           "source": "PC Gamer",
-          "title": "System Shock 2's NPCs had such unusual shooting animations because the developers forgot to record mocap for enemies with guns",
-          "url": "https://www.pcgamer.com/games/fps/system-shock-2s-npcs-had-such-unusual-shooting-animations-because-the-developers-forgot-to-record-mocap-for-enemies-with-guns/"
+          "title": "Star Wars: Galactic Racer was such a good time it gave me a blister on my thumb",
+          "url": "https://www.pcgamer.com/games/racing/star-wars-galactic-racer-was-such-a-good-time-it-gave-me-a-blister-on-my-thumb/"
         }
       ],
-      "lastSuccess": "2026-12-24T06:23:31.474045+00:00",
+      "lastSuccess": "2026-12-24T18:56:41.021469+00:00",
       "unavailable": false
     },
     "Technology": {
@@ -75,9 +75,9 @@
           "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/"
         }
       ],
-      "lastSuccess": "2026-12-24T06:23:31.474045+00:00",
+      "lastSuccess": "2026-12-24T18:56:41.021469+00:00",
       "unavailable": false
     }
   },
-  "lastChecked": "2026-12-24T06:23:31.474045+00:00"
+  "lastChecked": "2026-12-24T18:56:41.021469+00:00"
 }
