@@ -28,7 +28,7 @@
 ## What I’m following
 
 <!-- NEWS:START -->
-<sub>Checked Dec 24, 2026 at 18:56 UTC. Refreshes approximately every six hours.</sub>
+<sub>Checked Dec 25, 2026 at 06:26 UTC. Refreshes approximately every six hours.</sub>
 
 ### Technology
 
@@ -37,8 +37,8 @@
 
 ### AI
 
+* [In defense of OpenAI’s anti-capitalist poet AI agents](<https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/>) · TechCrunch · Dec 24, 2026
 * [Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’](<https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/>) · TechCrunch · Dec 23, 2026
-* [Inside Anthropic, AI agents run the show and humans try to catch up](<https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/>) · TechCrunch · Dec 23, 2026
 * [A Sonnet for Another Machine](<https://openai.com/index/surprising-agent-behavior-in-eim1>) · OpenAI · Dec 23, 2026
 
 ### Business and markets
@@ -48,8 +48,8 @@
 
 ### Gaming
 
-* [Path of Exile 2 review: The pinnacle of modern action RPGs has arrived](<https://www.pcgamer.com/games/rpg/path-of-exile-2-review/>) · PC Gamer · Dec 24, 2026
-* [Star Wars: Galactic Racer was such a good time it gave me a blister on my thumb](<https://www.pcgamer.com/games/racing/star-wars-galactic-racer-was-such-a-good-time-it-gave-me-a-blister-on-my-thumb/>) · PC Gamer · Dec 24, 2026
+* [On Saturday, Path of Exile 2's Karui faction is set to unleash a 'weapon of mass corruption' on its foes](<https://www.pcgamer.com/games/rpg/on-saturday-path-of-exile-2s-karui-faction-is-set-to-unleash-a-weapon-of-mass-corruption-on-its-foes/>) · PC Gamer · Dec 24, 2026
+* [Fable 4 devs support 'players who just want to break shit' because it's 'inherently funny': 'It's like taking away the swimming pool steps from your Sims'](<https://www.pcgamer.com/games/rpg/fable-4-devs-support-players-who-just-want-to-break-shit-because-its-inherently-funny-its-like-taking-away-the-swimming-pool-steps-from-your-sims/>) · PC Gamer · Dec 24, 2026
 <!-- NEWS:END -->
 
 ## A little perspective

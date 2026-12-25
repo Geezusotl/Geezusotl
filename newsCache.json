@@ -3,16 +3,16 @@
     "AI": {
       "items": [
         {
+          "published": "2026-12-24T22:32:42+00:00",
+          "source": "TechCrunch",
+          "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+          "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
+        },
+        {
           "published": "2026-12-23T22:19:38+00:00",
           "source": "TechCrunch",
           "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
           "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
-        },
-        {
-          "published": "2026-12-23T18:51:10+00:00",
-          "source": "TechCrunch",
-          "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-          "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
         },
         {
           "published": "2026-12-23T00:00:00+00:00",
@@ -21,7 +21,7 @@
           "url": "https://openai.com/index/surprising-agent-behavior-in-eim1"
         }
       ],
-      "lastSuccess": "2026-12-24T18:56:41.021469+00:00",
+      "lastSuccess": "2026-12-25T06:26:47.536896+00:00",
       "unavailable": false
     },
     "Business and markets": {
@@ -39,25 +39,25 @@
           "url": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html"
         }
       ],
-      "lastSuccess": "2026-12-24T18:56:41.021469+00:00",
+      "lastSuccess": "2026-12-25T06:26:47.536896+00:00",
       "unavailable": false
     },
     "Gaming": {
       "items": [
         {
-          "published": "2026-12-24T18:03:33+00:00",
+          "published": "2026-12-24T22:17:16+00:00",
           "source": "PC Gamer",
-          "title": "Path of Exile 2 review: The pinnacle of modern action RPGs has arrived",
-          "url": "https://www.pcgamer.com/games/rpg/path-of-exile-2-review/"
+          "title": "On Saturday, Path of Exile 2's Karui faction is set to unleash a 'weapon of mass corruption' on its foes",
+          "url": "https://www.pcgamer.com/games/rpg/on-saturday-path-of-exile-2s-karui-faction-is-set-to-unleash-a-weapon-of-mass-corruption-on-its-foes/"
         },
         {
-          "published": "2026-12-24T18:00:00+00:00",
+          "published": "2026-12-24T22:02:10+00:00",
           "source": "PC Gamer",
-          "title": "Star Wars: Galactic Racer was such a good time it gave me a blister on my thumb",
-          "url": "https://www.pcgamer.com/games/racing/star-wars-galactic-racer-was-such-a-good-time-it-gave-me-a-blister-on-my-thumb/"
+          "title": "Fable 4 devs support 'players who just want to break shit' because it's 'inherently funny': 'It's like taking away the swimming pool steps from your Sims'",
+          "url": "https://www.pcgamer.com/games/rpg/fable-4-devs-support-players-who-just-want-to-break-shit-because-its-inherently-funny-its-like-taking-away-the-swimming-pool-steps-from-your-sims/"
         }
       ],
-      "lastSuccess": "2026-12-24T18:56:41.021469+00:00",
+      "lastSuccess": "2026-12-25T06:26:47.536896+00:00",
       "unavailable": false
     },
     "Technology": {
@@ -75,9 +75,9 @@
           "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/"
         }
       ],
-      "lastSuccess": "2026-12-24T18:56:41.021469+00:00",
+      "lastSuccess": "2026-12-25T06:26:47.536896+00:00",
       "unavailable": false
     }
   },
-  "lastChecked": "2026-12-24T18:56:41.021469+00:00"
+  "lastChecked": "2026-12-25T06:26:47.536896+00:00"
 }
