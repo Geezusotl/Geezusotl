@@ -28,7 +28,7 @@
 ## What I’m following
 
 <!-- NEWS:START -->
-<sub>Checked Dec 25, 2026 at 06:26 UTC. Refreshes approximately every six hours.</sub>
+<sub>Checked Dec 25, 2026 at 18:50 UTC. Refreshes approximately every six hours.</sub>
 
 ### Technology
 
@@ -48,8 +48,8 @@
 
 ### Gaming
 
-* [On Saturday, Path of Exile 2's Karui faction is set to unleash a 'weapon of mass corruption' on its foes](<https://www.pcgamer.com/games/rpg/on-saturday-path-of-exile-2s-karui-faction-is-set-to-unleash-a-weapon-of-mass-corruption-on-its-foes/>) · PC Gamer · Dec 24, 2026
-* [Fable 4 devs support 'players who just want to break shit' because it's 'inherently funny': 'It's like taking away the swimming pool steps from your Sims'](<https://www.pcgamer.com/games/rpg/fable-4-devs-support-players-who-just-want-to-break-shit-because-its-inherently-funny-its-like-taking-away-the-swimming-pool-steps-from-your-sims/>) · PC Gamer · Dec 24, 2026
+* [Genuine question: does anyone really care about DLSS 5 now?](<https://www.pcgamer.com/hardware/graphics-cards/genuine-question-does-anyone-really-care-about-dlss-5-now/>) · PC Gamer · Dec 25, 2026
+* [Paralives is the first life sim I've loved in a long time, and feels like a spark of hope for the genre](<https://www.pcgamer.com/games/life-sim/paralives-is-the-first-life-sim-ive-loved-in-a-long-time-and-feels-like-a-spark-of-hope-for-the-genre/>) · PC Gamer · Dec 25, 2026
 <!-- NEWS:END -->
 
 ## A little perspective
