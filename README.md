@@ -28,7 +28,7 @@
 ## What I’m following
 
 <!-- NEWS:START -->
-<sub>Checked Dec 26, 2026 at 06:13 UTC. Refreshes approximately every six hours.</sub>
+<sub>Checked Dec 26, 2026 at 13:27 UTC. Refreshes approximately every six hours.</sub>
 
 ### Technology
 
