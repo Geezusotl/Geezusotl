@@ -3,16 +3,16 @@
     "AI": {
       "items": [
         {
+          "published": "2026-12-25T23:25:29+00:00",
+          "source": "TechCrunch",
+          "title": "2026 was the year AI pace-quitting became a thing",
+          "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
+        },
+        {
           "published": "2026-12-24T22:32:42+00:00",
           "source": "TechCrunch",
           "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
           "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
-        },
-        {
-          "published": "2026-12-23T22:19:38+00:00",
-          "source": "TechCrunch",
-          "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-          "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
         },
         {
           "published": "2026-12-23T00:00:00+00:00",
@@ -21,7 +21,7 @@
           "url": "https://openai.com/index/surprising-agent-behavior-in-eim1"
         }
       ],
-      "lastSuccess": "2026-12-25T18:50:12.177243+00:00",
+      "lastSuccess": "2026-12-26T06:13:53.099005+00:00",
       "unavailable": false
     },
     "Business and markets": {
@@ -39,7 +39,7 @@
           "url": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html"
         }
       ],
-      "lastSuccess": "2026-12-25T18:50:12.177243+00:00",
+      "lastSuccess": "2026-12-26T06:13:53.099005+00:00",
       "unavailable": false
     },
     "Gaming": {
@@ -58,7 +58,7 @@
         }
       ],
       "lastSuccess": "2026-12-25T18:50:12.177243+00:00",
-      "unavailable": false
+      "unavailable": true
     },
     "Technology": {
       "items": [
@@ -75,9 +75,9 @@
           "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/"
         }
       ],
-      "lastSuccess": "2026-12-25T18:50:12.177243+00:00",
+      "lastSuccess": "2026-12-26T06:13:53.099005+00:00",
       "unavailable": false
     }
   },
-  "lastChecked": "2026-12-25T18:50:12.177243+00:00"
+  "lastChecked": "2026-12-26T06:13:53.099005+00:00"
 }

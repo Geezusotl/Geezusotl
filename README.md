@@ -28,7 +28,7 @@
 ## What I’m following
 
 <!-- NEWS:START -->
-<sub>Checked Dec 25, 2026 at 18:50 UTC. Refreshes approximately every six hours.</sub>
+<sub>Checked Dec 26, 2026 at 06:13 UTC. Refreshes approximately every six hours.</sub>
 
 ### Technology
 
@@ -37,8 +37,8 @@
 
 ### AI
 
+* [2026 was the year AI pace-quitting became a thing](<https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/>) · TechCrunch · Dec 25, 2026
 * [In defense of OpenAI’s anti-capitalist poet AI agents](<https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/>) · TechCrunch · Dec 24, 2026
-* [Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’](<https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/>) · TechCrunch · Dec 23, 2026
 * [A Sonnet for Another Machine](<https://openai.com/index/surprising-agent-behavior-in-eim1>) · OpenAI · Dec 23, 2026
 
 ### Business and markets
@@ -50,6 +50,8 @@
 
 * [Genuine question: does anyone really care about DLSS 5 now?](<https://www.pcgamer.com/hardware/graphics-cards/genuine-question-does-anyone-really-care-about-dlss-5-now/>) · PC Gamer · Dec 25, 2026
 * [Paralives is the first life sim I've loved in a long time, and feels like a spark of hope for the genre](<https://www.pcgamer.com/games/life-sim/paralives-is-the-first-life-sim-ive-loved-in-a-long-time-and-feels-like-a-spark-of-hope-for-the-genre/>) · PC Gamer · Dec 25, 2026
+
+<sub>Source unavailable at the latest check. Showing headlines saved Dec 25 at 18:50 UTC.</sub>
 <!-- NEWS:END -->
 
 ## A little perspective
