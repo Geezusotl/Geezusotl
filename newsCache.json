@@ -21,25 +21,25 @@
           "url": "https://openai.com/index/surprising-agent-behavior-in-eim1"
         }
       ],
-      "lastSuccess": "2026-12-27T22:27:52.294731+00:00",
+      "lastSuccess": "2026-12-28T06:57:00.392786+00:00",
       "unavailable": false
     },
     "Business and markets": {
       "items": [
         {
+          "published": "2026-12-28T02:29:02+00:00",
+          "source": "CNBC",
+          "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+          "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html"
+        },
+        {
           "published": "2026-12-24T16:34:28+00:00",
           "source": "CNBC",
           "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
           "url": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html"
-        },
-        {
-          "published": "2026-12-23T15:56:31+00:00",
-          "source": "CNBC",
-          "title": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
-          "url": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html"
         }
       ],
-      "lastSuccess": "2026-12-27T22:27:52.294731+00:00",
+      "lastSuccess": "2026-12-28T06:57:00.392786+00:00",
       "unavailable": false
     },
     "Gaming": {
@@ -75,9 +75,9 @@
           "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/"
         }
       ],
-      "lastSuccess": "2026-12-27T22:27:52.294731+00:00",
+      "lastSuccess": "2026-12-28T06:57:00.392786+00:00",
       "unavailable": false
     }
   },
-  "lastChecked": "2026-12-27T22:27:52.294731+00:00"
+  "lastChecked": "2026-12-28T06:57:00.392786+00:00"
 }

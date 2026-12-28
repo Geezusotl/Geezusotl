@@ -28,7 +28,7 @@
 ## What I’m following
 
 <!-- NEWS:START -->
-<sub>Checked Dec 27, 2026 at 22:27 UTC. Refreshes approximately every six hours.</sub>
+<sub>Checked Dec 28, 2026 at 06:57 UTC. Refreshes approximately every six hours.</sub>
 
 ### Technology
 
@@ -43,8 +43,8 @@
 
 ### Business and markets
 
+* [The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates](<https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html>) · CNBC · Dec 28, 2026
 * [Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann](<https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html>) · CNBC · Dec 24, 2026
-* ['Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility](<https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html>) · CNBC · Dec 23, 2026
 
 ### Gaming
 
