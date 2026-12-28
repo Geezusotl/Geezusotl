@@ -28,23 +28,23 @@
 ## What I’m following
 
 <!-- NEWS:START -->
-<sub>Checked Dec 28, 2026 at 06:57 UTC. Refreshes approximately every six hours.</sub>
+<sub>Checked Dec 28, 2026 at 22:42 UTC. Refreshes approximately every six hours.</sub>
 
 ### Technology
 
+* [2026 was the year that AI changed security forever](<https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/>) · Ars Technica · Dec 28, 2026
 * [PBS station learned “important lessons” after losing access to 50TB of data](<https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/>) · Ars Technica · Dec 18, 2026
-* [A new era of meaner, stealthier payment card skimming attacks is dawning](<https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/>) · Ars Technica · Dec 18, 2026
 
 ### AI
 
-* [North Korean crypto hacks are reportedly powered by AI and social engineering](<https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/>) · TechCrunch · Dec 26, 2026
-* [Study finds AI chatbots abandon safe medical advice when users push back](<https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/>) · TechCrunch · Dec 26, 2026
+* [AI’s gift to workers in 2027 could be more security holes to patch](<https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/>) · TechCrunch · Dec 28, 2026
+* [Can a word-guessing game keep AI under control?](<https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/>) · TechCrunch · Dec 28, 2026
 * [A Sonnet for Another Machine](<https://openai.com/index/surprising-agent-behavior-in-eim1>) · OpenAI · Dec 23, 2026
 
 ### Business and markets
 
+* [From AI bets to oil shocks: Turbulent 2026 in six charts](<https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html>) · CNBC · Dec 28, 2026
 * [The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates](<https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html>) · CNBC · Dec 28, 2026
-* [Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann](<https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html>) · CNBC · Dec 24, 2026
 
 ### Gaming
 
