@@ -28,7 +28,7 @@
 ## What I’m following
 
 <!-- NEWS:START -->
-<sub>Checked Dec 29, 2026 at 07:24 UTC. Refreshes approximately every six hours.</sub>
+<sub>Checked Dec 29, 2026 at 20:09 UTC. Refreshes approximately every six hours.</sub>
 
 ### Technology
 
@@ -37,14 +37,14 @@
 
 ### AI
 
-* [AI’s gift to workers in 2027 could be more security holes to patch](<https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/>) · TechCrunch · Dec 28, 2026
-* [Can a word-guessing game keep AI under control?](<https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/>) · TechCrunch · Dec 28, 2026
+* [Nvidia’s biggest startup bets since 2023, from AI labs to robots](<https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/>) · TechCrunch · Dec 29, 2026
+* [AI will get cheaper to use, and pricier to build, in 2027](<https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/>) · TechCrunch · Dec 29, 2026
 * [A Sonnet for Another Machine](<https://openai.com/index/surprising-agent-behavior-in-eim1>) · OpenAI · Dec 23, 2026
 
 ### Business and markets
 
+* [2026 was a pivotal year for prediction markets. What awaits them in 2027](<https://www.cnbc.com/2026/12/29/what-2027-has-in-store-for-prediction-markets.html>) · CNBC · Dec 29, 2026
 * [From AI bets to oil shocks: Turbulent 2026 in six charts](<https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html>) · CNBC · Dec 28, 2026
-* [The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates](<https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html>) · CNBC · Dec 28, 2026
 
 ### Gaming
 
