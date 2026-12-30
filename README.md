@@ -28,7 +28,7 @@
 ## What I’m following
 
 <!-- NEWS:START -->
-<sub>Checked Dec 30, 2026 at 06:49 UTC. Refreshes approximately every six hours.</sub>
+<sub>Checked Dec 30, 2026 at 19:43 UTC. Refreshes approximately every six hours.</sub>
 
 ### Technology
 
@@ -37,21 +37,19 @@
 
 ### AI
 
+* [How to get the AI pop-ups in your Google Docs to go away](<https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/>) · TechCrunch · Dec 30, 2026
 * [Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture](<https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/>) · TechCrunch · Dec 30, 2026
 * [Nvidia’s biggest startup bets since 2023, from AI labs to robots](<https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/>) · TechCrunch · Dec 29, 2026
-* [AI will get cheaper to use, and pricier to build, in 2027](<https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/>) · TechCrunch · Dec 29, 2026
 
 ### Business and markets
 
+* [Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show](<https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html>) · CNBC · Dec 30, 2026
 * [2026 was a pivotal year for prediction markets. What awaits them in 2027](<https://www.cnbc.com/2026/12/29/what-2027-has-in-store-for-prediction-markets.html>) · CNBC · Dec 29, 2026
-* [From AI bets to oil shocks: Turbulent 2026 in six charts](<https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html>) · CNBC · Dec 28, 2026
 
 ### Gaming
 
-* [Genuine question: does anyone really care about DLSS 5 now?](<https://www.pcgamer.com/hardware/graphics-cards/genuine-question-does-anyone-really-care-about-dlss-5-now/>) · PC Gamer · Dec 25, 2026
-* [Paralives is the first life sim I've loved in a long time, and feels like a spark of hope for the genre](<https://www.pcgamer.com/games/life-sim/paralives-is-the-first-life-sim-ive-loved-in-a-long-time-and-feels-like-a-spark-of-hope-for-the-genre/>) · PC Gamer · Dec 25, 2026
-
-<sub>Source unavailable at the latest check. Showing headlines saved Dec 25 at 18:50 UTC.</sub>
+* [My favorite game of 2026 looks like it comes from 1996](<https://www.pcgamer.com/games/my-favorite-game-of-2026-looks-like-it-comes-from-1996/>) · PC Gamer · Dec 30, 2026
+* [The definition of a PC is changing, and I don't mind](<https://www.pcgamer.com/hardware/the-definition-of-a-pc-is-changing-and-i-dont-mind/>) · PC Gamer · Dec 30, 2026
 <!-- NEWS:END -->
 
 ## A little perspective
