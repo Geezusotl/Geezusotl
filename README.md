@@ -28,7 +28,7 @@
 ## What I’m following
 
 <!-- NEWS:START -->
-<sub>Checked Dec 30, 2026 at 19:43 UTC. Refreshes approximately every six hours.</sub>
+<sub>Checked Dec 31, 2026 at 06:50 UTC. Refreshes approximately every six hours.</sub>
 
 ### Technology
 
@@ -43,13 +43,13 @@
 
 ### Business and markets
 
-* [Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show](<https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html>) · CNBC · Dec 30, 2026
-* [2026 was a pivotal year for prediction markets. What awaits them in 2027](<https://www.cnbc.com/2026/12/29/what-2027-has-in-store-for-prediction-markets.html>) · CNBC · Dec 29, 2026
+* [This tiny Asian country is set to be the first to fly tourists in air taxis](<https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html>) · CNBC · Dec 30, 2026
+* [Prediction market traders are split on rate outlook for 2027](<https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html>) · CNBC · Dec 30, 2026
 
 ### Gaming
 
-* [My favorite game of 2026 looks like it comes from 1996](<https://www.pcgamer.com/games/my-favorite-game-of-2026-looks-like-it-comes-from-1996/>) · PC Gamer · Dec 30, 2026
-* [The definition of a PC is changing, and I don't mind](<https://www.pcgamer.com/hardware/the-definition-of-a-pc-is-changing-and-i-dont-mind/>) · PC Gamer · Dec 30, 2026
+* ['This is a call to arms,' says Game UI Database creator after AI-generated copycat website crops up](<https://www.pcgamer.com/software/ai/this-is-a-call-to-arms-says-game-ui-database-creator-after-ai-generated-copycat-website-crops-up/>) · PC Gamer · Dec 31, 2026
+* [WoW: Forever Uber-style taxi mod caught giving advantages to real money supporters](<https://www.pcgamer.com/games/world-of-warcraft/wow-forever-uber-style-taxi-mod-caught-giving-advantages-to-real-money-supporters/>) · PC Gamer · Dec 30, 2026
 <!-- NEWS:END -->
 
 ## A little perspective
