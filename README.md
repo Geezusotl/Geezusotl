@@ -28,7 +28,7 @@
 ## What I’m following
 
 <!-- NEWS:START -->
-<sub>Checked Dec 31, 2026 at 06:50 UTC. Refreshes approximately every six hours.</sub>
+<sub>Checked Dec 31, 2026 at 19:58 UTC. Refreshes approximately every six hours.</sub>
 
 ### Technology
 
@@ -37,9 +37,9 @@
 
 ### AI
 
+* [AI is coming up with math that even experts find strange](<https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/>) · TechCrunch · Dec 31, 2026
+* [The AI graveyard: a running list of projects and startups that didn’t make it](<https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/>) · TechCrunch · Dec 31, 2026
 * [How to get the AI pop-ups in your Google Docs to go away](<https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/>) · TechCrunch · Dec 30, 2026
-* [Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture](<https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/>) · TechCrunch · Dec 30, 2026
-* [Nvidia’s biggest startup bets since 2023, from AI labs to robots](<https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/>) · TechCrunch · Dec 29, 2026
 
 ### Business and markets
 
@@ -48,8 +48,8 @@
 
 ### Gaming
 
-* ['This is a call to arms,' says Game UI Database creator after AI-generated copycat website crops up](<https://www.pcgamer.com/software/ai/this-is-a-call-to-arms-says-game-ui-database-creator-after-ai-generated-copycat-website-crops-up/>) · PC Gamer · Dec 31, 2026
-* [WoW: Forever Uber-style taxi mod caught giving advantages to real money supporters](<https://www.pcgamer.com/games/world-of-warcraft/wow-forever-uber-style-taxi-mod-caught-giving-advantages-to-real-money-supporters/>) · PC Gamer · Dec 30, 2026
+* [2026 was meant to be the year of Linux, but I reckon 2027 will be the year Windows gets its mojo back](<https://www.pcgamer.com/software/operating-systems/2026-was-meant-to-be-the-year-of-linux-but-i-reckon-2027-will-be-the-year-windows-gets-its-mojo-back/>) · PC Gamer · Dec 31, 2026
+* [PC Gamer indie fanatic Jody Macgregor's top 10 games of 2026](<https://www.pcgamer.com/games/pc-gamer-indie-fanatic-jody-macgregors-top-10-games-of-2026/>) · PC Gamer · Dec 31, 2026
 <!-- NEWS:END -->
 
 ## A little perspective
