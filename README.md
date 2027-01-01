@@ -28,7 +28,7 @@
 ## What I’m following
 
 <!-- NEWS:START -->
-<sub>Checked Jan 01, 2027 at 07:15 UTC. Refreshes approximately every six hours.</sub>
+<sub>Checked Jan 01, 2027 at 20:03 UTC. Refreshes approximately every six hours.</sub>
 
 ### Technology
 
@@ -48,8 +48,8 @@
 
 ### Gaming
 
-* [Warren Spector's cancelled stealth game goes open source as fate of studio remains unknown](<https://www.pcgamer.com/games/sim/warren-spectors-cancelled-stealth-game-goes-open-source-as-fate-of-studio-remains-unknown/>) · PC Gamer · Dec 31, 2026
-* [Queen's Domain devs agreed on no sequels, but want to make a Resident Evil-style game next](<https://www.pcgamer.com/games/rpg/queens-domain-devs-agreed-on-no-sequels-but-want-to-make-a-resident-evil-style-game-next/>) · PC Gamer · Dec 31, 2026
+* [What we expect to see at CES 2027 – from next-gen Intel and AMD CPUs to stunning new OLED gaming monitors, I'm off to Vegas to cover the lot](<https://www.pcgamer.com/hardware/what-we-expect-to-see-at-ces-2027-from-next-gen-intel-and-amd-cpus-to-stunning-new-oled-gaming-monitors-im-off-to-vegas-to-cover-the-lot/>) · PC Gamer · Jan 01, 2027
+* [It's happening! Skyblivion finally has a release date](<https://www.pcgamer.com/games/the-elder-scrolls/its-happening-skyblivion-finally-has-a-release-date/>) · PC Gamer · Jan 01, 2027
 <!-- NEWS:END -->
 
 ## A little perspective
