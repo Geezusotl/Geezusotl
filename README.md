@@ -28,7 +28,7 @@
 ## What I’m following
 
 <!-- NEWS:START -->
-<sub>Checked Dec 31, 2026 at 19:58 UTC. Refreshes approximately every six hours.</sub>
+<sub>Checked Jan 01, 2027 at 07:15 UTC. Refreshes approximately every six hours.</sub>
 
 ### Technology
 
@@ -48,8 +48,8 @@
 
 ### Gaming
 
-* [2026 was meant to be the year of Linux, but I reckon 2027 will be the year Windows gets its mojo back](<https://www.pcgamer.com/software/operating-systems/2026-was-meant-to-be-the-year-of-linux-but-i-reckon-2027-will-be-the-year-windows-gets-its-mojo-back/>) · PC Gamer · Dec 31, 2026
-* [PC Gamer indie fanatic Jody Macgregor's top 10 games of 2026](<https://www.pcgamer.com/games/pc-gamer-indie-fanatic-jody-macgregors-top-10-games-of-2026/>) · PC Gamer · Dec 31, 2026
+* [Warren Spector's cancelled stealth game goes open source as fate of studio remains unknown](<https://www.pcgamer.com/games/sim/warren-spectors-cancelled-stealth-game-goes-open-source-as-fate-of-studio-remains-unknown/>) · PC Gamer · Dec 31, 2026
+* [Queen's Domain devs agreed on no sequels, but want to make a Resident Evil-style game next](<https://www.pcgamer.com/games/rpg/queens-domain-devs-agreed-on-no-sequels-but-want-to-make-a-resident-evil-style-game-next/>) · PC Gamer · Dec 31, 2026
 <!-- NEWS:END -->
 
 ## A little perspective
